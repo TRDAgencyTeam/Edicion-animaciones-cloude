@@ -1,0 +1,52 @@
+Los sonidos de «¿Por qué Uber no te manda el coche más cercano?» (uber.mp4), 62 s
+El creador, al oírlos: «Ya suena bien, me quedo con esta versión con efectos».
+
+Cómo se hicieron:
+- Generados con ElevenLabs y limpiados uno a uno: sin silencio delante, sin graves, con un hueco suave donde se
+  entiende la voz y una cola con fundido.
+- Cada uno colocado por la parte que se oye. Los golpes y lo que aparece, por su ataque; la grúa y los vuelos, por
+  su momento más fuerte, en mitad del movimiento; las subidas, por su final, justo en la revelación.
+- Nivelados midiendo contra la voz: en conjunto, unos 13 dB por debajo; el golpe de «10 años», el más grande, unos 8.
+- Los que se repiten llevan el tono un poco cambiado.
+- Sin ningún fondo continuo: el que se probó sonaba a viento raro y se quitó.
+
+La lista, con el segundo en que empieza cada sonido y lo que pasa en la imagen:
+
+  0.02 s  pop       salen los dos globos del duelo
+  0.22 s  pop       la lupa sobre el coche de 2 km
+  0.96 s  ding      «manda»: ✓ al de lejos
+  1.73 s  bonk      «cercano»: tiembla el globo ✗
+  2.33 s  grua      la grúa sube hasta Lucía
+  4.10 s  pop       «TÚ»
+  4.92 s  pop       «LUCÍA»
+  9.25 s  pop       «2 min»
+ 12.35 s  bonk      «9 min» en rojo
+ 13.39 s  pop       sale el marcador «2 + 9»
+ 14.22 s  bonk      «11 min»
+ 16.40 s  cambio    «truco»: las rutas se recogen
+ 20.66 s  bonk      tú: 2 → 3
+ 21.56 s  ding      Lucía: 9 → 4
+ 22.86 s  logro     «siete»: el marcador se pone verde
+ 26.95 s  vuelo     la cámara sube al estadio
+ 28.77 s  publico   «concierto»: el público
+ 29.53 s  pop       «3.000 PERSONAS»
+ 30.62 s  avisos    «piden un Uber»: las ondas
+ 32.91 s  reloj     «espera unos segundos»
+ 36.52 s  riser     en el silencio antes de «reparte»
+ 37.39 s  reparto   «reparte»: las líneas (el wow)
+ 38.23 s  grua      sube a ver la ciudad entera
+ 40.31 s  bajada    baja otra vez a tu esquina
+ 42.51 s  llegada   el coche ocupado llega y frena
+ 44.31 s  pop       «OCUPADO»
+ 45.53 s  puerta    se baja el pasajero
+ 47.20 s  ding      «1 min ✓»
+ 47.89 s  pop       «LIBRE»
+ 48.70 s  bonk      «7 min ✗»
+ 49.73 s  vuelo     sube al cielo
+ 50.80 s  riser     subida antes de «10 AÑOS»
+ 51.67 s  golpe     «10 AÑOS»: el momento más grande
+ 53.44 s  bajada    baja a tu esquina
+ 56.57 s  lanzar    lanzas el regalo
+ 58.05 s  ding      Lucía lo coge: «+5 min»
+ 61.23 s  coche     «pasa de largo»: el coche pasa a tu lado
+ 61.55 s  pop       vuelven los globos (bucle)
