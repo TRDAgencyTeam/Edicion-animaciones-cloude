@@ -3,18 +3,19 @@
     "sonido": "pop",
     "en": 0.0,
     "parte": "ataque",
-    "db": -9,
+    "db": -5,
     "por": "el primer fotograma: salen los números de las cinco habitaciones (golpe del gancho)"
   },
   {
     "sonido": "pop",
     "en": {
       "palabra": "habitaciones",
+      "vez": 1,
       "mas": 0.0
     },
     "parte": "ataque",
-    "db": -16,
-    "semitonos": 0,
+    "db": -12,
+    "semitonos": 1,
     "dura": 0.3,
     "por": "«habitaciones»: late el número 1, vacía"
   },
@@ -22,10 +23,11 @@
     "sonido": "pop",
     "en": {
       "palabra": "habitaciones",
+      "vez": 1,
       "mas": 0.05
     },
     "parte": "ataque",
-    "db": -16,
+    "db": -12,
     "semitonos": 2,
     "dura": 0.3,
     "por": "«habitaciones»: late el número 2, vacía"
@@ -34,10 +36,11 @@
     "sonido": "pop",
     "en": {
       "palabra": "habitaciones",
+      "vez": 1,
       "mas": 0.1
     },
     "parte": "ataque",
-    "db": -16,
+    "db": -12,
     "semitonos": 4,
     "dura": 0.3,
     "por": "«habitaciones»: late el número 3, vacía"
@@ -46,10 +49,11 @@
     "sonido": "pop",
     "en": {
       "palabra": "habitaciones",
+      "vez": 1,
       "mas": 0.15
     },
     "parte": "ataque",
-    "db": -16,
+    "db": -12,
     "semitonos": 6,
     "dura": 0.3,
     "por": "«habitaciones»: late el número 4, vacía"
@@ -58,10 +62,11 @@
     "sonido": "pop",
     "en": {
       "palabra": "habitaciones",
+      "vez": 1,
       "mas": 0.2
     },
     "parte": "ataque",
-    "db": -16,
+    "db": -12,
     "semitonos": 8,
     "dura": 0.3,
     "por": "«habitaciones»: late el número 5, vacía"
@@ -70,64 +75,437 @@
     "sonido": "apagar",
     "en": {
       "palabra": "Se",
+      "vez": 1,
       "mas": 0.05
     },
     "parte": "ataque",
-    "db": -14,
+    "db": -10,
     "por": "«Se trata»: las habitaciones vacías se apagan"
   },
   {
     "sonido": "ding",
-    "en": 6.455,
+    "en": 6.085,
     "parte": "ataque",
-    "db": -15,
+    "db": -11,
     "semitonos": 0,
     "dura": 0.6,
     "por": "sale el poste de los 55 junto al camino"
   },
   {
     "sonido": "ding",
-    "en": 6.633,
+    "en": 6.253,
     "parte": "ataque",
-    "db": -15,
+    "db": -11,
     "semitonos": 2,
     "dura": 0.6,
     "por": "sale el poste de los 60 junto al camino"
   },
   {
     "sonido": "ding",
-    "en": 6.811,
+    "en": 6.422,
     "parte": "ataque",
-    "db": -15,
+    "db": -11,
     "semitonos": 4,
     "dura": 0.6,
     "por": "sale el poste de los 65 junto al camino"
   },
   {
     "sonido": "ding",
-    "en": 6.989,
+    "en": 6.59,
     "parte": "ataque",
-    "db": -15,
+    "db": -11,
     "semitonos": 5,
     "dura": 0.6,
     "por": "sale el poste de los 70 junto al camino"
   },
   {
     "sonido": "ding",
-    "en": 7.167,
+    "en": 6.758,
     "parte": "ataque",
-    "db": -15,
+    "db": -11,
     "semitonos": 7,
     "dura": 0.6,
     "por": "sale el poste de los 75 junto al camino"
   },
   {
     "sonido": "ding",
-    "en": 7.345,
+    "en": 6.926,
     "parte": "ataque",
-    "db": -15,
+    "db": -11,
     "semitonos": 9,
     "dura": 0.6,
     "por": "sale el poste de los 80 junto al camino"
+  },
+  {
+    "sonido": "brillo",
+    "en": {
+      "palabra": "Florida",
+      "vez": 1,
+      "mas": 0.1
+    },
+    "parte": "ataque",
+    "db": -12,
+    "semitonos": -3,
+    "por": "«Florida Central»: se enciende la zona en el mapa"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "diseñadas",
+      "vez": 1,
+      "mas": 0.0
+    },
+    "parte": "ataque",
+    "db": -13,
+    "semitonos": 0,
+    "dura": 0.3,
+    "por": "cae el pin 1 de una comunidad"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "diseñadas",
+      "vez": 1,
+      "mas": 0.083
+    },
+    "parte": "ataque",
+    "db": -13,
+    "semitonos": 3,
+    "dura": 0.3,
+    "por": "cae el pin 2 de una comunidad"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "diseñadas",
+      "vez": 1,
+      "mas": 0.167
+    },
+    "parte": "ataque",
+    "db": -13,
+    "semitonos": 5,
+    "dura": 0.3,
+    "por": "cae el pin 3 de una comunidad"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "diseñadas",
+      "vez": 1,
+      "mas": 0.25
+    },
+    "parte": "ataque",
+    "db": -13,
+    "semitonos": 2,
+    "dura": 0.3,
+    "por": "cae el pin 4 de una comunidad"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "diseñadas",
+      "vez": 1,
+      "mas": 0.333
+    },
+    "parte": "ataque",
+    "db": -13,
+    "semitonos": 7,
+    "dura": 0.3,
+    "por": "cae el pin 5 de una comunidad"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "diseñadas",
+      "vez": 1,
+      "mas": 0.417
+    },
+    "parte": "ataque",
+    "db": -13,
+    "semitonos": 4,
+    "dura": 0.3,
+    "por": "cae el pin 6 de una comunidad"
+  },
+  {
+    "sonido": "sello",
+    "en": {
+      "palabra": "cincuenta",
+      "vez": 2,
+      "mas": 0.03
+    },
+    "parte": "ataque",
+    "db": -5,
+    "por": "«cincuenta y cinco»: el sello 55+ cae sobre Florida Central"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "sociales",
+      "vez": 1,
+      "mas": 0.0
+    },
+    "parte": "ataque",
+    "db": -9,
+    "por": "sube el club social"
+  },
+  {
+    "sonido": "splash",
+    "en": {
+      "palabra": "piscinas",
+      "vez": 1,
+      "mas": 0.05
+    },
+    "parte": "ataque",
+    "db": -10,
+    "por": "aparece la piscina"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "actividades",
+      "vez": 1,
+      "mas": 0.0
+    },
+    "parte": "ataque",
+    "db": -9,
+    "semitonos": 4,
+    "por": "aparece la pista de actividades"
+  },
+  {
+    "sonido": "ding",
+    "en": {
+      "palabra": "caminar",
+      "vez": 1,
+      "mas": 0.0
+    },
+    "parte": "ataque",
+    "db": -10,
+    "semitonos": 7,
+    "dura": 0.6,
+    "por": "el camino para pasear se enciende de oro"
+  },
+  {
+    "sonido": "brillo",
+    "en": {
+      "palabra": "disfrutar",
+      "vez": 1,
+      "mas": 0.0
+    },
+    "parte": "ataque",
+    "db": -11,
+    "por": "«disfrutar»: brillan las chispas en la piscina"
+  },
+  {
+    "sonido": "golpe",
+    "en": {
+      "palabra": "mantener",
+      "vez": 1,
+      "mas": 0.067
+    },
+    "parte": "ataque",
+    "db": -10,
+    "semitonos": 0,
+    "por": "sale «Jardín» junto a la casa grande"
+  },
+  {
+    "sonido": "golpe",
+    "en": {
+      "palabra": "mantener",
+      "vez": 1,
+      "mas": 0.237
+    },
+    "parte": "ataque",
+    "db": -10,
+    "semitonos": -1,
+    "por": "sale «Techo»"
+  },
+  {
+    "sonido": "golpe",
+    "en": {
+      "palabra": "mantener",
+      "vez": 1,
+      "mas": 0.407
+    },
+    "parte": "ataque",
+    "db": -10,
+    "semitonos": -2,
+    "por": "sale «Reparaciones»"
+  },
+  {
+    "sonido": "llaves",
+    "en": {
+      "palabra": "Además",
+      "vez": 1,
+      "mas": 0.15
+    },
+    "parte": "pico",
+    "db": -9,
+    "por": "entra la llave dorada"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "incentivos",
+      "vez": 1,
+      "mas": 0.0
+    },
+    "parte": "ataque",
+    "db": -8,
+    "por": "cuelga la etiqueta «Incentivos» de la llave"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "financiamiento",
+      "vez": 1,
+      "mas": 0.05
+    },
+    "parte": "ataque",
+    "db": -11,
+    "semitonos": -2,
+    "por": "sube la tarjeta de financiamiento"
+  },
+  {
+    "sonido": "ding",
+    "en": {
+      "palabra": "principal",
+      "vez": 1,
+      "mas": 0.05
+    },
+    "parte": "ataque",
+    "db": -8,
+    "semitonos": 9,
+    "dura": 0.7,
+    "por": "«principal»: el ✓ dorado"
+  },
+  {
+    "sonido": "apagar",
+    "en": {
+      "palabra": "objetivo",
+      "vez": 1,
+      "mas": -0.05
+    },
+    "parte": "ataque",
+    "db": -11,
+    "por": "vuelve la casa grande, sola"
+  },
+  {
+    "sonido": "magia",
+    "en": {
+      "palabra": "es",
+      "vez": 2,
+      "mas": 0.433
+    },
+    "parte": "final",
+    "db": -7,
+    "por": "el wow: la casa grande se encoge y se convierte en su casa en la comunidad"
+  },
+  {
+    "sonido": "ding",
+    "en": {
+      "palabra": "sentido",
+      "vez": 1,
+      "mas": 0.0
+    },
+    "parte": "ataque",
+    "db": -8,
+    "semitonos": 12,
+    "dura": 0.7,
+    "por": "«sentido»: sale «Tu casa»"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "Si",
+      "vez": 1,
+      "mas": 0.1
+    },
+    "parte": "ataque",
+    "db": -10,
+    "semitonos": -3,
+    "por": "sube la tarjeta con @yosmarrealtor"
+  },
+  {
+    "sonido": "click",
+    "en": {
+      "palabra": "agenda",
+      "vez": 1,
+      "mas": 0.13
+    },
+    "parte": "ataque",
+    "db": -6,
+    "por": "«agenda»: se pulsa el botón"
+  },
+  {
+    "sonido": "ding",
+    "en": {
+      "palabra": "comunidades",
+      "vez": 3,
+      "mas": 0.0
+    },
+    "parte": "ataque",
+    "db": -11,
+    "semitonos": 0,
+    "dura": 0.5,
+    "por": "pin verde de disponible sobre la casa 1"
+  },
+  {
+    "sonido": "ding",
+    "en": {
+      "palabra": "comunidades",
+      "vez": 3,
+      "mas": 0.1
+    },
+    "parte": "ataque",
+    "db": -11,
+    "semitonos": 4,
+    "dura": 0.5,
+    "por": "pin verde de disponible sobre la casa 2"
+  },
+  {
+    "sonido": "ding",
+    "en": {
+      "palabra": "comunidades",
+      "vez": 3,
+      "mas": 0.2
+    },
+    "parte": "ataque",
+    "db": -11,
+    "semitonos": 7,
+    "dura": 0.5,
+    "por": "pin verde de disponible sobre la casa 3"
+  },
+  {
+    "sonido": "golpe",
+    "en": {
+      "palabra": "mudanza",
+      "mas": 0.12
+    },
+    "parte": "ataque",
+    "db": -12,
+    "semitonos": 2,
+    "por": "«mudanza»: cae la caja 1 junto a su puerta"
+  },
+  {
+    "sonido": "golpe",
+    "en": {
+      "palabra": "mudanza",
+      "mas": 0.203
+    },
+    "parte": "ataque",
+    "db": -12,
+    "semitonos": 0,
+    "por": "«mudanza»: cae la caja 2 junto a su puerta"
+  },
+  {
+    "sonido": "golpe",
+    "en": {
+      "palabra": "mudanza",
+      "mas": 0.287
+    },
+    "parte": "ataque",
+    "db": -12,
+    "semitonos": 4,
+    "por": "«mudanza»: cae la caja 3 junto a su puerta"
   }
 ]
