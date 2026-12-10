@@ -1,7 +1,10 @@
 // Casa 55+: lo que se ve. De momento, el gancho: la casa enorme abierta como casa de muñecas,
 // cinco habitaciones vacías y una pareja de 55+ sola en el salón.
 import React from "react";
-import { AbsoluteFill, interpolate, spring, Easing } from "remotion";
+import { AbsoluteFill, interpolate, spring, Easing, staticFile } from "remotion";
+
+// la foto de perfil de Yosmar para el cierre: pon el archivo en medios/ y su nombre aquí (null = el icono de casa)
+const FOTO: string | null = null;
 import { useVoz } from "@motor";
 
 const ORO = "#E9B35A";
@@ -455,8 +458,18 @@ function Cierre({ f, fps, c }: { f: number; fps: number; c: Record<string, numbe
   return (
     <g transform={`translate(540 ${interpolate(sube, [0, 1], [1900, 1262])})`}>
       <rect x={-420} y={-160} width={840} height={335} rx={44} fill="#121418" stroke="#2c3038" strokeWidth={3} />
-      <circle cx={-330} cy={-82} r={44} fill="#1d2027" stroke={ORO} strokeWidth={4} />
-      <path d="M -352 -70 L -330 -100 L -308 -70 L -308 -58 L -352 -58 Z" fill={ORO} />
+      {FOTO ? (
+        <>
+          <clipPath id="fotoYosmar"><circle cx={-330} cy={-82} r={44} /></clipPath>
+          <image href={staticFile(FOTO)} x={-374} y={-126} width={88} height={88} preserveAspectRatio="xMidYMid slice" clipPath="url(#fotoYosmar)" />
+          <circle cx={-330} cy={-82} r={44} fill="none" stroke={ORO} strokeWidth={4} />
+        </>
+      ) : (
+        <>
+          <circle cx={-330} cy={-82} r={44} fill="#1d2027" stroke={ORO} strokeWidth={4} />
+          <path d="M -352 -70 L -330 -100 L -308 -70 L -308 -58 L -352 -58 Z" fill={ORO} />
+        </>
+      )}
       <text x={-264} y={-68} fontFamily="Figtree" fontWeight={800} fontSize={46} fill="#fff">@yosmarrealtor</text>
       <g transform={`translate(0 ${70}) scale(${boton * toque})`}>
         <rect x={-360} y={-62} width={720} height={124} rx={62} fill={ORO} />

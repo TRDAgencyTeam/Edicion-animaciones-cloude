@@ -31,3 +31,4 @@ comunidades 55+ de constructoras (p. ej. Del Webb, Solivita, On Top of the World
 - Se quitó el anillo dorado de «sentido» (no quedaba centrado): ahora sale la etiqueta «Tu casa».
 - Tramo 38–44 s estaba quieto: se añadieron las cajas de «mudanza» y un acercamiento lento.
 - Efectos a unos 14,6 dB por debajo de la voz.
+- El creador: «usa la foto de perfil de Yosmar (de instagram) para el final donde va el arroba de ella». Instagram no deja bajarla sin sesión: se le pide la foto; el cierre ya está preparado (const FOTO).
