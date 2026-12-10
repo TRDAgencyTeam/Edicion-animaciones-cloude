@@ -1,44 +1,44 @@
   0.00 s  pop           el primer fotograma: salen los números de las cinco habitaciones (golpe del gancho)
-  4.47 s  pop           «habitaciones»: late el número 1, vacía
-  4.52 s  pop           «habitaciones»: late el número 2, vacía
-  4.57 s  pop           «habitaciones»: late el número 3, vacía
-  4.62 s  pop           «habitaciones»: late el número 4, vacía
-  4.67 s  pop           «habitaciones»: late el número 5, vacía
-  5.30 s  apagar        «Se trata»: las habitaciones vacías se apagan
-  6.08 s  ding          sale el poste de los 55 junto al camino
-  6.24 s  ding          sale el poste de los 60 junto al camino
-  6.41 s  ding          sale el poste de los 65 junto al camino
-  6.58 s  ding          sale el poste de los 70 junto al camino
-  6.75 s  ding          sale el poste de los 75 junto al camino
-  6.92 s  ding          sale el poste de los 80 junto al camino
- 10.19 s  brillo        «Florida Central»: se enciende la zona en el mapa
- 10.99 s  pop           cae el pin 1 de una comunidad
- 11.07 s  pop           cae el pin 2 de una comunidad
- 11.16 s  pop           cae el pin 3 de una comunidad
- 11.24 s  pop           cae el pin 4 de una comunidad
- 11.32 s  pop           cae el pin 5 de una comunidad
- 11.41 s  pop           cae el pin 6 de una comunidad
- 13.40 s  sello         «cincuenta y cinco»: el sello 55+ cae sobre Florida Central
- 17.41 s  pop           sube el club social
- 18.28 s  splash        aparece la piscina
- 19.03 s  pop           aparece la pista de actividades
- 20.81 s  ding          el camino para pasear se enciende de oro
- 23.39 s  brillo        «disfrutar»: brillan las chispas en la piscina
- 24.36 s  golpe         sale «Jardín» junto a la casa grande
- 24.53 s  golpe         sale «Techo»
- 24.70 s  golpe         sale «Reparaciones»
- 25.75 s  llaves        entra la llave dorada
- 29.21 s  pop           cuelga la etiqueta «Incentivos» de la llave
- 31.04 s  pop           sube la tarjeta de financiamiento
- 32.42 s  ding          «principal»: el ✓ dorado
- 33.06 s  apagar        vuelve la casa grande, sola
- 33.63 s  magia         el wow: la casa grande se encoge y se convierte en su casa en la comunidad
- 35.79 s  ding          «sentido»: sale «Tu casa»
- 38.33 s  pop           sube la tarjeta con @yosmarrealtor
- 41.03 s  golpe         «mudanza»: cae la caja 1 junto a su puerta
- 41.11 s  golpe         «mudanza»: cae la caja 2 junto a su puerta
- 41.20 s  golpe         «mudanza»: cae la caja 3 junto a su puerta
- 41.60 s  click         «agenda»: se pulsa el botón
- 43.37 s  ding          pin verde de disponible sobre la casa 1
- 43.47 s  ding          pin verde de disponible sobre la casa 2
- 43.57 s  ding          pin verde de disponible sobre la casa 3
+  4.09 s  pop           «habitaciones»: late el número 1, vacía
+  4.14 s  pop           «habitaciones»: late el número 2, vacía
+  4.19 s  pop           «habitaciones»: late el número 3, vacía
+  4.24 s  pop           «habitaciones»: late el número 4, vacía
+  4.29 s  pop           «habitaciones»: late el número 5, vacía
+  4.84 s  apagar        «Se trata»: las habitaciones vacías se apagan
+  5.44 s  ding          sale el poste de los 55 junto al camino
+  5.59 s  ding          sale el poste de los 60 junto al camino
+  5.74 s  ding          sale el poste de los 65 junto al camino
+  5.89 s  ding          sale el poste de los 70 junto al camino
+  6.04 s  ding          sale el poste de los 75 junto al camino
+  6.19 s  ding          sale el poste de los 80 junto al camino
+  8.61 s  brillo        «Florida Central»: se enciende la zona en el mapa
+  9.31 s  pop           cae el pin 1 de una comunidad
+  9.39 s  pop           cae el pin 2 de una comunidad
+  9.48 s  pop           cae el pin 3 de una comunidad
+  9.56 s  pop           cae el pin 4 de una comunidad
+  9.64 s  pop           cae el pin 5 de una comunidad
+  9.73 s  pop           cae el pin 6 de una comunidad
+ 11.50 s  sello         «cincuenta y cinco»: el sello 55+ cae sobre Florida Central
+ 14.89 s  pop           sube el club social
+ 15.58 s  splash        aparece la piscina
+ 16.01 s  pop           aparece la pista de actividades
+ 17.39 s  ding          el camino para pasear se enciende de oro
+ 19.65 s  brillo        «disfrutar»: brillan las chispas en la piscina
+ 20.46 s  golpe         sale «Jardín» junto a la casa grande
+ 20.63 s  golpe         sale «Techo»
+ 20.80 s  golpe         sale «Reparaciones»
+ 21.69 s  llaves        entra la llave dorada
+ 24.91 s  pop           cuelga la etiqueta «Incentivos» de la llave
+ 26.90 s  pop           sube la tarjeta de financiamiento
+ 28.02 s  ding          «principal»: el ✓ dorado
+ 28.52 s  apagar        vuelve la casa grande, sola
+ 29.13 s  magia         el wow: la casa grande se encoge y se convierte en su casa en la comunidad
+ 31.37 s  ding          «sentido»: sale «Tu casa»
+ 33.65 s  pop           sube la tarjeta con @yosmarrealtor
+ 36.33 s  golpe         «mudanza»: cae la caja 1 junto a su puerta
+ 36.41 s  golpe         «mudanza»: cae la caja 2 junto a su puerta
+ 36.50 s  golpe         «mudanza»: cae la caja 3 junto a su puerta
+ 36.80 s  click         «agenda»: se pulsa el botón
+ 38.43 s  ding          pin verde de disponible sobre la casa 1
+ 38.53 s  ding          pin verde de disponible sobre la casa 2
+ 38.63 s  ding          pin verde de disponible sobre la casa 3

@@ -32,3 +32,10 @@ comunidades 55+ de constructoras (p. ej. Del Webb, Solivita, On Top of the World
 - Tramo 38–44 s estaba quieto: se añadieron las cajas de «mudanza» y un acercamiento lento.
 - Efectos a unos 14,6 dB por debajo de la voz.
 - El creador: «usa la foto de perfil de Yosmar (de instagram) para el final donde va el arroba de ella». Instagram no deja bajarla sin sesión: se le pide la foto; el cierre ya está preparado (const FOTO).
+- El creador: «dice cincuenta ..... y cinco años, quitar ese espacio muerto», «la piscina y cancha de tenis están por
+  encima de los árboles», «subtitulos se ponen sobre texto, se ve apeñuzcado», «darle más velocidad y dinamismo, full
+  dopamina, retencion», y pasó la foto de Yosmar para el cierre.
+- Cambios de esa ronda: voz a velocidad 1,2 y silencios a 0,12 s (ya sin hueco en «cincuenta y cinco»; 41 s);
+  árboles de delante dibujados después de piscina y pista; comunidad más abajo y una sombra arriba detrás del
+  subtítulo; etiquetas apagadas detrás de la llave; la cámara visita club, piscina y pista en su palabra; golpes de
+  zoom en las palabras clave y entrada con zoom en el primer fotograma; foto de Yosmar en el cierre (medios/yosmar.jpg).

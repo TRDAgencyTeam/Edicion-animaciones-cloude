@@ -84,7 +84,7 @@
   },
   {
     "sonido": "ding",
-    "en": 6.085,
+    "en": 5.447,
     "parte": "ataque",
     "db": -11,
     "semitonos": 0,
@@ -93,7 +93,7 @@
   },
   {
     "sonido": "ding",
-    "en": 6.253,
+    "en": 5.598,
     "parte": "ataque",
     "db": -11,
     "semitonos": 2,
@@ -102,7 +102,7 @@
   },
   {
     "sonido": "ding",
-    "en": 6.422,
+    "en": 5.749,
     "parte": "ataque",
     "db": -11,
     "semitonos": 4,
@@ -111,7 +111,7 @@
   },
   {
     "sonido": "ding",
-    "en": 6.59,
+    "en": 5.901,
     "parte": "ataque",
     "db": -11,
     "semitonos": 5,
@@ -120,7 +120,7 @@
   },
   {
     "sonido": "ding",
-    "en": 6.758,
+    "en": 6.052,
     "parte": "ataque",
     "db": -11,
     "semitonos": 7,
@@ -129,7 +129,7 @@
   },
   {
     "sonido": "ding",
-    "en": 6.926,
+    "en": 6.204,
     "parte": "ataque",
     "db": -11,
     "semitonos": 9,

@@ -7,8 +7,8 @@
     "estabilidad": 0.45,
     "similitud": 0.8,
     "estilo": 0.25,
-    "velocidad": 1.15,
-    "pausa": 0.22
+    "velocidad": 1.2,
+    "pausa": 0.12
   },
   "subtitulo": {
     "borde": true

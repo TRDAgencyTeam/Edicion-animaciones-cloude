@@ -4,7 +4,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, spring, Easing, staticFile } from "remotion";
 
 // la foto de perfil de Yosmar para el cierre: pon el archivo en medios/ y su nombre aquí (null = el icono de casa)
-const FOTO: string | null = null;
+const FOTO: string | null = "yosmar.jpg";
 import { useVoz } from "@motor";
 
 const ORO = "#E9B35A";
@@ -307,6 +307,16 @@ function Comunidad({ f, fps, c, resalta, disponibles, rotulos, tuCasa, paseo, mu
     return poly(pr, [[x0 - dx, y0 - dy, 0.02], [x1 - dx, y1 - dy, 0.02], [x1 + dx, y1 + dy, 0.02], [x0 + dx, y0 + dy, 0.02]]);
   };
   const arboles: [number, number][] = [[0.2, 4], [0.2, 8], [0.2, 12], [4, 15.8], [8, 15.8], [15.8, 4], [15.8, 7.5], [4, 0.2], [8, 0.2], [12, 0.2]];
+  const arbol = ([x, y]: [number, number], i: number) => {
+    const [tx, ty] = pr([x, y, 0]);
+    return (
+      <g key={`${x}-${y}`}>
+        <rect x={tx - 4} y={ty - 40} width={8} height={40} fill="#4b3a2a" />
+        <circle cx={tx} cy={ty - 58} r={26} fill="#2f6b45" />
+        <circle cx={tx - 8} cy={ty - 66} r={12} fill="#3f8a59" />
+      </g>
+    );
+  };
   const ruta = c.caminar + 6;
   const andando = Math.max(0, f - ruta) * 0.045;
   const [ax, ay] = enRuta(6 + andando);
@@ -322,16 +332,7 @@ function Comunidad({ f, fps, c, resalta, disponibles, rotulos, tuCasa, paseo, mu
       <polygon points={poly(pr, [[L, 0, 0], [L, L, 0], [L, L, -0.6], [L, 0, -0.6]])} fill="#0e1510" />
       {/* el camino para pasear: se enciende en «caminar» */}
       {RUTA.map((p, i) => <polygon key={i} points={tira(p, RUTA[(i + 1) % 4])} fill={interpolate(cam, [0, 1], [0, 1]) > 0.5 ? ORO : "#3a3d34"} opacity={0.5 + 0.5 * cam} />)}
-      {arboles.map(([x, y], i) => {
-        const [tx, ty] = pr([x, y, 0]);
-        return (
-          <g key={i}>
-            <rect x={tx - 4} y={ty - 40} width={8} height={40} fill="#4b3a2a" />
-            <circle cx={tx} cy={ty - 58} r={26} fill="#2f6b45" />
-            <circle cx={tx - 8} cy={ty - 66} r={12} fill="#3f8a59" />
-          </g>
-        );
-      })}
+      {arboles.filter(([x, y]) => x < 15 && y < 15).map(arbol)}
       {/* club social */}
       {club > 0.01 && (
         <g>
@@ -358,6 +359,8 @@ function Comunidad({ f, fps, c, resalta, disponibles, rotulos, tuCasa, paseo, mu
           <Caja pr={pr} x={2.1} y={11.45} z={0} w={4.8} d={0.1} h={0.6} top="#f4f4f4" left="#cfd4d6" right="#aab0b3" />
         </g>
       )}
+      {/* los árboles de las orillas de delante van por encima de la piscina y la pista */}
+      {arboles.filter(([x, y]) => x >= 15 || y >= 15).map(arbol)}
       {CASAS.map(([x, y], i) => (
         <CasaChica key={i} pr={pr} x={x} y={y} luz={i === MI_CASA ? resalta : 0} />
       ))}
@@ -396,7 +399,7 @@ function Comunidad({ f, fps, c, resalta, disponibles, rotulos, tuCasa, paseo, mu
       <Etiqueta x={acx + 60} y={acy - 110} texto="Actividades" e={act * rotulos} />
       <Etiqueta x={cax + 10} y={cay - 120} texto="Caminar" e={spring({ frame: f - c.caminar, fps, config: { damping: 13 } }) * rotulos} />
       {(() => {
-        const [hx, hy] = pr([CASAS[MI_CASA][0] + 1.25, CASAS[MI_CASA][1] + 1.25, 3.4]);
+        const [hx, hy] = pr([CASAS[MI_CASA][0] + 4.6, CASAS[MI_CASA][1] + 0.6, 2.2]);
         return <Etiqueta x={hx} y={hy - 30} texto="Tu casa" e={spring({ frame: f - tuCasa, fps, config: { damping: 11 } }) * interpolate(f, [disponibles - 12, disponibles], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />;
       })()}
     </g>
@@ -409,10 +412,10 @@ function Llave({ f, fps, c }: { f: number; fps: number; c: Record<string, number
   const etiqueta = spring({ frame: f - c.incentivos, fps, config: { damping: 7, stiffness: 120 } });
   const tarjeta = spring({ frame: f - c.financiamiento, fps, config: { damping: 15 } });
   const check = spring({ frame: f - c.principal, fps, config: { damping: 10 } });
-  const giro = interpolate(entra, [0, 1], [-40, -18]);
+  const giro = interpolate(entra, [0, 1], [-40, -18]) + Math.sin(f / 22) * 3;
   return (
     <g>
-      <g transform={`translate(${interpolate(entra, [0, 1], [1300, 470])} 760) rotate(${giro})`}>
+      <g transform={`translate(${interpolate(entra, [0, 1], [1300, 470])} 860) rotate(${giro})`}>
         <circle cx={-170} cy={0} r={95} fill="none" stroke="url(#oroLlave)" strokeWidth={42} />
         <rect x={-80} y={-22} width={360} height={44} rx={8} fill="url(#oroLlave)" />
         <rect x={190} y={18} width={34} height={60} rx={4} fill="url(#oroLlave)" />
@@ -433,7 +436,7 @@ function Llave({ f, fps, c }: { f: number; fps: number; c: Record<string, number
       {/* la letra pequeña, dicha en voz alta */}
       {[["Según la comunidad", c.dependiendo], ["y la constructora", c.constructora]].map(([t, fr], i) => {
         const e = spring({ frame: f - (fr as number), fps, config: { damping: 14 } });
-        return <Etiqueta key={i} x={540} y={560 + i * 90} texto={t as string} e={e} gris />;
+        return <Etiqueta key={i} x={540} y={630 + i * 88} texto={t as string} e={e} gris />;
       })}
       {tarjeta > 0.01 && (
         <g transform={`translate(540 ${interpolate(tarjeta, [0, 1], [1700, 1240])})`}>
@@ -502,27 +505,47 @@ export default function Video() {
   const cierre = k(c.si - 4, c.si + 18);
 
   const [pinX, pinY] = geo(PINES[0][0], PINES[0][1]);
-  const mapaZoom = interpolate(mapaIn, [0, 1], [1.4, 1]) * interpolate(mapaOut, [0, 1], [1, 5]);
-  const comZoom = interpolate(comIn, [0, 1], [0.7, 1.3]);
+  const mapaZoom = interpolate(mapaIn, [0, 1], [1.4, 1]) * interpolate(mapaOut, [0, 1], [1, 5]) * interpolate(f, [c.comunidades, c.comunidades2], [1, 1.1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const comZoom = interpolate(comIn, [0, 1], [0.7, 1]);
+  // la cámara visita cada cosa en su palabra: el club, la piscina, la pista; en «caminar» vuelve a verlo todo
+  const visitas: [number, P3, number][] = [
+    [c.comunidades2, [8, 8, 0], 1.2], [c.sociales - 4, [5, 5, 1.5], 1.38], [c.piscinas - 4, [11, 4.6, 0], 1.38],
+    [c.actividades - 4, [5, 11, 0], 1.38], [c.caminar - 4, [8, 8, 0], 1.2],
+  ];
+  const ent: number[] = [], vx: number[] = [], vy: number[] = [], vz: number[] = [];
+  visitas.forEach(([t, p, z]) => { const [px, py] = CP(p); ent.push(t, t + 16); vx.push(px, px); vy.push(py, py); vz.push(z, z); });
+  vx.shift(); vy.shift(); vz.shift(); ent.shift();
+  const ease = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const, easing: Easing.inOut(Easing.cubic) };
+  const camX = interpolate(f, ent.slice(0, -1), vx.slice(0, -1), ease), camY = interpolate(f, ent.slice(0, -1), vy.slice(0, -1), ease);
+  const camZ = interpolate(f, ent.slice(0, -1), vz.slice(0, -1), ease);
   // la comunidad: entera; en «mantener» baja a la mitad de abajo; al final, a la casa de la pareja
   const [mx, my] = CP([CASAS[MI_CASA][0] + 1.25, CASAS[MI_CASA][1] + 1.25, 0]);
   const vuelta = f >= grande ? encoge : 0;
-  const comTx = `translate(540 ${900 + 430 * divide * (1 - vuelta) - 40 * cierre}) scale(${comZoom * (1 - 0.42 * divide * (1 - vuelta)) * (1 + 0.1 * vuelta) * interpolate(f, [c.si, c.si + 480], [1, 1.1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}) translate(${-interpolate(vuelta, [0, 1], [540, mx - 60])} ${-interpolate(vuelta, [0, 1], [900, my - 60])})`;
+  const comTx = `translate(540 ${1010 + 170 * divide * (1 - vuelta) - 170 * cierre}) scale(${(1 - 0.12 * cierre) * comZoom * interpolate(divide, [0, 1], [camZ, 0.66]) * (1 - vuelta) + vuelta * 1.32 * comZoom * (1 + 0 * divide) * (1 + 0.1 * vuelta) * interpolate(f, [c.si, c.si + 480], [1, 1.1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}) translate(${-interpolate(vuelta, [0, 1], [interpolate(divide, [0, 1], [camX, 540]), mx - 60])} ${-interpolate(vuelta, [0, 1], [interpolate(divide, [0, 1], [camY, 900]), my - 60])})`;
   const comOp = comIn * (f >= grande ? encoge : 1 - 0.75 * llaveIn);
   // la casa grande: arriba en «mantener»; sola y entera en «el objetivo»; se encoge en «Es comprar una casa»
-  const casaArriba = `translate(540 690) scale(0.72) translate(-540 -820)`;
+  const casaArriba = `translate(540 640) scale(0.7) translate(-540 -820)`;
   const casaSola = `translate(540 ${880 - 200 * encoge}) scale(${1.05 * (1 - 0.85 * encoge)}) translate(-540 -820)`;
   const casaOp = f >= grande ? (1 - encoge) * k(grande, grande + 10) : divide * (1 - 0.75 * llaveIn);
 
+  const golpes = [cue("habitaciones"), c.florida, c.c55, c.sociales, c.piscinas, c.actividades, c.caminar, c.enorme, c.incentivos, c.principal, c.es2 + 26, c.sentido, c.mudanza, c.agenda, c.comunidades3];
+  const golpe = golpes.reduce((acc, g) => {
+    const d = f - g;
+    return acc + (d < 0 ? 0 : d < 3 ? (d / 3) * 0.04 : 0.04 * Math.exp(-(d - 3) / 9));
+  }, 0);
+  const entrada = interpolate(f, [0, 14], [1.14, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const kick = (1 + golpe) * entrada;
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 55%, #2a2116 0%, #0d0e11 55%, #08090b 100%)" }}>
       <svg width={1080} height={1920} viewBox="0 0 1080 1920">
+        <g transform={`translate(540 960) scale(${kick}) translate(-540 -960)`}>
         <defs>
           <linearGradient id="parLuz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2c3340" /><stop offset="1" stopColor="#1d222b" /></linearGradient>
           <radialGradient id="halo"><stop offset="0" stopColor="#f3c27a" stopOpacity="0.35" /><stop offset="1" stopColor="#f3c27a" stopOpacity="0" /></radialGradient>
           <linearGradient id="sueloSalon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#8a6338" /><stop offset="1" stopColor="#5e4226" /></linearGradient>
           <linearGradient id="camino" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stopColor="#c98f3c" /><stop offset="0.85" stopColor="#E9B35A" /><stop offset="1" stopColor="#E9B35A" stopOpacity="0" /></linearGradient>
           <linearGradient id="piso" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#08090b" stopOpacity="0" /><stop offset="0.45" stopColor="#08090b" stopOpacity="0.92" /><stop offset="1" stopColor="#08090b" /></linearGradient>
+          <linearGradient id="sombraArriba" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#090a0d" stopOpacity="0.95" /><stop offset="0.5" stopColor="#090a0d" stopOpacity="0.8" /><stop offset="1" stopColor="#090a0d" stopOpacity="0" /></linearGradient>
           <radialGradient id="zonaCentral"><stop offset="0" stopColor="#E9B35A" stopOpacity="0.45" /><stop offset="1" stopColor="#E9B35A" stopOpacity="0.05" /></radialGradient>
           <linearGradient id="agua" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#5fd0ee" /><stop offset="1" stopColor="#1f8fb8" /></linearGradient>
           <linearGradient id="oroLlave" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#ffe3a3" /><stop offset="0.5" stopColor="#E9B35A" /><stop offset="1" stopColor="#a8742c" /></linearGradient>
@@ -543,11 +566,11 @@ export default function Video() {
           </g>
         )}
         {f < grande && divide > 0.01 && ["Jardín", "Techo", "Reparaciones"].map((t, i) => (
-          <Etiqueta key={t} x={[250, 830, 540][i]} y={[580, 620, 930][i]} texto={t} e={spring({ frame: f - c.mantener - 4 - i * 6, fps, config: { damping: 13 } }) * (1 - llaveIn)} gris />
+          <Etiqueta key={t} x={[230, 850, 850][i]} y={[560, 600, 820][i]} texto={t} e={spring({ frame: f - c.mantener - 4 - i * 6, fps, config: { damping: 13 } }) * (1 - llaveIn)} gris />
         ))}
         {comOp > 0.001 && (
           <g opacity={comOp} transform={comTx}>
-            <Comunidad f={f} fps={fps} c={c} resalta={f >= grande ? encoge : 0} disponibles={c.comunidades3} rotulos={1 - (f >= grande ? encoge : 0)} tuCasa={c.sentido} paseo={f >= grande ? 0 : 1} mudanza={c.mudanza} />
+            <Comunidad f={f} fps={fps} c={c} resalta={f >= grande ? encoge : 0} disponibles={c.comunidades3} rotulos={(1 - (f >= grande ? encoge : 0)) * (f >= grande ? 1 : 1 - llaveIn)} tuCasa={c.sentido} paseo={f >= grande ? 0 : 1} mudanza={c.mudanza} />
             {f >= grande && encoge > 0.3 && (
               <g>
                 <Persona x={mx - 120} y={my + 70} alto={96} pelo="#cfcfd2" ropa="#5b7a9a" />
@@ -561,6 +584,9 @@ export default function Video() {
             <Llave f={f} fps={fps} c={c} />
           </g>
         )}
+        </g>
+        {/* una sombra suave detrás del subtítulo, para que nunca se lea encima de algo */}
+        <rect x={0} y={0} width={1080} height={600} fill="url(#sombraArriba)" />
         {cierre > 0.001 && <Cierre f={f} fps={fps} c={c} />}
       </svg>
     </AbsoluteFill>
