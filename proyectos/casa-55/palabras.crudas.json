@@ -1,0 +1,695 @@
+{
+ "duracion": 56.084898,
+ "palabras": [
+  {
+   "texto": "Después",
+   "inicio": 0.08,
+   "fin": 0.42
+  },
+  {
+   "texto": "de",
+   "inicio": 0.44,
+   "fin": 0.5
+  },
+  {
+   "texto": "los",
+   "inicio": 0.54,
+   "fin": 0.64
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 0.7,
+   "fin": 1.08
+  },
+  {
+   "texto": "y",
+   "inicio": 1.14,
+   "fin": 1.16
+  },
+  {
+   "texto": "cinco,",
+   "inicio": 1.24,
+   "fin": 1.56
+  },
+  {
+   "texto": "comprar",
+   "inicio": 1.92,
+   "fin": 2.28
+  },
+  {
+   "texto": "casa",
+   "inicio": 2.38,
+   "fin": 2.68
+  },
+  {
+   "texto": "deja",
+   "inicio": 2.92,
+   "fin": 3.12
+  },
+  {
+   "texto": "de",
+   "inicio": 3.16,
+   "fin": 3.24
+  },
+  {
+   "texto": "tratarse",
+   "inicio": 3.28,
+   "fin": 3.72
+  },
+  {
+   "texto": "únicamente",
+   "inicio": 3.88,
+   "fin": 4.42
+  },
+  {
+   "texto": "de",
+   "inicio": 4.46,
+   "fin": 4.52
+  },
+  {
+   "texto": "tener",
+   "inicio": 4.58,
+   "fin": 4.84
+  },
+  {
+   "texto": "más",
+   "inicio": 4.9,
+   "fin": 5.04
+  },
+  {
+   "texto": "habitaciones.",
+   "inicio": 5.08,
+   "fin": 5.76
+  },
+  {
+   "texto": "Se",
+   "inicio": 6.44,
+   "fin": 6.52
+  },
+  {
+   "texto": "trata",
+   "inicio": 6.58,
+   "fin": 6.84
+  },
+  {
+   "texto": "de",
+   "inicio": 6.88,
+   "fin": 7
+  },
+  {
+   "texto": "cómo",
+   "inicio": 7.06,
+   "fin": 7.24
+  },
+  {
+   "texto": "quieres",
+   "inicio": 7.32,
+   "fin": 7.62
+  },
+  {
+   "texto": "vivir",
+   "inicio": 7.66,
+   "fin": 7.98
+  },
+  {
+   "texto": "los",
+   "inicio": 8.06,
+   "fin": 8.18
+  },
+  {
+   "texto": "próximos",
+   "inicio": 8.26,
+   "fin": 8.7
+  },
+  {
+   "texto": "años.",
+   "inicio": 8.78,
+   "fin": 9.08
+  },
+  {
+   "texto": "Y",
+   "inicio": 9.8,
+   "fin": 9.84
+  },
+  {
+   "texto": "por",
+   "inicio": 9.92,
+   "fin": 10.02
+  },
+  {
+   "texto": "eso",
+   "inicio": 10.06,
+   "fin": 10.22
+  },
+  {
+   "texto": "existen",
+   "inicio": 10.26,
+   "fin": 10.66
+  },
+  {
+   "texto": "comunidades",
+   "inicio": 10.74,
+   "fin": 11.32
+  },
+  {
+   "texto": "en",
+   "inicio": 11.38,
+   "fin": 11.5
+  },
+  {
+   "texto": "Florida",
+   "inicio": 11.54,
+   "fin": 11.84
+  },
+  {
+   "texto": "Central",
+   "inicio": 11.92,
+   "fin": 12.3
+  },
+  {
+   "texto": "diseñadas",
+   "inicio": 12.76,
+   "fin": 13.32
+  },
+  {
+   "texto": "específicamente",
+   "inicio": 13.5,
+   "fin": 14.48
+  },
+  {
+   "texto": "para",
+   "inicio": 14.74,
+   "fin": 14.9
+  },
+  {
+   "texto": "personas",
+   "inicio": 14.96,
+   "fin": 15.42
+  },
+  {
+   "texto": "de",
+   "inicio": 15.46,
+   "fin": 15.52
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 15.58,
+   "fin": 16.02
+  },
+  {
+   "texto": "y",
+   "inicio": 16.059,
+   "fin": 16.1
+  },
+  {
+   "texto": "cinco",
+   "inicio": 16.18,
+   "fin": 16.44
+  },
+  {
+   "texto": "años",
+   "inicio": 16.54,
+   "fin": 16.88
+  },
+  {
+   "texto": "o",
+   "inicio": 16.92,
+   "fin": 16.96
+  },
+  {
+   "texto": "más.",
+   "inicio": 17.04,
+   "fin": 17.28
+  },
+  {
+   "texto": "Comunidades",
+   "inicio": 18.2,
+   "fin": 18.76
+  },
+  {
+   "texto": "donde",
+   "inicio": 18.8,
+   "fin": 19
+  },
+  {
+   "texto": "puedes",
+   "inicio": 19.08,
+   "fin": 19.32
+  },
+  {
+   "texto": "encontrar",
+   "inicio": 19.38,
+   "fin": 19.92
+  },
+  {
+   "texto": "áreas",
+   "inicio": 19.98,
+   "fin": 20.22
+  },
+  {
+   "texto": "sociales,",
+   "inicio": 20.26,
+   "fin": 20.8
+  },
+  {
+   "texto": "piscinas,",
+   "inicio": 21.14,
+   "fin": 21.68
+  },
+  {
+   "texto": "actividades,",
+   "inicio": 22.2,
+   "fin": 22.86
+  },
+  {
+   "texto": "espacios",
+   "inicio": 23.28,
+   "fin": 23.72
+  },
+  {
+   "texto": "para",
+   "inicio": 23.78,
+   "fin": 23.92
+  },
+  {
+   "texto": "caminar",
+   "inicio": 24,
+   "fin": 24.42
+  },
+  {
+   "texto": "y",
+   "inicio": 24.54,
+   "fin": 24.58
+  },
+  {
+   "texto": "un",
+   "inicio": 24.64,
+   "fin": 24.7
+  },
+  {
+   "texto": "estilo",
+   "inicio": 24.74,
+   "fin": 25.08
+  },
+  {
+   "texto": "de",
+   "inicio": 25.12,
+   "fin": 25.2
+  },
+  {
+   "texto": "vida",
+   "inicio": 25.24,
+   "fin": 25.44
+  },
+  {
+   "texto": "mucho",
+   "inicio": 25.52,
+   "fin": 25.74
+  },
+  {
+   "texto": "más",
+   "inicio": 25.82,
+   "fin": 25.96
+  },
+  {
+   "texto": "enfocado",
+   "inicio": 26,
+   "fin": 26.52
+  },
+  {
+   "texto": "en",
+   "inicio": 26.56,
+   "fin": 26.66
+  },
+  {
+   "texto": "disfrutar",
+   "inicio": 26.7,
+   "fin": 27.26
+  },
+  {
+   "texto": "que",
+   "inicio": 27.72,
+   "fin": 27.8
+  },
+  {
+   "texto": "en",
+   "inicio": 27.84,
+   "fin": 27.94
+  },
+  {
+   "texto": "mantener",
+   "inicio": 27.98,
+   "fin": 28.4
+  },
+  {
+   "texto": "una",
+   "inicio": 28.46,
+   "fin": 28.56
+  },
+  {
+   "texto": "propiedad",
+   "inicio": 28.66,
+   "fin": 29.06
+  },
+  {
+   "texto": "enorme.",
+   "inicio": 29.12,
+   "fin": 29.5
+  },
+  {
+   "texto": "Además,",
+   "inicio": 30.28,
+   "fin": 30.7
+  },
+  {
+   "texto": "dependiendo",
+   "inicio": 31.18,
+   "fin": 31.72
+  },
+  {
+   "texto": "de",
+   "inicio": 31.76,
+   "fin": 31.82
+  },
+  {
+   "texto": "la",
+   "inicio": 31.86,
+   "fin": 31.92
+  },
+  {
+   "texto": "comunidad",
+   "inicio": 31.98,
+   "fin": 32.52
+  },
+  {
+   "texto": "y",
+   "inicio": 32.58,
+   "fin": 32.619
+  },
+  {
+   "texto": "la",
+   "inicio": 32.659,
+   "fin": 32.7
+  },
+  {
+   "texto": "constructora,",
+   "inicio": 32.78,
+   "fin": 33.42
+  },
+  {
+   "texto": "pueden",
+   "inicio": 33.88,
+   "fin": 34.08
+  },
+  {
+   "texto": "existir",
+   "inicio": 34.12,
+   "fin": 34.52
+  },
+  {
+   "texto": "incentivos",
+   "inicio": 34.56,
+   "fin": 35.2
+  },
+  {
+   "texto": "especiales",
+   "inicio": 35.26,
+   "fin": 35.96
+  },
+  {
+   "texto": "y",
+   "inicio": 36.02,
+   "fin": 36.06
+  },
+  {
+   "texto": "alternativas",
+   "inicio": 36.12,
+   "fin": 36.86
+  },
+  {
+   "texto": "de",
+   "inicio": 36.9,
+   "fin": 36.96
+  },
+  {
+   "texto": "financiamiento",
+   "inicio": 37.04,
+   "fin": 37.8
+  },
+  {
+   "texto": "para",
+   "inicio": 37.86,
+   "fin": 38.02
+  },
+  {
+   "texto": "vivienda",
+   "inicio": 38.06,
+   "fin": 38.42
+  },
+  {
+   "texto": "principal.",
+   "inicio": 38.48,
+   "fin": 39
+  },
+  {
+   "texto": "El",
+   "inicio": 39.9,
+   "fin": 39.94
+  },
+  {
+   "texto": "objetivo",
+   "inicio": 40,
+   "fin": 40.42
+  },
+  {
+   "texto": "no",
+   "inicio": 40.52,
+   "fin": 40.66
+  },
+  {
+   "texto": "es",
+   "inicio": 40.7,
+   "fin": 40.9
+  },
+  {
+   "texto": "comprar",
+   "inicio": 40.94,
+   "fin": 41.28
+  },
+  {
+   "texto": "más",
+   "inicio": 41.32,
+   "fin": 41.46
+  },
+  {
+   "texto": "casa.",
+   "inicio": 41.54,
+   "fin": 41.78
+  },
+  {
+   "texto": "Es",
+   "inicio": 42.56,
+   "fin": 42.66
+  },
+  {
+   "texto": "comprar",
+   "inicio": 42.7,
+   "fin": 42.96
+  },
+  {
+   "texto": "una",
+   "inicio": 43.02,
+   "fin": 43.12
+  },
+  {
+   "texto": "casa",
+   "inicio": 43.2,
+   "fin": 43.46
+  },
+  {
+   "texto": "que",
+   "inicio": 43.52,
+   "fin": 43.62
+  },
+  {
+   "texto": "tenga",
+   "inicio": 43.66,
+   "fin": 43.84
+  },
+  {
+   "texto": "sentido",
+   "inicio": 43.92,
+   "fin": 44.4
+  },
+  {
+   "texto": "para",
+   "inicio": 44.44,
+   "fin": 44.58
+  },
+  {
+   "texto": "la",
+   "inicio": 44.62,
+   "fin": 44.68
+  },
+  {
+   "texto": "etapa",
+   "inicio": 44.72,
+   "fin": 45
+  },
+  {
+   "texto": "de",
+   "inicio": 45.02,
+   "fin": 45.1
+  },
+  {
+   "texto": "vida",
+   "inicio": 45.14,
+   "fin": 45.3
+  },
+  {
+   "texto": "en",
+   "inicio": 45.32,
+   "fin": 45.38
+  },
+  {
+   "texto": "la",
+   "inicio": 45.42,
+   "fin": 45.48
+  },
+  {
+   "texto": "que",
+   "inicio": 45.54,
+   "fin": 45.58
+  },
+  {
+   "texto": "estás.",
+   "inicio": 45.62,
+   "fin": 45.98
+  },
+  {
+   "texto": "Si",
+   "inicio": 46.8,
+   "fin": 46.86
+  },
+  {
+   "texto": "tienes",
+   "inicio": 46.92,
+   "fin": 47.16
+  },
+  {
+   "texto": "más",
+   "inicio": 47.2,
+   "fin": 47.38
+  },
+  {
+   "texto": "de",
+   "inicio": 47.4,
+   "fin": 47.48
+  },
+  {
+   "texto": "cincuenta",
+   "inicio": 47.52,
+   "fin": 47.94
+  },
+  {
+   "texto": "y",
+   "inicio": 47.98,
+   "fin": 48.02
+  },
+  {
+   "texto": "cinco",
+   "inicio": 48.08,
+   "fin": 48.34
+  },
+  {
+   "texto": "años",
+   "inicio": 48.42,
+   "fin": 48.68
+  },
+  {
+   "texto": "y",
+   "inicio": 49.04,
+   "fin": 49.06
+  },
+  {
+   "texto": "estás",
+   "inicio": 49.1,
+   "fin": 49.36
+  },
+  {
+   "texto": "evaluando",
+   "inicio": 49.42,
+   "fin": 49.86
+  },
+  {
+   "texto": "una",
+   "inicio": 49.92,
+   "fin": 50.02
+  },
+  {
+   "texto": "mudanza,",
+   "inicio": 50.08,
+   "fin": 50.54
+  },
+  {
+   "texto": "agenda",
+   "inicio": 51.06,
+   "fin": 51.4
+  },
+  {
+   "texto": "una",
+   "inicio": 51.46,
+   "fin": 51.58
+  },
+  {
+   "texto": "asesoría",
+   "inicio": 51.62,
+   "fin": 52.12
+  },
+  {
+   "texto": "y",
+   "inicio": 52.54,
+   "fin": 52.58
+  },
+  {
+   "texto": "te",
+   "inicio": 52.62,
+   "fin": 52.7
+  },
+  {
+   "texto": "mostramos",
+   "inicio": 52.74,
+   "fin": 53.2
+  },
+  {
+   "texto": "las",
+   "inicio": 53.24,
+   "fin": 53.36
+  },
+  {
+   "texto": "comunidades",
+   "inicio": 53.42,
+   "fin": 53.92
+  },
+  {
+   "texto": "que",
+   "inicio": 53.96,
+   "fin": 54.02
+  },
+  {
+   "texto": "actualmente",
+   "inicio": 54.08,
+   "fin": 54.66
+  },
+  {
+   "texto": "tienen",
+   "inicio": 54.72,
+   "fin": 54.98
+  },
+  {
+   "texto": "disponibilidad.",
+   "inicio": 55.02,
+   "fin": 55.82
+  }
+ ]
+}

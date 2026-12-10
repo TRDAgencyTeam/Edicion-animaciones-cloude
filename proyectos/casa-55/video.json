@@ -1,13 +1,16 @@
 {
   "titulo": "Guion 3 de Yosmar: tu próxima etapa de vida no necesita una casa más grande (compradores 55+, Florida Central)",
   "voz": {
-    "id": "851ejYcv2BoNPjrkw93G",
-    "nombre": "Tony (ElevenLabs, voz de España, expresiva y rápida)",
-    "modelo": "eleven_v4",
-    "estabilidad": 0.35,
-    "similitud": 0.7,
-    "estilo": 0,
-    "velocidad": 1,
-    "pausa": 0.2
+    "id": "2rigMbVWLdqtBSCahJFX",
+    "nombre": "Tatiana Martin (ElevenLabs, español latino neutro, madura y serena)",
+    "modelo": "eleven_multilingual_v2",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.2,
+    "velocidad": 1.08,
+    "pausa": 0.22
+  },
+  "subtitulo": {
+    "borde": true
   }
 }

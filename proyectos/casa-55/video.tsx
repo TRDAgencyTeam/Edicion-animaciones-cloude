@@ -17,6 +17,14 @@ const RW = 4.6, RD = 4.6; // habitación: ancho y fondo
 const COLS = 3, FILAS = 2;
 const ALTO = 2.6, BAJO = 0.9; // paredes del fondo enteras; tabiques bajos, como una maqueta abierta
 
+const L = COLS * RW, D = FILAS * RD;
+const PR = mk(50, W / 2 - ((L - D) * C * 50) / 2, 560);
+const SALON = { c: 1, r: 1 };
+const CAMINO_X = L + 1.8; // el camino dorado sale junto a la casa y se va hacia arriba, hacia lo que viene
+const CAMINO_Y0 = D + 0.8;
+const EDADES = [55, 60, 65, 70, 75, 80];
+const edadY = (i: number) => CAMINO_Y0 - 1.6 - i * 5.2;
+
 function Caja({ pr, x, y, z, w, d, h, top, left, right }: { pr: ReturnType<typeof mk>; x: number; y: number; z: number; w: number; d: number; h: number; top: string; left: string; right: string }) {
   return (
     <g>
@@ -41,11 +49,8 @@ function Persona({ x, y, alto, pelo, ropa, giro = 0 }: { x: number; y: number; a
   );
 }
 
-function Casa({ f, fps }: { f: number; fps: number }) {
-  const s = 50;
-  const L = COLS * RW, D = FILAS * RD;
-  const pr = mk(s, W / 2 - ((L - D) * C * s) / 2, 560);
-  const SALON = { c: 1, r: 1 };
+function Casa({ f, fps, pulso, apaga }: { f: number; fps: number; pulso: number; apaga: number }) {
+  const pr = PR;
   const orden: { c: number; r: number }[] = [];
   for (let r = 0; r < FILAS; r++) for (let c = 0; c < COLS; c++) orden.push({ c, r });
   orden.sort((p, q) => p.c + p.r - (q.c + q.r) || p.r - q.r);
@@ -87,21 +92,25 @@ function Casa({ f, fps }: { f: number; fps: number }) {
   );
   const base = <polygon points={poly(pr, [[-0.9, -0.9, -0.02], [L + 0.9, -0.9, -0.02], [L + 0.9, D + 0.9, -0.02], [-0.9, D + 0.9, -0.02]])} fill="#17231b" />;
   const [px, py] = pr([SALON.c * RW + 2.9, SALON.r * RD + 3.2, 0]);
+  const sombra = <polygon points={poly(pr, [[0, 0, 0.01], [L, 0, 0.01], [L, D, 0.01], [0, D, 0.01]])} fill="#000" opacity={0} />;
   return (
     <g>
       {base}
-      {piezas}
-      {bordes}
+      {sombra}
+      <g opacity={1 - 0.55 * apaga}>
+        {piezas}
+        {bordes}
+      </g>
       {/* la luz cálida del salón, donde está la vida */}
-      <ellipse cx={px - 10} cy={py - 60} rx={230} ry={140} fill="url(#halo)" />
-      <Persona x={px - 34} y={py} alto={130} pelo="#cfcfd2" ropa="#5b7a9a" />
-      <Persona x={px + 30} y={py + 10} alto={122} pelo="#e7e3dd" ropa="#b0645a" />
+      <ellipse cx={px - 10} cy={py - 60} rx={230} ry={140} fill="url(#halo)" opacity={1 - apaga} />
       {[...numero.entries()].map(([k, i]) => {
         const c = +k[0], r = +k[1];
         const [tx, ty] = pr([c * RW + 2.3, r * RD + 1.9, 1.9]);
-        const e = spring({ frame: f - (i - 1) * 5, fps, config: { damping: 14 } });
+        const e = spring({ frame: f + 14 - (i - 1) * 4, fps, config: { damping: 14 } });
+        // en «habitaciones» laten uno detrás de otro: todas vacías
+        const late = 1 + 0.28 * Math.max(0, Math.sin(Math.min(Math.PI, Math.max(0, pulso - (i - 1) * 3) / 9 * Math.PI)));
         return (
-          <g key={k} transform={`translate(${tx},${ty}) scale(${e})`}>
+          <g key={k} transform={`translate(${tx},${ty}) scale(${e * late * (1 - apaga)})`}>
             <circle r={36} fill="#111" stroke={ORO} strokeWidth={4} />
             <text y={14} textAnchor="middle" fontFamily="Figtree" fontWeight={800} fontSize={42} fill={ORO}>{i}</text>
           </g>
@@ -111,10 +120,57 @@ function Casa({ f, fps }: { f: number; fps: number }) {
   );
 }
 
+function Camino({ largo }: { largo: number }) {
+  // el camino dorado de los próximos años: crece por delante de la pareja
+  const y0 = CAMINO_Y0, y1 = y0 - largo, X = CAMINO_X;
+  if (largo <= 0) return null;
+  return (
+    <g>
+      <polygon points={poly(PR, [[X - 0.9, y0, 0], [X + 0.9, y0, 0], [X + 0.9, y1, 0], [X - 0.9, y1, 0]])} fill="url(#camino)" />
+      <polygon points={poly(PR, [[X - 0.06, y0, 0.01], [X + 0.06, y0, 0.01], [X + 0.06, y1, 0.01], [X - 0.06, y1, 0.01]])} fill="#fff3d6" opacity={0.5} />
+    </g>
+  );
+}
+
+function Hito({ edad, y, e }: { edad: number; y: number; e: number }) {
+  // la edad, de pie junto al camino, como un poste
+  const [bx, by] = PR([CAMINO_X - 1.6, y, 0]);
+  if (e <= 0.001) return null;
+  return (
+    <g transform={`translate(${bx},${by}) scale(${e})`}>
+      <rect x={-3} y={-120} width={6} height={120} fill="#8b6a3a" />
+      <circle cy={-150} r={46} fill="#111" stroke={ORO} strokeWidth={5} />
+      <text y={-135} textAnchor="middle" fontFamily="Figtree" fontWeight={800} fontSize={44} fill={ORO}>{edad}</text>
+    </g>
+  );
+}
+
 export default function Video() {
-  const { f, fps } = useVoz();
-  // la cámara se aleja despacio: cada vez se ve más casa vacía
-  const z = interpolate(f, [0, fps * 4], [1.12, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const { f, fps, cue } = useVoz();
+  const k = (a: number, b: number, e = Easing.inOut(Easing.cubic)) => interpolate(f, [a, b], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: e });
+  const fHab = cue("habitaciones"), fSe = cue("Se"), fComo = cue("cómo"), fVivir = cue("vivir"), fAnos = cue("años"), fY = cue("existen");
+
+  // la pareja: en el salón, sale al camino y echa a andar por los próximos años
+  const [sx, sy] = [SALON.c * RW + 2.9, SALON.r * RD + 3.2];
+  const sale = k(fSe, fComo + 6);
+  const anda = interpolate(f, [fComo + 6, fY + 30], [0, 16], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.sin) });
+  const px = interpolate(sale, [0, 1], [sx, CAMINO_X - 0.3]);
+  const py = interpolate(sale, [0, 1], [sy, CAMINO_Y0 - 0.4]) - anda;
+  const paso = sale > 0 && sale < 1 || (anda > 0 && anda < 16) ? Math.sin(f / 4.2) : 0;
+  const [cx, cy] = PR([px, py, 0]);
+
+  // el camino crece desde «vivir» y llega lejos en «años»
+  const largo = interpolate(f, [fComo - 4, fAnos + 20], [0, 34], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+
+  // la cámara: la casa entera, y en «Se trata» baja a la pareja y la sigue por el camino
+  const casa: [number, number] = [540, 800];
+  const baja = k(fSe - 4, fComo + 10);
+  const delante = PR([px, py - 4, 0]);
+  const fx = interpolate(baja, [0, 1], [casa[0], delante[0]]);
+  const fy = interpolate(baja, [0, 1], [casa[1], delante[1] + 20]);
+  const zoom = interpolate(f, [0, fSe - 4], [1.04, 1.1], { extrapolateRight: "clamp" }) * interpolate(baja, [0, 1], [1, 1.45]);
+
+  const textoFuera = k(fSe - 8, fSe + 6);
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 55%, #2a2116 0%, #0d0e11 55%, #08090b 100%)" }}>
       <svg width={1080} height={1920} viewBox="0 0 1080 1920">
@@ -135,6 +191,11 @@ export default function Video() {
             <stop offset="0" stopColor="#8a6338" />
             <stop offset="1" stopColor="#5e4226" />
           </linearGradient>
+          <linearGradient id="camino" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stopColor="#c98f3c" />
+            <stop offset="0.85" stopColor="#E9B35A" />
+            <stop offset="1" stopColor="#E9B35A" stopOpacity="0" />
+          </linearGradient>
           <linearGradient id="piso" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stopColor="#08090b" stopOpacity="0" />
             <stop offset="0.45" stopColor="#08090b" stopOpacity="0.92" />
@@ -145,14 +206,28 @@ export default function Video() {
             <stop offset="1" stopColor="#262930" />
           </linearGradient>
         </defs>
-        <g transform={`translate(540 1000) scale(${z}) translate(-540 -1000)`}>
-          <Casa f={f} fps={fps} />
+        <g transform={`translate(540 ${interpolate(baja, [0, 1], [860, 960])}) scale(${zoom}) translate(${-fx} ${-fy})`}>
+          <Camino largo={largo} />
+          <Casa f={f} fps={fps} pulso={f - fHab} apaga={k(fSe, fComo + 10)} />
+          {EDADES.map((edad, i) => {
+            const y = edadY(i);
+            const llega = fComo - 4 + ((CAMINO_Y0 - y) / 34) * (fAnos + 20 - fComo + 4) * 0.55;
+            return <Hito key={edad} edad={edad} y={y} e={spring({ frame: f - llega, fps, config: { damping: 12 } })} />;
+          })}
+          <g transform={`translate(0 ${-Math.abs(paso) * 5})`}>
+            <Persona x={cx - 34} y={cy} alto={130} pelo="#cfcfd2" ropa="#5b7a9a" giro={paso * 2} />
+          </g>
+          <g transform={`translate(0 ${-Math.abs(Math.sin(f / 4.2 + 1.6)) * 5 * (paso !== 0 ? 1 : 0)})`}>
+            <Persona x={cx + 30} y={cy + 10} alto={122} pelo="#e7e3dd" ropa="#b0645a" giro={-paso * 2} />
+          </g>
         </g>
         {/* el contraste, grande: 5 habitaciones, 2 personas */}
+        <g opacity={1 - textoFuera}>
         <rect x={0} y={1180} width={1080} height={340} fill="url(#piso)" />
         <g fontFamily="Figtree" textAnchor="middle">
           <text x={540} y={1330} fontSize={78} fontWeight={800} fill={ORO}>5 habitaciones</text>
           <text x={540} y={1420} fontSize={66} fontWeight={700} fill="#fff">2 personas</text>
+        </g>
         </g>
       </svg>
     </AbsoluteFill>

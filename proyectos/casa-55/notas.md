@@ -20,3 +20,5 @@ El guion se usa tal cual; solo las cifras pasan a palabras para la voz.
 ## Datos
 Afirmaciones generales y con matices («dependiendo de la comunidad y la constructora»). Florida Central sí tiene
 comunidades 55+ de constructoras (p. ej. Del Webb, Solivita, On Top of the World); no se nombra ninguna en el vídeo.
+- Voz: Tatiana. Primer fotograma aprobado por el creador («si está bien el primer fotograma»).
+- Gancho y trozo 1 (0–9,4 s) hechos: casa maqueta con 5 habitaciones numeradas → la pareja sale a un camino dorado con postes de edad (55…80). Sonidos: pop en los números, apagado en «Se trata», marimba subiendo en cada poste. Letra: Figtree local (ver maquina.md).

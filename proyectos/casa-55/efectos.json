@@ -1,0 +1,133 @@
+[
+  {
+    "sonido": "pop",
+    "en": 0.0,
+    "parte": "ataque",
+    "db": -9,
+    "por": "el primer fotograma: salen los números de las cinco habitaciones (golpe del gancho)"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "habitaciones",
+      "mas": 0.0
+    },
+    "parte": "ataque",
+    "db": -16,
+    "semitonos": 0,
+    "dura": 0.3,
+    "por": "«habitaciones»: late el número 1, vacía"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "habitaciones",
+      "mas": 0.05
+    },
+    "parte": "ataque",
+    "db": -16,
+    "semitonos": 2,
+    "dura": 0.3,
+    "por": "«habitaciones»: late el número 2, vacía"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "habitaciones",
+      "mas": 0.1
+    },
+    "parte": "ataque",
+    "db": -16,
+    "semitonos": 4,
+    "dura": 0.3,
+    "por": "«habitaciones»: late el número 3, vacía"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "habitaciones",
+      "mas": 0.15
+    },
+    "parte": "ataque",
+    "db": -16,
+    "semitonos": 6,
+    "dura": 0.3,
+    "por": "«habitaciones»: late el número 4, vacía"
+  },
+  {
+    "sonido": "pop",
+    "en": {
+      "palabra": "habitaciones",
+      "mas": 0.2
+    },
+    "parte": "ataque",
+    "db": -16,
+    "semitonos": 8,
+    "dura": 0.3,
+    "por": "«habitaciones»: late el número 5, vacía"
+  },
+  {
+    "sonido": "apagar",
+    "en": {
+      "palabra": "Se",
+      "mas": 0.05
+    },
+    "parte": "ataque",
+    "db": -14,
+    "por": "«Se trata»: las habitaciones vacías se apagan"
+  },
+  {
+    "sonido": "ding",
+    "en": 6.455,
+    "parte": "ataque",
+    "db": -15,
+    "semitonos": 0,
+    "dura": 0.6,
+    "por": "sale el poste de los 55 junto al camino"
+  },
+  {
+    "sonido": "ding",
+    "en": 6.633,
+    "parte": "ataque",
+    "db": -15,
+    "semitonos": 2,
+    "dura": 0.6,
+    "por": "sale el poste de los 60 junto al camino"
+  },
+  {
+    "sonido": "ding",
+    "en": 6.811,
+    "parte": "ataque",
+    "db": -15,
+    "semitonos": 4,
+    "dura": 0.6,
+    "por": "sale el poste de los 65 junto al camino"
+  },
+  {
+    "sonido": "ding",
+    "en": 6.989,
+    "parte": "ataque",
+    "db": -15,
+    "semitonos": 5,
+    "dura": 0.6,
+    "por": "sale el poste de los 70 junto al camino"
+  },
+  {
+    "sonido": "ding",
+    "en": 7.167,
+    "parte": "ataque",
+    "db": -15,
+    "semitonos": 7,
+    "dura": 0.6,
+    "por": "sale el poste de los 75 junto al camino"
+  },
+  {
+    "sonido": "ding",
+    "en": 7.345,
+    "parte": "ataque",
+    "db": -15,
+    "semitonos": 9,
+    "dura": 0.6,
+    "por": "sale el poste de los 80 junto al camino"
+  }
+]

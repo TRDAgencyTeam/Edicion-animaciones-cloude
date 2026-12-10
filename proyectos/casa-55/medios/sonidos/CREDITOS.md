@@ -1,0 +1,3 @@
+- pop.mp3: generado con ElevenLabs («short soft clean UI pop, bubbly, no reverb»)
+- ding.mp3: generado con ElevenLabs («single soft warm marimba note, gentle, short decay»)
+- apagar.mp3: generado con ElevenLabs («soft low muted click of a light switch turning off»)

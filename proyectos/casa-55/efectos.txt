@@ -1,0 +1,13 @@
+  0.00 s  pop           el primer fotograma: salen los números de las cinco habitaciones (golpe del gancho)
+  4.93 s  pop           «habitaciones»: late el número 1, vacía
+  4.98 s  pop           «habitaciones»: late el número 2, vacía
+  5.03 s  pop           «habitaciones»: late el número 3, vacía
+  5.08 s  pop           «habitaciones»: late el número 4, vacía
+  5.13 s  pop           «habitaciones»: late el número 5, vacía
+  5.88 s  apagar        «Se trata»: las habitaciones vacías se apagan
+  6.45 s  ding          sale el poste de los 55 junto al camino
+  6.62 s  ding          sale el poste de los 60 junto al camino
+  6.80 s  ding          sale el poste de los 65 junto al camino
+  6.98 s  ding          sale el poste de los 70 junto al camino
+  7.16 s  ding          sale el poste de los 75 junto al camino
+  7.33 s  ding          sale el poste de los 80 junto al camino
