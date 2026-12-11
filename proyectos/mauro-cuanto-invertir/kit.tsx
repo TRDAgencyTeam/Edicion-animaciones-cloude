@@ -14,9 +14,10 @@ const LETRAS: [string, string, string, string][] = [
   [POP, "Poppins-Black.ttf", "900", "normal"],
   [SERIF, "DMSerifDisplay-Italic.ttf", "400", "italic"],
 ];
+export let letrasListas: Promise<unknown> = Promise.resolve();
 if (typeof document !== "undefined") {
   const espera = delayRender("letras de Mauro");
-  Promise.all(
+  letrasListas = Promise.all(
     LETRAS.map(([fam, archivo, weight, style]) => {
       const ff = new FontFace(fam, `url(${staticFile("fuentes/" + archivo)})`, { weight, style });
       return ff.load().then((x) => document.fonts.add(x));
