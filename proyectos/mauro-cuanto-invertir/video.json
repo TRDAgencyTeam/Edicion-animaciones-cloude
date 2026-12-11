@@ -1,0 +1,7 @@
+{
+  "titulo": "Mauro_CuantoInvertirEnAnuncios_Guion 2",
+  "fps": 30,
+  "voz": { "id": "Cpm6N9BNC1M75bYS7kO1", "nombre": "Richard – Social Media (ElevenLabs, latino neutro)", "modelo": "eleven_v4", "estabilidad": 0.4, "similitud": 0.75, "estilo": 0.2, "velocidad": 1.1, "pausa": 0.25 },
+  "subtitulo": false,
+  "duracion": 80
+}
