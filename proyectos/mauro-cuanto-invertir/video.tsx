@@ -5,7 +5,8 @@ import { Gancho1 } from "./gancho1";
 import { Gancho2 } from "./gancho2";
 
 const OPCION: number = 2;
+const CLARO = true;
 
 export default function Video() {
-  return OPCION === 1 ? <Gancho1 /> : <Gancho2 />;
+  return OPCION === 1 ? <Gancho1 /> : <Gancho2 claro={CLARO} />;
 }

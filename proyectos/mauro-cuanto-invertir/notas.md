@@ -17,3 +17,11 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - Opción 2 (gancho2.tsx): estilo de las referencias, 3D con three.js. Balanza: casa vendida contra 8 bloques de
   meses de $1.000 en equilibrio; en «segundo mes» de MAR a AGO salen volando y la balanza se vence hacia la casa.
   En esta máquina el 3D solo renderiza con `--cpu` (sin GPU no hay contexto WebGL).
+- Creador: «como concepto está bien, la ilustración la veo muy simple, la quiero más potente», «incluso con fondo
+  claro». Rehecha la balanza como render de producto: latón con cadenas, pedestal torneado petróleo, casa con
+  ventanas encendidas, setos y letrero, sombras y estudio de luz (drei: Environment/Lightformer, ContactShadows,
+  RoundedBox). Dos fondos: claro (crema de estudio) y oscuro.
+- Creador: «estos números y botones los veo aplastados». Causa: la textura de la cara de cada bloque tenía otra
+  proporción que la cara (se estiraba a lo ancho). Ahora la textura se hace con la proporción exacta de la cara, logo de
+  Facebook dibujado con su trazo y la cifra centrada. Las cadenas pasaban por delante de los números: ahora bajan
+  rectas desde un aro, por los lados y por detrás.

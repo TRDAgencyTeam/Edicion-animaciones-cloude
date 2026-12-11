@@ -8,7 +8,9 @@
     "node": ">=20"
   },
   "dependencies": {
+    "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
     "@remotion/bundler": "4.0.522",
     "@remotion/google-fonts": "4.0.522",
     "@remotion/layout-utils": "4.0.522",
