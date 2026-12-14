@@ -885,6 +885,7 @@ export default function Video() {
     { desde: T.gratis - 16, ancla: { x: 0, y: 3250, s: 1 }, pinta: null, img: "fondos/fieltro-foco.jpg" }, // el cierre: fieltro con foco en el botón
   ];
   if (FONDO_PRUEBA) escenas.forEach((e, i) => i > 0 && Object.assign(e, { pinta: null, img: `fondos/${FONDO_PRUEBA}.jpg`, tile: undefined }));
+  const corchoSale = suave(rampa(escenas[1].desde, 22));
   const actual = escenas.reduce((k, e, i) => (f >= e.desde ? i : k), 0);
   const fondos = escenas.map((e, i) => {
     if (i < actual - 1 || i > actual) return null;
@@ -917,7 +918,7 @@ export default function Video() {
   });
 
   return (
-    <AbsoluteFill style={{ background: "#2a241f", overflow: "hidden", opacity: marco }}>
+    <AbsoluteFill style={{ background: "#b9864f", overflow: "hidden", opacity: marco }}>
       {fondos}
       <div style={{ position: "absolute", left: 0, top: 0, transform: mundo, transformOrigin: "0 0", filter: estela > 0.3 ? `blur(${estela.toFixed(1)}px)` : undefined }}>
         {huecos}
@@ -958,7 +959,9 @@ export default function Video() {
         {flecha}
       </div>
       {/* viñeta suave, como luz sobre el tablero */}
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(255,200,90,0.10) 0%, transparent 45%, rgba(0,0,0,0.55) 100%)", pointerEvents: "none" }} />
+      {/* en el gancho, la viñeta marrón del corcho de la primera versión (tal cual la pidió Valentina); en el cuerpo, la oscura */}
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, transparent 45%, rgba(30,12,0,0.45) 100%)", pointerEvents: "none", opacity: 1 - corchoSale }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(255,200,90,0.10) 0%, transparent 45%, rgba(0,0,0,0.55) 100%)", pointerEvents: "none", opacity: corchoSale }} />
       <Titulo />
     </AbsoluteFill>
   );
