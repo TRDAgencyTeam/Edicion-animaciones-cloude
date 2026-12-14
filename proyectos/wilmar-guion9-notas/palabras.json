@@ -1,0 +1,710 @@
+{
+ "duracion": 48.509388,
+ "palabras": [
+  {
+   "texto": "Para",
+   "inicio": 0.06,
+   "fin": 0.2
+  },
+  {
+   "texto": "comprar",
+   "inicio": 0.24,
+   "fin": 0.58
+  },
+  {
+   "texto": "una",
+   "inicio": 0.62,
+   "fin": 0.74
+  },
+  {
+   "texto": "propiedad",
+   "inicio": 0.8,
+   "fin": 1.26
+  },
+  {
+   "texto": "en",
+   "inicio": 1.3,
+   "fin": 1.38
+  },
+  {
+   "texto": "Miami,",
+   "inicio": 1.42,
+   "fin": 1.88
+  },
+  {
+   "texto": "vas",
+   "inicio": 2.02,
+   "fin": 2.14
+  },
+  {
+   "texto": "a",
+   "inicio": 2.16,
+   "fin": 2.2
+  },
+  {
+   "texto": "tener",
+   "inicio": 2.26,
+   "fin": 2.5
+  },
+  {
+   "texto": "que",
+   "inicio": 2.54,
+   "fin": 2.6
+  },
+  {
+   "texto": "hablar",
+   "inicio": 2.62,
+   "fin": 2.86
+  },
+  {
+   "texto": "con",
+   "inicio": 2.94,
+   "fin": 3.1
+  },
+  {
+   "texto": "bancos,",
+   "inicio": 3.18,
+   "fin": 3.7
+  },
+  {
+   "texto": "constructoras,",
+   "inicio": 3.8,
+   "fin": 4.64
+  },
+  {
+   "texto": "agentes",
+   "inicio": 4.8,
+   "fin": 5.22
+  },
+  {
+   "texto": "inmobiliarios",
+   "inicio": 5.28,
+   "fin": 6.02
+  },
+  {
+   "texto": "y",
+   "inicio": 6.12,
+   "fin": 6.16
+  },
+  {
+   "texto": "asesores",
+   "inicio": 6.24,
+   "fin": 6.74
+  },
+  {
+   "texto": "tributarios.",
+   "inicio": 6.8,
+   "fin": 7.5
+  },
+  {
+   "texto": "Y",
+   "inicio": 7.76,
+   "fin": 7.8
+  },
+  {
+   "texto": "si",
+   "inicio": 7.84,
+   "fin": 7.92
+  },
+  {
+   "texto": "lo",
+   "inicio": 7.96,
+   "fin": 8.039
+  },
+  {
+   "texto": "haces",
+   "inicio": 8.08,
+   "fin": 8.3
+  },
+  {
+   "texto": "desde",
+   "inicio": 8.34,
+   "fin": 8.58
+  },
+  {
+   "texto": "Colombia,",
+   "inicio": 8.6,
+   "fin": 9.1
+  },
+  {
+   "texto": "eso",
+   "inicio": 9.26,
+   "fin": 9.42
+  },
+  {
+   "texto": "te",
+   "inicio": 9.46,
+   "fin": 9.54
+  },
+  {
+   "texto": "puede",
+   "inicio": 9.6,
+   "fin": 9.8
+  },
+  {
+   "texto": "tomar",
+   "inicio": 9.86,
+   "fin": 10.14
+  },
+  {
+   "texto": "semanas",
+   "inicio": 10.32,
+   "fin": 10.96
+  },
+  {
+   "texto": "de",
+   "inicio": 11,
+   "fin": 11.06
+  },
+  {
+   "texto": "llamadas",
+   "inicio": 11.12,
+   "fin": 11.64
+  },
+  {
+   "texto": "y",
+   "inicio": 11.68,
+   "fin": 11.72
+  },
+  {
+   "texto": "reuniones.",
+   "inicio": 11.8,
+   "fin": 12.44
+  },
+  {
+   "texto": "El",
+   "inicio": 12.69,
+   "fin": 12.77
+  },
+  {
+   "texto": "banco",
+   "inicio": 12.809999999999999,
+   "fin": 13.09
+  },
+  {
+   "texto": "te",
+   "inicio": 13.149999999999999,
+   "fin": 13.229999999999999
+  },
+  {
+   "texto": "dice",
+   "inicio": 13.27,
+   "fin": 13.469999999999999
+  },
+  {
+   "texto": "una",
+   "inicio": 13.51,
+   "fin": 13.629999999999999
+  },
+  {
+   "texto": "cosa,",
+   "inicio": 13.709999999999999,
+   "fin": 14.01
+  },
+  {
+   "texto": "la",
+   "inicio": 14.25,
+   "fin": 14.29
+  },
+  {
+   "texto": "constructora",
+   "inicio": 14.37,
+   "fin": 14.93
+  },
+  {
+   "texto": "otra,",
+   "inicio": 15.01,
+   "fin": 15.25
+  },
+  {
+   "texto": "y",
+   "inicio": 15.5,
+   "fin": 15.540000000000001
+  },
+  {
+   "texto": "tu",
+   "inicio": 15.58,
+   "fin": 15.66
+  },
+  {
+   "texto": "contador",
+   "inicio": 15.72,
+   "fin": 16.22
+  },
+  {
+   "texto": "no",
+   "inicio": 16.4,
+   "fin": 16.5
+  },
+  {
+   "texto": "conoce",
+   "inicio": 16.58,
+   "fin": 16.939999999999998
+  },
+  {
+   "texto": "el",
+   "inicio": 16.979999999999997,
+   "fin": 17.060000000000002
+  },
+  {
+   "texto": "sistema",
+   "inicio": 17.119999999999997,
+   "fin": 17.5
+  },
+  {
+   "texto": "de",
+   "inicio": 17.54,
+   "fin": 17.619999999999997
+  },
+  {
+   "texto": "Miami.",
+   "inicio": 17.660000000000004,
+   "fin": 18.08
+  },
+  {
+   "texto": "Ahora",
+   "inicio": 18.33,
+   "fin": 18.53
+  },
+  {
+   "texto": "imagina",
+   "inicio": 18.57,
+   "fin": 19.07
+  },
+  {
+   "texto": "tenerlos",
+   "inicio": 19.15,
+   "fin": 19.590000000000003
+  },
+  {
+   "texto": "a",
+   "inicio": 19.65,
+   "fin": 19.690000000000005
+  },
+  {
+   "texto": "todos",
+   "inicio": 19.85,
+   "fin": 20.190000000000005
+  },
+  {
+   "texto": "en",
+   "inicio": 20.230000000000004,
+   "fin": 20.310000000000002
+  },
+  {
+   "texto": "el",
+   "inicio": 20.35,
+   "fin": 20.490000000000002
+  },
+  {
+   "texto": "mismo",
+   "inicio": 20.550000000000004,
+   "fin": 20.85
+  },
+  {
+   "texto": "salón,",
+   "inicio": 20.93,
+   "fin": 21.270000000000003
+  },
+  {
+   "texto": "hablar",
+   "inicio": 21.520000000000003,
+   "fin": 21.800000000000004
+  },
+  {
+   "texto": "uno",
+   "inicio": 22.060000000000002,
+   "fin": 22.240000000000002
+  },
+  {
+   "texto": "a",
+   "inicio": 22.28,
+   "fin": 22.36
+  },
+  {
+   "texto": "uno",
+   "inicio": 22.46,
+   "fin": 22.620000000000005
+  },
+  {
+   "texto": "con",
+   "inicio": 22.72,
+   "fin": 22.86
+  },
+  {
+   "texto": "cada",
+   "inicio": 22.980000000000004,
+   "fin": 23.240000000000002
+  },
+  {
+   "texto": "uno",
+   "inicio": 23.36,
+   "fin": 23.54
+  },
+  {
+   "texto": "y",
+   "inicio": 23.79,
+   "fin": 23.83
+  },
+  {
+   "texto": "que",
+   "inicio": 23.869999999999997,
+   "fin": 23.950000000000003
+  },
+  {
+   "texto": "te",
+   "inicio": 23.990000000000002,
+   "fin": 24.07
+  },
+  {
+   "texto": "resuelvan",
+   "inicio": 24.11,
+   "fin": 24.57
+  },
+  {
+   "texto": "todas",
+   "inicio": 24.71,
+   "fin": 25.03
+  },
+  {
+   "texto": "tus",
+   "inicio": 25.07,
+   "fin": 25.229999999999997
+  },
+  {
+   "texto": "dudas.",
+   "inicio": 25.29,
+   "fin": 25.689999999999998
+  },
+  {
+   "texto": "Eso",
+   "inicio": 25.939999999999998,
+   "fin": 26.160000000000004
+  },
+  {
+   "texto": "es",
+   "inicio": 26.240000000000002,
+   "fin": 26.32
+  },
+  {
+   "texto": "lo",
+   "inicio": 26.36,
+   "fin": 26.4
+  },
+  {
+   "texto": "que",
+   "inicio": 26.46,
+   "fin": 26.54
+  },
+  {
+   "texto": "vas",
+   "inicio": 26.58,
+   "fin": 26.72
+  },
+  {
+   "texto": "a",
+   "inicio": 26.740000000000002,
+   "fin": 26.759999999999998
+  },
+  {
+   "texto": "encontrar",
+   "inicio": 26.78,
+   "fin": 27.259999999999998
+  },
+  {
+   "texto": "en",
+   "inicio": 27.32,
+   "fin": 27.439999999999998
+  },
+  {
+   "texto": "este",
+   "inicio": 27.54,
+   "fin": 27.759999999999998
+  },
+  {
+   "texto": "evento,",
+   "inicio": 27.82,
+   "fin": 28.22
+  },
+  {
+   "texto": "el",
+   "inicio": 28.47,
+   "fin": 28.53
+  },
+  {
+   "texto": "veintinueve",
+   "inicio": 28.590000000000003,
+   "fin": 29.25
+  },
+  {
+   "texto": "y",
+   "inicio": 29.33,
+   "fin": 29.369999999999997
+  },
+  {
+   "texto": "treinta",
+   "inicio": 29.490000000000002,
+   "fin": 29.85
+  },
+  {
+   "texto": "de",
+   "inicio": 29.910000000000004,
+   "fin": 29.990000000000002
+  },
+  {
+   "texto": "enero",
+   "inicio": 30.049999999999997,
+   "fin": 30.39
+  },
+  {
+   "texto": "en",
+   "inicio": 30.490000000000002,
+   "fin": 30.57
+  },
+  {
+   "texto": "el",
+   "inicio": 30.590000000000003,
+   "fin": 30.689999999999998
+  },
+  {
+   "texto": "Hotel",
+   "inicio": 30.691000000000003,
+   "fin": 30.97
+  },
+  {
+   "texto": "La",
+   "inicio": 31.03,
+   "fin": 31.090000000000003
+  },
+  {
+   "texto": "Fontana,",
+   "inicio": 31.17,
+   "fin": 31.589
+  },
+  {
+   "texto": "en",
+   "inicio": 31.628999999999998,
+   "fin": 31.729
+  },
+  {
+   "texto": "Bogotá,",
+   "inicio": 31.769,
+   "fin": 32.15
+  },
+  {
+   "texto": "con",
+   "inicio": 32.4,
+   "fin": 32.54
+  },
+  {
+   "texto": "bancos",
+   "inicio": 32.58,
+   "fin": 32.88
+  },
+  {
+   "texto": "americanos,",
+   "inicio": 32.94,
+   "fin": 33.660000000000004
+  },
+  {
+   "texto": "constructoras,",
+   "inicio": 33.74,
+   "fin": 34.54
+  },
+  {
+   "texto": "asesores",
+   "inicio": 34.68,
+   "fin": 35.14
+  },
+  {
+   "texto": "tributarios",
+   "inicio": 35.2,
+   "fin": 35.84
+  },
+  {
+   "texto": "y",
+   "inicio": 36.09,
+   "fin": 36.11000000000001
+  },
+  {
+   "texto": "agentes",
+   "inicio": 36.190000000000005,
+   "fin": 36.650000000000006
+  },
+  {
+   "texto": "que",
+   "inicio": 36.690000000000005,
+   "fin": 36.77
+  },
+  {
+   "texto": "trabajan",
+   "inicio": 36.81,
+   "fin": 37.190000000000005
+  },
+  {
+   "texto": "en",
+   "inicio": 37.230000000000004,
+   "fin": 37.330000000000005
+  },
+  {
+   "texto": "Miami",
+   "inicio": 37.370000000000005,
+   "fin": 37.790000000000006
+  },
+  {
+   "texto": "y",
+   "inicio": 37.89,
+   "fin": 37.93
+  },
+  {
+   "texto": "Orlando.",
+   "inicio": 37.99,
+   "fin": 38.49
+  },
+  {
+   "texto": "Es",
+   "inicio": 38.74,
+   "fin": 38.86
+  },
+  {
+   "texto": "para",
+   "inicio": 38.92,
+   "fin": 39.1
+  },
+  {
+   "texto": "ti",
+   "inicio": 39.18,
+   "fin": 39.32
+  },
+  {
+   "texto": "si",
+   "inicio": 39.4,
+   "fin": 39.48
+  },
+  {
+   "texto": "estás",
+   "inicio": 39.519999999999996,
+   "fin": 39.76
+  },
+  {
+   "texto": "pensando",
+   "inicio": 39.82,
+   "fin": 40.24
+  },
+  {
+   "texto": "en",
+   "inicio": 40.26,
+   "fin": 40.32
+  },
+  {
+   "texto": "invertir",
+   "inicio": 40.36,
+   "fin": 40.76
+  },
+  {
+   "texto": "en",
+   "inicio": 40.8,
+   "fin": 40.879999999999995
+  },
+  {
+   "texto": "Florida",
+   "inicio": 40.92,
+   "fin": 41.339999999999996
+  },
+  {
+   "texto": "y",
+   "inicio": 41.46,
+   "fin": 41.519999999999996
+  },
+  {
+   "texto": "quieres",
+   "inicio": 41.64,
+   "fin": 41.94
+  },
+  {
+   "texto": "decidir",
+   "inicio": 41.98,
+   "fin": 42.4
+  },
+  {
+   "texto": "con",
+   "inicio": 42.48,
+   "fin": 42.58
+  },
+  {
+   "texto": "la",
+   "inicio": 42.62,
+   "fin": 42.66
+  },
+  {
+   "texto": "información",
+   "inicio": 42.699999999999996,
+   "fin": 43.339999999999996
+  },
+  {
+   "texto": "completa.",
+   "inicio": 43.4,
+   "fin": 43.879999999999995
+  },
+  {
+   "texto": "Es",
+   "inicio": 44.129999999999995,
+   "fin": 44.24999999999999
+  },
+  {
+   "texto": "gratis,",
+   "inicio": 44.309999999999995,
+   "fin": 44.73
+  },
+  {
+   "texto": "pero",
+   "inicio": 44.92999999999999,
+   "fin": 45.089999999999996
+  },
+  {
+   "texto": "los",
+   "inicio": 45.129999999999995,
+   "fin": 45.269999999999996
+  },
+  {
+   "texto": "cupos",
+   "inicio": 45.33,
+   "fin": 45.669999999999995
+  },
+  {
+   "texto": "son",
+   "inicio": 45.73,
+   "fin": 45.87
+  },
+  {
+   "texto": "limitados.",
+   "inicio": 45.91,
+   "fin": 46.529999999999994
+  },
+  {
+   "texto": "Toca",
+   "inicio": 46.779999999999994,
+   "fin": 46.959999999999994
+  },
+  {
+   "texto": "el",
+   "inicio": 46.99999999999999,
+   "fin": 47.03999999999999
+  },
+  {
+   "texto": "botón",
+   "inicio": 47.07999999999999,
+   "fin": 47.51999999999999
+  },
+  {
+   "texto": "y",
+   "inicio": 47.559999999999995,
+   "fin": 47.599999999999994
+  },
+  {
+   "texto": "regístrate.",
+   "inicio": 47.67999999999999,
+   "fin": 48.35999999999999
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "titulo": "Wilmar_EventoBOGEneroIAAnimado_Guion 9",
+  "voz": {
+    "id": "yfUfwZTRubVrsUZWqzwp",
+    "nombre": "Lina (ElevenLabs, colombiana paisa, cálida y segura)",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.4,
+    "similitud": 0.75,
+    "estilo": 0,
+    "velocidad": 1.05,
+    "pausa": 0.25
+  },
+  "subtitulo": {
+    "arriba": 1262,
+    "borde": true,
+    "tamano": 66,
+    "interlineado": 76,
+    "ancho": 820
+  }
+}
