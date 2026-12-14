@@ -24,6 +24,9 @@ if (typeof document !== "undefined") {
 const GANCHO: "A" | "B" | "C" = "C"; // elegido por Valentina (14-dic)
 
 // los colores de Wilmar (sus anuncios): negro, amarillo oro y blanco. Las notas, en tonos de su amarillo y blanco
+// para comparar fondos: si tiene nombre, todas las escenas del cuerpo usan medios/fondos/<nombre>.jpg
+const FONDO_PRUEBA: string = "fieltro-foco";
+
 const AMARILLO = "#F6C21C";
 const ROSA = "#FFFFFF";
 const AZUL = "#FFE48A";
@@ -874,13 +877,14 @@ export default function Video() {
 
   // ── los fondos de cada escena ──
   const escenas: { desde: number; ancla: Cam; pinta: React.ReactNode; img?: string; tile?: number }[] = [
-    { desde: 0, ancla: { x: 0, y: 0, s: 1 }, pinta: null, img: "corcho-oscuro.jpg", tile: 700 }, // el tablero
+    { desde: 0, ancla: { x: 0, y: 0, s: 1 }, pinta: null, img: "corcho.jpg", tile: 700 }, // el tablero: corcho cálido (pedido por Valentina)
     { desde: T.elBanco - 8, ancla: { x: 0, y: -100, s: 1 }, pinta: null, img: "madera.jpg" }, // el escritorio del lío
     { desde: T.ahora - 6, ancla: { x: 0, y: 30, s: 1 }, pinta: null, img: "salon.jpg" }, // el salón, con sus luces
     { desde: T.evento - 16, ancla: { x: 0, y: 1300, s: 1 }, pinta: <Ciudad f={f} /> }, // Bogotá de noche
     { desde: T.paraTi - 20, ancla: { x: 0, y: 2400, s: 1 }, pinta: <Atardecer f={f} /> }, // Florida
     { desde: T.gratis - 16, ancla: { x: 0, y: 3250, s: 1 }, pinta: <Rayos f={f} /> }, // el cierre
   ];
+  if (FONDO_PRUEBA) escenas.forEach((e, i) => i > 0 && Object.assign(e, { pinta: null, img: `fondos/${FONDO_PRUEBA}.jpg`, tile: undefined }));
   const actual = escenas.reduce((k, e, i) => (f >= e.desde ? i : k), 0);
   const fondos = escenas.map((e, i) => {
     if (i < actual - 1 || i > actual) return null;

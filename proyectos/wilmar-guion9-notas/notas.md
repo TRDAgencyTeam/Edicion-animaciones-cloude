@@ -35,3 +35,10 @@ Valentina: «Me gusta la voz, mándame 2 opciones más de hook, agrega mucho mov
   círculo desde el centro y se mueve con paralaje.
 - Sin música: la voz y los sonidos bastan; si la quieren, se añade debajo.
 - Entrega v1: salida/Wilmar_EventoBOGEneroIAAnimado_Guion 9_v1.mp4 (48,6 s, 1080×1920, 60 fps, -14 LUFS).
+
+## Fondos, segunda vuelta (14-dic)
+- Valentina: «En el hook usa el fondo de corcho que ya tenías, y los fondos en general del cuerpo están feos, propón
+  varios fondos, pásamelos en imagen para escoger». El gancho vuelve al corcho cálido (corcho.jpg).
+- 9 opciones en medios/fondos/ (pizarra, kraft, rejilla oro, amarillo con puntos, cuaderno, concreto, negro con
+  destellos oro, madera clara, fieltro con foco), probadas con FONDO_PRUEBA en video.tsx; hoja en
+  revision/fondos-opciones.jpg. Pendiente: que elija.
