@@ -42,3 +42,7 @@ Valentina: «Me gusta la voz, mándame 2 opciones más de hook, agrega mucho mov
 - 9 opciones en medios/fondos/ (pizarra, kraft, rejilla oro, amarillo con puntos, cuaderno, concreto, negro con
   destellos oro, madera clara, fieltro con foco), probadas con FONDO_PRUEBA en video.tsx; hoja en
   revision/fondos-opciones.jpg. Pendiente: que elija.
+- Valentina eligió los fondos 3, 5 y 9 «para el cuerpo»: lío → fieltro con foco, salón → cuaderno, evento → rejilla
+  oro, es para ti → cuaderno, cierre → fieltro con foco. Florida en amarillo (sin el azul viejo).
+- «El del hook que sea tal cual este fondo» (captura de la primera versión): corcho cálido con fondo #b9864f y la
+  viñeta marrón; la viñeta oscura solo entra con el cuerpo.
