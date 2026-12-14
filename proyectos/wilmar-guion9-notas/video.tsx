@@ -3,7 +3,7 @@
 // lían entre ellos con hilos rojos, se despegan y se juntan en un solo salón, y el tablero baja hasta el evento y el
 // botón. Título del anuncio fijo arriba; subtítulo abajo, por encima de lo que tapa Instagram.
 import React from "react";
-import { AbsoluteFill, Easing, continueRender, delayRender, interpolate, spring, staticFile } from "remotion";
+import { AbsoluteFill, Easing, Img, continueRender, delayRender, interpolate, spring, staticFile } from "remotion";
 import { useVoz, normal } from "@motor";
 
 // la letra de rotulador va en medios/ (Permanent Marker, libre, OFL): se carga desde aquí, sin depender de la red
@@ -787,6 +787,47 @@ export default function Video() {
       <div style={{ fontFamily: MARCA, fontWeight: 800, fontSize: 64, color: NEGRO, lineHeight: 1, clipPath: `inset(0 ${100 - 100 * escribe(T.bogota, 14)}% 0 0)` }}>Bogotá</div>
     </Nota>
   );
+  // ── el hotel de verdad: polaroids sobre la nota del evento (fotos con licencia libre, autores en CREDITOS.md) ──
+  const fotosHotel = [
+    { img: "hotel/hotel-1.jpg", en: T.hotel, rot: -4, dx: -10 },
+    { img: "hotel/hotel-2.jpg", en: cue("Fontana"), rot: 3, dx: 14 },
+    { img: "hotel/hotel-3.jpg", en: T.bogota, rot: -2, dx: -6 },
+  ];
+  const vuelanFotos = cue("con", 1, T.bogota);
+  const polaroids = fotosHotel.map((p, i) => {
+    const e = f < p.en ? 0 : sp(p.en, 14);
+    const fuera = suave(rampa(vuelanFotos + i * 3, 18));
+    if (e <= 0.001 || fuera >= 1) return null;
+    const zoom = 1.08 + 0.06 * cl((f - p.en) / (2 * fps)); // un acercamiento lento dentro de la foto
+    return (
+      <div
+        key={i}
+        style={{
+          position: "absolute",
+          left: -410 + p.dx,
+          top: 1180 - 330 - fuera * 200,
+          width: 820,
+          height: 660,
+          background: "#FFFDF6",
+          padding: "22px 22px 90px",
+          boxSizing: "border-box",
+          boxShadow: "0 26px 50px rgba(0,0,0,0.55)",
+          transform: `rotate(${p.rot + (1 - e) * 8 + fuera * (i % 2 ? 25 : -25)}deg) scale(${interpolate(e, [0, 1], [1.35, 1])}) translateX(${fuera * (i % 2 ? 900 : -900)}px)`,
+          opacity: cl(e * 3),
+          zIndex: 70 + i,
+        }}
+      >
+        <div style={{ width: "100%", height: "100%", overflow: "hidden", background: "#222" }}>
+          <Img src={staticFile(p.img)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})` }} />
+        </div>
+        <div style={{ position: "absolute", left: 0, right: 0, bottom: 18, textAlign: "center", fontFamily: MARKER, fontSize: 44, color: TINTA }}>
+          Hotel La Fontana · Bogotá
+        </div>
+        <div style={{ position: "absolute", left: 360, top: -18, width: 110, height: 40, background: "rgba(255,255,255,0.6)", transform: "rotate(-3deg)", boxShadow: "0 1px 3px rgba(0,0,0,0.15)" }} />
+      </div>
+    );
+  });
+
   const quienes = [
     { k: "banco", t: "Bancos\namericanos", c: AMARILLO, en: T.bancosAm },
     { k: "constructora", t: "Constructoras", c: ROSA, en: T.constructoras2 },
@@ -995,6 +1036,7 @@ export default function Video() {
         {checks}
         {dudas}
         {evento}
+        {polaroids}
         {quienes}
         {ciudades}
         {tu}
