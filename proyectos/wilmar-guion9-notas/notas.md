@@ -46,3 +46,12 @@ Valentina: «Me gusta la voz, mándame 2 opciones más de hook, agrega mucho mov
   oro, es para ti → cuaderno, cierre → fieltro con foco. Florida en amarillo (sin el azul viejo).
 - «El del hook que sea tal cual este fondo» (captura de la primera versión): corcho cálido con fondo #b9864f y la
   viñeta marrón; la viñeta oscura solo entra con el cuerpo.
+
+## Subtítulos y hotel (14-dic)
+- Valentina: «los subtítulos no me gustan en contorno de línea, que sean en tipografía regular y que se resalte en
+  bold lo importante, adicional que cuando vaya avanzando se resalte en color amarillo lo que va diciendo».
+  → Subtítulo propio en video.tsx (subtitulo: false en video.json): Montserrat regular, negritas en NEGRITAS, la
+  palabra que suena en amarillo, bloque entero visible, caja oscura translúcida para leerse sobre el cuaderno blanco.
+  «veintinueve/treinta» se muestran como 29/30.
+- «Cuando hable del hotel La Fontana, coloca imágenes reales del hotel»: no hay fotos en su Drive ni en ClickUp
+  (la tarea dice que las tiene Audiovisual). Pedidas. Commons respondió con límite de peticiones; no se insiste.

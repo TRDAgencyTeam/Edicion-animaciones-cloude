@@ -10,15 +10,5 @@
     "velocidad": 1.05,
     "pausa": 0.25
   },
-  "subtitulo": {
-    "arriba": 1262,
-    "borde": true,
-    "tamano": 66,
-    "interlineado": 76,
-    "ancho": 820,
-    "letra": "Montserrat Local",
-    "recuadro": {
-      "color": "#F6C21C"
-    }
-  }
+  "subtitulo": false
 }

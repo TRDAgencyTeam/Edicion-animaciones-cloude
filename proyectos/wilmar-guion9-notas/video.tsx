@@ -4,7 +4,7 @@
 // botón. Título del anuncio fijo arriba; subtítulo abajo, por encima de lo que tapa Instagram.
 import React from "react";
 import { AbsoluteFill, Easing, continueRender, delayRender, interpolate, spring, staticFile } from "remotion";
-import { useVoz } from "@motor";
+import { useVoz, normal } from "@motor";
 
 // la letra de rotulador va en medios/ (Permanent Marker, libre, OFL): se carga desde aquí, sin depender de la red
 const MARKER = "Marker Local";
@@ -326,6 +326,58 @@ const Rayos: React.FC<{ f: number }> = ({ f }) => (
     <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%, rgba(246,194,28,0.35) 0%, transparent 40%)" }} />
   </div>
 );
+
+// ───────── el subtítulo de este vídeo ─────────
+// Pedido por Valentina: sin contorno, letra regular, lo importante en negrita, y la palabra que se está diciendo en
+// amarillo. El bloque entero se ve; la palabra que suena se pinta de amarillo y las ya dichas vuelven a blanco.
+// Para que se lea sobre cualquier fondo (también el cuaderno blanco), va sobre una caja oscura translúcida.
+const NEGRITAS = new Set(
+  "miami bancos banco constructoras constructora agentes inmobiliarios asesores tributarios colombia semanas llamadas reuniones contador sistema mismo salon todos dudas evento veintinueve treinta enero hotel fontana bogota americanos orlando florida completa gratis cupos limitados boton registrate"
+    .split(" "),
+);
+const MOSTRAR: Record<string, string> = { veintinueve: "29", treinta: "30" };
+const SubtituloPropio: React.FC = () => {
+  const { f, fps, palabras, bloques } = useVoz();
+  const b = bloques.find((x) => f >= x.desde && f < x.hasta);
+  if (!b) return null;
+  const entra = cl((f - b.desde) / (0.1 * fps));
+  const ultimo = b.i === bloques.length - 1;
+  const sale = ultimo ? 0 : cl((f - (b.hasta - 4)) / 4);
+  // la palabra que suena: la última que ya empezó, mientras no haya terminado (más un respiro)
+  let activa = -1;
+  for (const i of b.palabras) if (f >= palabras[i].f) activa = i;
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1252, display: "flex", justifyContent: "center", zIndex: 200, opacity: entra * (1 - sale), transform: `translateY(${(1 - entra) * 10}px)` }}>
+      <div
+        style={{
+          maxWidth: 880,
+          padding: "12px 26px 14px",
+          background: "rgba(10,10,10,0.62)",
+          borderRadius: 22,
+          textAlign: "center",
+          fontFamily: MARCA,
+          fontSize: 58,
+          lineHeight: 1.22,
+          color: "#FFFFFF",
+          boxShadow: "0 8px 24px rgba(0,0,0,0.25)",
+        }}
+      >
+        {b.palabras.map((i, n) => {
+          const w = palabras[i];
+          const k = normal(w.texto);
+          const txt = MOSTRAR[k] ? w.texto.replace(/[A-Za-zÁÉÍÓÚáéíóúñÑ]+/, MOSTRAR[k]) : w.texto;
+          const suena = i === activa;
+          return (
+            <span key={i} style={{ fontWeight: NEGRITAS.has(k) ? 800 : 400, color: suena ? AMARILLO : "#FFFFFF" }}>
+              {txt}
+              {n < b.palabras.length - 1 ? " " : ""}
+            </span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
 
 // ───────── la cámara ─────────
 type Cam = { x: number; y: number; s: number };
@@ -963,6 +1015,7 @@ export default function Video() {
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, transparent 45%, rgba(30,12,0,0.45) 100%)", pointerEvents: "none", opacity: 1 - corchoSale }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(255,200,90,0.10) 0%, transparent 45%, rgba(0,0,0,0.55) 100%)", pointerEvents: "none", opacity: corchoSale }} />
       <Titulo />
+      <SubtituloPropio />
     </AbsoluteFill>
   );
 }
