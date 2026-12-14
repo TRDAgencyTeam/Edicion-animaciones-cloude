@@ -787,18 +787,16 @@ export default function Video() {
       <div style={{ fontFamily: MARCA, fontWeight: 800, fontSize: 64, color: NEGRO, lineHeight: 1, clipPath: `inset(0 ${100 - 100 * escribe(T.bogota, 14)}% 0 0)` }}>Bogotá</div>
     </Nota>
   );
-  // ── el hotel de verdad: polaroids sobre la nota del evento (fotos con licencia libre, autores en CREDITOS.md) ──
+  // ── el hotel de verdad: una polaroid con la foto que mandó Valentina, sobre la nota del evento ──
   const fotosHotel = [
-    { img: "hotel/hotel-1.jpg", en: T.hotel, rot: -4, dx: -10 },
-    { img: "hotel/hotel-2.jpg", en: cue("Fontana"), rot: 3, dx: 14 },
-    { img: "hotel/hotel-3.jpg", en: T.bogota, rot: -2, dx: -6 },
+    { img: "hotel/hotel-1.jpg", en: T.hotel, rot: -3, dx: 0 }, // la foto que mandó Valentina
   ];
   const vuelanFotos = cue("con", 1, T.bogota);
   const polaroids = fotosHotel.map((p, i) => {
     const e = f < p.en ? 0 : sp(p.en, 14);
     const fuera = suave(rampa(vuelanFotos + i * 3, 18));
     if (e <= 0.001 || fuera >= 1) return null;
-    const zoom = 1.08 + 0.06 * cl((f - p.en) / (2 * fps)); // un acercamiento lento dentro de la foto
+    const zoom = 1.05 + 0.12 * cl((f - p.en) / (1.8 * fps)); // un acercamiento lento hacia la entrada del hotel
     return (
       <div
         key={i}
@@ -818,7 +816,7 @@ export default function Video() {
         }}
       >
         <div style={{ width: "100%", height: "100%", overflow: "hidden", background: "#222" }}>
-          <Img src={staticFile(p.img)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})` }} />
+          <Img src={staticFile(p.img)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})`, transformOrigin: "75% 70%" }} />
         </div>
         <div style={{ position: "absolute", left: 0, right: 0, bottom: 18, textAlign: "center", fontFamily: MARKER, fontSize: 44, color: TINTA }}>
           Hotel La Fontana · Bogotá

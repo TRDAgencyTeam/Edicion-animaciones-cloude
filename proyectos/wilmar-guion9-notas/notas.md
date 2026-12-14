@@ -55,3 +55,5 @@ Valentina: «Me gusta la voz, mándame 2 opciones más de hook, agrega mucho mov
   «veintinueve/treinta» se muestran como 29/30.
 - «Cuando hable del hotel La Fontana, coloca imágenes reales del hotel»: no hay fotos en su Drive ni en ClickUp
   (la tarea dice que las tiene Audiovisual). Pedidas. Commons respondió con límite de peticiones; no se insiste.
+- Valentina mandó una foto del hotel («mira usa esa»): medios/hotel/hotel-1.jpg, en una polaroid que se pega sobre la
+  nota del evento en «Hotel» y sale volando en «con». Las de Commons no hacen falta.
