@@ -25,7 +25,7 @@ const GANCHO: "A" | "B" | "C" = "C"; // elegido por Valentina (14-dic)
 
 // los colores de Wilmar (sus anuncios): negro, amarillo oro y blanco. Las notas, en tonos de su amarillo y blanco
 // para comparar fondos: si tiene nombre, todas las escenas del cuerpo usan medios/fondos/<nombre>.jpg
-const FONDO_PRUEBA: string = "fieltro-foco";
+const FONDO_PRUEBA: string = "";
 
 const AMARILLO = "#F6C21C";
 const ROSA = "#FFFFFF";
@@ -775,7 +775,7 @@ export default function Video() {
     <Nota x={220} y={2300} w={300} h={300} color={VERDE} rot={4} entra={f < T.florida ? 0 : sp(T.florida)} sale={rampa(T.gratis - 14, 24)}>
       <svg viewBox="0 0 100 100" style={{ width: 130, height: 130 }}>
         {/* la península de Florida, a mano */}
-        <path d="M10 20 L62 20 L66 30 C72 44 80 58 84 74 C86 84 80 92 74 86 C66 76 60 62 54 50 C50 40 44 34 34 32 L10 32 Z" fill="#0f6f8f" stroke={TINTA} strokeWidth={4} strokeLinejoin="round" />
+        <path d="M10 20 L62 20 L66 30 C72 44 80 58 84 74 C86 84 80 92 74 86 C66 76 60 62 54 50 C50 40 44 34 34 32 L10 32 Z" fill={AMARILLO} stroke={TINTA} strokeWidth={4} strokeLinejoin="round" />
       </svg>
       <Rotulo t="Invertir en Florida" size={34} />
     </Nota>
@@ -878,11 +878,11 @@ export default function Video() {
   // ── los fondos de cada escena ──
   const escenas: { desde: number; ancla: Cam; pinta: React.ReactNode; img?: string; tile?: number }[] = [
     { desde: 0, ancla: { x: 0, y: 0, s: 1 }, pinta: null, img: "corcho.jpg", tile: 700 }, // el tablero: corcho cálido (pedido por Valentina)
-    { desde: T.elBanco - 8, ancla: { x: 0, y: -100, s: 1 }, pinta: null, img: "madera.jpg" }, // el escritorio del lío
-    { desde: T.ahora - 6, ancla: { x: 0, y: 30, s: 1 }, pinta: null, img: "salon.jpg" }, // el salón, con sus luces
-    { desde: T.evento - 16, ancla: { x: 0, y: 1300, s: 1 }, pinta: <Ciudad f={f} /> }, // Bogotá de noche
-    { desde: T.paraTi - 20, ancla: { x: 0, y: 2400, s: 1 }, pinta: <Atardecer f={f} /> }, // Florida
-    { desde: T.gratis - 16, ancla: { x: 0, y: 3250, s: 1 }, pinta: <Rayos f={f} /> }, // el cierre
+    { desde: T.elBanco - 8, ancla: { x: 0, y: -100, s: 1 }, pinta: null, img: "fondos/fieltro-foco.jpg" }, // el lío: fieltro negro con foco
+    { desde: T.ahora - 6, ancla: { x: 0, y: 30, s: 1 }, pinta: null, img: "fondos/cuaderno.jpg" }, // el salón: todo claro, cuaderno
+    { desde: T.evento - 16, ancla: { x: 0, y: 1300, s: 1 }, pinta: null, img: "fondos/rejilla-oro.jpg" }, // el evento: negro con rejilla oro
+    { desde: T.paraTi - 20, ancla: { x: 0, y: 2400, s: 1 }, pinta: null, img: "fondos/cuaderno.jpg" }, // es para ti: cuaderno
+    { desde: T.gratis - 16, ancla: { x: 0, y: 3250, s: 1 }, pinta: null, img: "fondos/fieltro-foco.jpg" }, // el cierre: fieltro con foco en el botón
   ];
   if (FONDO_PRUEBA) escenas.forEach((e, i) => i > 0 && Object.assign(e, { pinta: null, img: `fondos/${FONDO_PRUEBA}.jpg`, tile: undefined }));
   const actual = escenas.reduce((k, e, i) => (f >= e.desde ? i : k), 0);
