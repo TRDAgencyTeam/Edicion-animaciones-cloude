@@ -1,0 +1,5 @@
+- pegar.mp3: «Rolled paper,slapping 8.wav» de kaonaya, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/kaonaya/sounds/131359
+- pegar2.mp3: «Rolled paper,slapping 1.wav» de kaonaya, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/kaonaya/sounds/131337
+- pop.mp3: «Pop 2» de greenvwbeetle, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/greenvwbeetle/sounds/244654
+- zum.mp3: «Swipe Whoosh» de qubodup, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/qubodup/sounds/60007
+- vuelan.mp3: «Cartoony whooshes» de BranRainey, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/BranRainey/sounds/142348

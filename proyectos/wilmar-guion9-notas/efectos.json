@@ -1,0 +1,117 @@
+[
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "bancos",
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 0,
+  "dura": 0.3,
+  "por": "se pega la nota del banco"
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "constructoras",
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 1.5,
+  "dura": 0.3,
+  "por": "se pega la nota de la constructora"
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "agentes",
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": -1,
+  "dura": 0.3,
+  "por": "se pega la nota del agente"
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "asesores",
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -8,
+  "semitonos": 2.5,
+  "dura": 0.3,
+  "por": "se pega la nota del asesor tributario"
+ },
+ {
+  "sonido": "pegar",
+  "en": 0.0,
+  "parte": "ataque",
+  "db": -5,
+  "dura": 0.3,
+  "por": "la casa de Miami se estampa contra el tablero (primer fotograma)"
+ },
+ {
+  "sonido": "zum",
+  "en": {
+   "palabra": "Miami",
+   "mas": 0.1
+  },
+  "parte": "pico",
+  "db": -10,
+  "dura": 0.45,
+  "por": "la cámara sale disparada hacia atrás"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "vas",
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 0,
+  "dura": 0.14,
+  "por": "aparece el hueco número 1"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "vas",
+   "mas": 0.1
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 2,
+  "dura": 0.14,
+  "por": "aparece el hueco número 2"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "vas",
+   "mas": 0.2
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 4,
+  "dura": 0.14,
+  "por": "aparece el hueco número 3"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "vas",
+   "mas": 0.30000000000000004
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 6,
+  "dura": 0.14,
+  "por": "aparece el hueco número 4"
+ }
+]

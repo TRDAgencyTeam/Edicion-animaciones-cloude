@@ -1,0 +1,10 @@
+  0.00 s  pegar         la casa de Miami se estampa contra el tablero (primer fotograma)
+  1.44 s  zum           la cámara sale disparada hacia atrás
+  2.01 s  pop           aparece el hueco número 1
+  2.11 s  pop           aparece el hueco número 2
+  2.21 s  pop           aparece el hueco número 3
+  2.31 s  pop           aparece el hueco número 4
+  3.20 s  pegar         se pega la nota del banco
+  3.82 s  pegar         se pega la nota de la constructora
+  4.82 s  pegar         se pega la nota del agente
+  6.26 s  pegar         se pega la nota del asesor tributario

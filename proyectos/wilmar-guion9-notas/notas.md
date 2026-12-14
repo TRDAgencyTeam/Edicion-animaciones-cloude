@@ -14,3 +14,12 @@ contacto. Entrega: Wilmar_EventoBOGEneroIAAnimado_Guion 9_v1.mp4.
   «?» en el primer fotograma (la promesa: te faltan 4), y cada experto se pega al nombrarlo.
 - Letra de rotulador (Permanent Marker, OFL) en medios/, cargada con FontFace: sin red al renderizar.
 - Notas de la derecha a x ±262 para no meterse en la columna de botones de Instagram.
+
+## Ganchos (14-dic)
+Valentina: «Me gusta la voz, mándame 2 opciones más de hook, agrega mucho movimiento, retención y dopamina».
+- A: huecos con «?» desde el primer fotograma, la cámara se aleja y las «?» saltan en «hablar».
+- B: el tablero lleno de papeles (Notaría, Crédito, Impuestos…) que salen volando; aparecen los 4 huecos.
+- C: la casa de Miami se estampa a pantalla completa, la cámara sale disparada en «Miami», huecos 1-2-3-4.
+- Para todos: estela de movimiento cuando la cámara va rápida y un golpecito en el tablero cada vez que se pega una nota.
+- Sonidos (Openverse, cc0): pegar/pegar2 (papel), pop, zum. efectos.json se rehace para el gancho elegido.
+- Pidió colores y tipografía de Wilmar: no hay manual en Drive ni en ClickUp; se los he pedido.

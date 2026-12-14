@@ -16,6 +16,9 @@ if (typeof document !== "undefined") {
   });
 }
 
+// el gancho: A (huecos con «?»), B (explosión de notas), C (golpe en Miami y zoom con 1-2-3-4)
+const GANCHO: "A" | "B" | "C" = "C";
+
 const AMARILLO = "#FFE15A";
 const ROSA = "#FF9EC0";
 const AZUL = "#8ED8FF";
@@ -315,8 +318,17 @@ export default function Video() {
   };
 
   // ── la cámara: dónde mira y cuánto se acerca ──
-  const cam = camara(f, [
-    [0, { x: 0, y: 0, s: 1.02 }],
+  const miami = cue("Miami");
+  const vas = cue("vas");
+  const hablar = cue("hablar");
+  const inicio: [number, Cam, number?][] =
+    GANCHO === "A"
+      ? [[0, { x: 0, y: 60, s: 1.3 }], [6, { x: 0, y: 0, s: 1.02 }, miami - 6]]
+      : GANCHO === "B"
+        ? [[0, { x: 0, y: 0, s: 1.12 }], [12, { x: 0, y: 0, s: 1.02 }, 40]]
+        : [[0, { x: 0, y: 10, s: 2.75 }], [miami - 2, { x: 0, y: 0, s: 1.02 }, 16]];
+  const camEn = (g: number) => camara(g, [
+    ...inicio,
     [T.colombia - 6, { x: 0, y: 250, s: 0.66 }, 48],
     [T.elBanco - 6, { x: -250, y: -150, s: 1.32 }, 36],
     [T.laConstructora - 8, { x: 250, y: -150, s: 1.32 }, 36],
@@ -327,9 +339,28 @@ export default function Video() {
     [T.paraTi - 18, { x: 0, y: 2400, s: 0.95 }, 52],
     [T.gratis - 14, { x: 0, y: 3250, s: 0.95 }, 50],
   ]);
+  const cam = camEn(f);
+  // estela de movimiento: cuanto más rápido va la cámara, más se emborrona (como una cámara de verdad)
+  const antes = camEn(f - 1);
+  const velocidad = Math.hypot((cam.x - antes.x) * cam.s, (cam.y - antes.y) * cam.s) + Math.abs(cam.s - antes.s) * 900;
+  const estela = Math.min(10, Math.max(0, velocidad * 0.09 - 0.4));
+  // sacudidas: un golpe hace temblar el tablero
+  const golpes: [number, number][] = [
+    ...(GANCHO === "B" ? [[10, 22]] : GANCHO === "C" ? [[0, 22], [miami + 12, 14]] : []) as [number, number][],
+    // cada experto que se pega da un golpecito al tablero
+    ...[T.bancos, T.constructoras, T.agentes, T.asesores].map((g) => [g + 2, 7] as [number, number]),
+  ];
+  let sx = 0, sy = 0;
+  for (const [g, fuerza] of golpes) {
+    const d = f - g;
+    if (d < 0 || d > 22) continue;
+    const a = fuerza * Math.exp(-d / 5);
+    sx += a * Math.sin(d * 2.1);
+    sy += a * Math.cos(d * 2.7);
+  }
   // un respiro de la cámara, para que nada esté quieto
   const respira = 1 + 0.012 * Math.sin(f / 50);
-  const mundo = `translate(${CX}px, ${CY}px) scale(${cam.s * respira}) translate(${-cam.x}px, ${-cam.y}px)`;
+  const mundo = `translate(${CX + sx}px, ${CY + sy}px) scale(${cam.s * respira}) translate(${-cam.x}px, ${-cam.y}px)`;
 
   // ── escena 1: los cuatro expertos alrededor de la casa en Miami ──
   const expertos = [
@@ -369,16 +400,20 @@ export default function Video() {
 
   // la casa de Miami, el centro de todo; se va cuando se juntan
   const casa = (
-    <Nota x={0} y={5} w={300} h={260} color="#FFFFFF" rot={-1} entra={sp(-30)} cinta sale={rampa(T.tenerlos, 30)} z={5}>
+    <Nota x={0} y={5} w={300} h={260} color="#FFFFFF" rot={-1} entra={GANCHO === "C" ? sp(-4, 9) : sp(-30)} cinta sale={rampa(T.tenerlos, 30)} z={5}>
       <Icono tipo="casa" size={130} color="#0f6f8f" />
       <Rotulo t="Tu propiedad en Miami" size={30} color="#0f6f8f" />
     </Nota>
   );
 
   // huecos vacíos al principio: «vas a necesitar cuatro» (la promesa del primer fotograma)
+  const huecoEntra = (i: number) =>
+    GANCHO === "A" ? 1 : GANCHO === "B" ? (f < 26 + i * 7 ? 0 : sp(26 + i * 7, 10)) : f < vas + i * 6 ? 0 : sp(vas + i * 6, 10);
   const huecos = expertos.map((e, i) => {
     const op = 1 - (f < e.en ? 0 : rampa(e.en, 6));
-    if (op <= 0) return null;
+    const en = huecoEntra(i);
+    if (op <= 0 || en <= 0.001) return null;
+    const salto = f < hablar + i * 4 ? 0 : Math.sin(cl((f - hablar - i * 4) / 12) * Math.PI);
     return (
       <div
         key={i}
@@ -390,20 +425,63 @@ export default function Video() {
           height: 250,
           border: "6px dashed rgba(255,250,235,0.85)",
           borderRadius: 10,
-          transform: `rotate(${e.r}deg) scale(${1 + 0.03 * Math.sin(f / 9 + i)})`,
-          opacity: op,
+          transform: `rotate(${e.r + salto * 8}deg) scale(${interpolate(en, [0, 1], [0.3, 1]) * (1 + 0.03 * Math.sin(f / 9 + i) + 0.14 * salto)})`,
+          opacity: op * cl(en * 2),
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
           fontFamily: MARKER,
           fontSize: 130,
-          color: "rgba(255,250,235,0.9)",
+          color: GANCHO === "C" ? "#FFFDF6" : "rgba(255,250,235,0.9)",
+          textShadow: GANCHO === "C" ? "0 6px 12px rgba(0,0,0,0.35)" : undefined,
         }}
       >
-        ?
+        {GANCHO === "C" ? i + 1 : "?"}
       </div>
     );
   });
+
+  // ── gancho B: el lío de papeles que salta por los aires ──
+  const papeles = ["Banco", "Notaría", "Crédito", "Impuestos", "Visa", "Abogado", "Llamar", "Papeles", "Constructora", "Agente", "Contador", "¿Tasa?", "Escrituras", "¿Cuándo?", "Reunión", "Firma", "Avalúo", "¿Quién?", "Seguro", "Cierre", "Divisas", "Trámite", "Correo", "Cuota"];
+  const colores = [AMARILLO, ROSA, AZUL, VERDE, NARANJA, "#FFFFFF"];
+  const explota = GANCHO === "B" ? Math.max(0, (f - 10) / 26) : 0;
+  const lioB =
+    GANCHO === "B" && explota < 1.4
+      ? papeles.map((t, i) => {
+          // posiciones repartidas por todo lo que se ve, sin orden
+          const col = i % 4, fila = Math.floor(i / 4);
+          const x0 = -430 + col * 287 + ((i * 53) % 70) - 35;
+          const y0 = -560 + fila * 210 + ((i * 37) % 60) - 30;
+          const ang = Math.atan2(y0 + 1, x0 + 0.5);
+          const p = Math.pow(Math.min(1.4, explota), 1.6);
+          const d = p * (1300 + ((i * 97) % 500));
+          const tiembla = f < 10 ? Math.sin(f * 1.7 + i) * 3 : 0;
+          return (
+            <div
+              key={i}
+              style={{
+                position: "absolute",
+                left: x0 + Math.cos(ang) * d - 120,
+                top: y0 + Math.sin(ang) * d - 95,
+                width: 240,
+                height: 190,
+                background: colores[i % colores.length],
+                boxShadow: "0 10px 22px rgba(40,20,0,0.45)",
+                transform: `rotate(${((i * 29) % 30) - 15 + tiembla + p * (i % 2 ? 300 : -300)}deg)`,
+                zIndex: 90 + (i % 7),
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                fontFamily: MARKER,
+                fontSize: 40,
+                color: TINTA,
+              }}
+            >
+              {t}
+            </div>
+          );
+        })
+      : null;
 
   // ── escena 1b: desde Colombia, semanas de llamadas y reuniones ──
   const fuera1b = rampa(T.elBanco - 4, 22);
@@ -708,7 +786,7 @@ export default function Video() {
 
   return (
     <AbsoluteFill style={{ background: "#b9864f", overflow: "hidden", opacity: marco }}>
-      <div style={{ position: "absolute", left: 0, top: 0, transform: mundo, transformOrigin: "0 0" }}>
+      <div style={{ position: "absolute", left: 0, top: 0, transform: mundo, transformOrigin: "0 0", filter: estela > 0.3 ? `blur(${estela.toFixed(1)}px)` : undefined }}>
         {corcho}
         {huecos}
         {salon}
@@ -724,6 +802,7 @@ export default function Video() {
         {reuniones}
         {contador}
         {notasExpertos}
+        {lioB}
         {hilos}
         {signo}
         {bocadillo(-250, -380, "¡Haz esto!", T.unaCosa - 6, T.laConstructora - 4, "#fff", -5)}
