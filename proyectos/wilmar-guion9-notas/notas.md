@@ -23,3 +23,15 @@ Valentina: «Me gusta la voz, mándame 2 opciones más de hook, agrega mucho mov
 - Para todos: estela de movimiento cuando la cámara va rápida y un golpecito en el tablero cada vez que se pega una nota.
 - Sonidos (Openverse, cc0): pegar/pegar2 (papel), pop, zum. efectos.json se rehace para el gancho elegido.
 - Pidió colores y tipografía de Wilmar: no hay manual en Drive ni en ClickUp; se los he pedido.
+
+## Gancho C, marca y fondos (14-dic)
+- Valentina: «Me gusta la 3, pero el efecto de la casa grande que sea más fluido». La cámara se sigue acercando
+  despacio mientras habla y sale en «Miami» con una curva que arranca rápida y se posa suave (44 fotogramas); estela
+  más suave (máx. 3,5 px) y sin el segundo temblor.
+- Colores de Wilmar (de un anuncio suyo): negro, amarillo oro #F6C21C y blanco; letra Montserrat Black en mayúsculas.
+  Título en franja negra con palabras en caja amarilla; evento como su franja amarilla; botón «REGÍSTRATE GRATIS» oro.
+- Valentina: «Usa un fondo diferente en cada escena». Corcho oscuro (expertos) → madera (el lío) → salón con luces
+  doradas → Bogotá de noche (evento) → atardecer con palmeras (Florida) → rayos oro (cierre). Cada uno entra en
+  círculo desde el centro y se mueve con paralaje.
+- Sin música: la voz y los sonidos bastan; si la quieren, se añade debajo.
+- Entrega v1: salida/Wilmar_EventoBOGEneroIAAnimado_Guion 9_v1.mp4 (48,6 s, 1080×1920, 60 fps, -14 LUFS).

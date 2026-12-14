@@ -1,117 +1,583 @@
 [
  {
   "sonido": "pegar",
-  "en": {
-   "palabra": "bancos",
-   "mas": 0.03
-  },
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 0,
-  "dura": 0.3,
-  "por": "se pega la nota del banco"
- },
- {
-  "sonido": "pegar",
-  "en": {
-   "palabra": "constructoras",
-   "mas": 0.03
-  },
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 1.5,
-  "dura": 0.3,
-  "por": "se pega la nota de la constructora"
- },
- {
-  "sonido": "pegar",
-  "en": {
-   "palabra": "agentes",
-   "mas": 0.03
-  },
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -1,
-  "dura": 0.3,
-  "por": "se pega la nota del agente"
- },
- {
-  "sonido": "pegar",
-  "en": {
-   "palabra": "asesores",
-   "mas": 0.03
-  },
-  "parte": "ataque",
-  "db": -8,
-  "semitonos": 2.5,
-  "dura": 0.3,
-  "por": "se pega la nota del asesor tributario"
- },
- {
-  "sonido": "pegar",
   "en": 0.0,
   "parte": "ataque",
   "db": -5,
-  "dura": 0.3,
-  "por": "la casa de Miami se estampa contra el tablero (primer fotograma)"
+  "semitonos": 0,
+  "por": "la casa de Miami se estampa contra el tablero (primer fotograma)",
+  "dura": 0.3
  },
  {
   "sonido": "zum",
   "en": {
    "palabra": "Miami",
-   "mas": 0.1
+   "vez": 1,
+   "mas": -0.04
   },
   "parte": "pico",
   "db": -10,
-  "dura": 0.45,
-  "por": "la cámara sale disparada hacia atrás"
+  "semitonos": 0,
+  "por": "la cámara sale disparada hacia atrás",
+  "dura": 0.45
  },
  {
   "sonido": "pop",
   "en": {
    "palabra": "vas",
+   "vez": 1,
    "mas": 0.0
   },
   "parte": "ataque",
   "db": -13,
   "semitonos": 0,
-  "dura": 0.14,
-  "por": "aparece el hueco número 1"
+  "por": "aparece el hueco número 1",
+  "dura": 0.14
  },
  {
   "sonido": "pop",
   "en": {
    "palabra": "vas",
+   "vez": 1,
    "mas": 0.1
   },
   "parte": "ataque",
   "db": -13,
   "semitonos": 2,
-  "dura": 0.14,
-  "por": "aparece el hueco número 2"
+  "por": "aparece el hueco número 2",
+  "dura": 0.14
  },
  {
   "sonido": "pop",
   "en": {
    "palabra": "vas",
+   "vez": 1,
    "mas": 0.2
   },
   "parte": "ataque",
   "db": -13,
   "semitonos": 4,
-  "dura": 0.14,
-  "por": "aparece el hueco número 3"
+  "por": "aparece el hueco número 3",
+  "dura": 0.14
  },
  {
   "sonido": "pop",
   "en": {
    "palabra": "vas",
+   "vez": 1,
    "mas": 0.30000000000000004
   },
   "parte": "ataque",
   "db": -13,
   "semitonos": 6,
-  "dura": 0.14,
-  "por": "aparece el hueco número 4"
+  "por": "aparece el hueco número 4",
+  "dura": 0.14
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "bancos",
+   "vez": 1,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 0,
+  "por": "se pega la nota bancos",
+  "dura": 0.3
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "constructoras",
+   "vez": 1,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 1.5,
+  "por": "se pega la nota constructoras",
+  "dura": 0.3
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "agentes",
+   "vez": 1,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": -1,
+  "por": "se pega la nota agentes",
+  "dura": 0.3
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "asesores",
+   "vez": 1,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 2.5,
+  "por": "se pega la nota asesores",
+  "dura": 0.3
+ },
+ {
+  "sonido": "pegar2",
+  "en": {
+   "palabra": "Colombia",
+   "vez": 1,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -10,
+  "semitonos": 0,
+  "por": "se pega la nota de Colombia",
+  "dura": 0.2
+ },
+ {
+  "sonido": "escribir",
+  "en": {
+   "palabra": "semanas",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -20,
+  "semitonos": 0,
+  "por": "se van tachando los días del calendario",
+  "dura": 1.2
+ },
+ {
+  "sonido": "telefono",
+  "en": {
+   "palabra": "llamadas",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -19,
+  "semitonos": 0,
+  "por": "el teléfono suena y tiembla",
+  "dura": 0.9
+ },
+ {
+  "sonido": "pegar2",
+  "en": {
+   "palabra": "reuniones",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -12,
+  "semitonos": -1.0,
+  "por": "se amontona la reunión 1",
+  "dura": 0.2
+ },
+ {
+  "sonido": "pegar2",
+  "en": {
+   "palabra": "reuniones",
+   "vez": 1,
+   "mas": 0.1
+  },
+  "parte": "ataque",
+  "db": -12,
+  "semitonos": 0.5,
+  "por": "se amontona la reunión 2",
+  "dura": 0.2
+ },
+ {
+  "sonido": "pegar2",
+  "en": {
+   "palabra": "reuniones",
+   "vez": 1,
+   "mas": 0.2
+  },
+  "parte": "ataque",
+  "db": -12,
+  "semitonos": 2.0,
+  "por": "se amontona la reunión 3",
+  "dura": 0.2
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "cosa",
+   "vez": 1,
+   "mas": -0.1
+  },
+  "parte": "ataque",
+  "db": -12,
+  "semitonos": 1,
+  "por": "sale el bocadillo del banco",
+  "dura": 0.14
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "otra",
+   "vez": 1,
+   "mas": -0.13
+  },
+  "parte": "ataque",
+  "db": -12,
+  "semitonos": -1,
+  "por": "sale el bocadillo de la constructora",
+  "dura": 0.14
+ },
+ {
+  "sonido": "pegar2",
+  "en": {
+   "palabra": "contador",
+   "vez": 1,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -10,
+  "semitonos": 0,
+  "por": "se pega la nota del contador",
+  "dura": 0.2
+ },
+ {
+  "sonido": "golpe",
+  "en": {
+   "palabra": "sistema",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 0,
+  "por": "aparece la ? roja grande",
+  "dura": 0.4
+ },
+ {
+  "sonido": "despegar",
+  "en": {
+   "palabra": "tenerlos",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "pico",
+  "db": -14,
+  "semitonos": 0,
+  "por": "se despega la nota 1",
+  "dura": 0.35
+ },
+ {
+  "sonido": "despegar",
+  "en": {
+   "palabra": "tenerlos",
+   "vez": 1,
+   "mas": 0.13
+  },
+  "parte": "pico",
+  "db": -14,
+  "semitonos": 1,
+  "por": "se despega la nota 2",
+  "dura": 0.35
+ },
+ {
+  "sonido": "despegar",
+  "en": {
+   "palabra": "tenerlos",
+   "vez": 1,
+   "mas": 0.26
+  },
+  "parte": "pico",
+  "db": -14,
+  "semitonos": 2,
+  "por": "se despega la nota 3",
+  "dura": 0.35
+ },
+ {
+  "sonido": "despegar",
+  "en": {
+   "palabra": "tenerlos",
+   "vez": 1,
+   "mas": 0.39
+  },
+  "parte": "pico",
+  "db": -14,
+  "semitonos": 3,
+  "por": "se despega la nota 4",
+  "dura": 0.35
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "salon",
+   "vez": 1,
+   "mas": 0.02
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 0,
+  "por": "las notas aterrizan en el salón",
+  "dura": 0.3
+ },
+ {
+  "sonido": "bien",
+  "en": {
+   "palabra": "uno",
+   "vez": 1,
+   "mas": 0.02
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 0,
+  "por": "check en la nota 1",
+  "dura": 0.3
+ },
+ {
+  "sonido": "bien",
+  "en": {
+   "palabra": "uno",
+   "vez": 2,
+   "mas": 0.02
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 2,
+  "por": "check en la nota 2",
+  "dura": 0.3
+ },
+ {
+  "sonido": "bien",
+  "en": {
+   "palabra": "cada",
+   "vez": 1,
+   "mas": 0.02
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 4,
+  "por": "check en la nota 3",
+  "dura": 0.3
+ },
+ {
+  "sonido": "bien",
+  "en": {
+   "palabra": "uno",
+   "vez": 3,
+   "mas": 0.02
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 6,
+  "por": "check en la nota 4",
+  "dura": 0.3
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "dudas",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -12,
+  "semitonos": 0,
+  "por": "estallan las interrogaciones",
+  "dura": 0.14
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "evento",
+   "vez": 1,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": 0,
+  "por": "llega la nota grande del evento",
+  "dura": 0.3
+ },
+ {
+  "sonido": "escribir",
+  "en": {
+   "palabra": "veintinueve",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -20,
+  "semitonos": 0,
+  "por": "se escribe la fecha",
+  "dura": 0.5
+ },
+ {
+  "sonido": "escribir",
+  "en": {
+   "palabra": "Hotel",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -20,
+  "semitonos": 1,
+  "por": "se escribe el hotel",
+  "dura": 0.4
+ },
+ {
+  "sonido": "pegar2",
+  "en": {
+   "palabra": "bancos",
+   "vez": 2,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 0,
+  "por": "se pega bancos",
+  "dura": 0.2
+ },
+ {
+  "sonido": "pegar2",
+  "en": {
+   "palabra": "constructoras",
+   "vez": 2,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 1,
+  "por": "se pega constructoras",
+  "dura": 0.2
+ },
+ {
+  "sonido": "pegar2",
+  "en": {
+   "palabra": "asesores",
+   "vez": 2,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 2,
+  "por": "se pega asesores",
+  "dura": 0.2
+ },
+ {
+  "sonido": "pegar2",
+  "en": {
+   "palabra": "agentes",
+   "vez": 2,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 3,
+  "por": "se pega agentes",
+  "dura": 0.2
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "Miami",
+   "vez": 3,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 0,
+  "por": "sale la pastilla Miami",
+  "dura": 0.14
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "Orlando",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -13,
+  "semitonos": 2,
+  "por": "sale la pastilla Orlando",
+  "dura": 0.14
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "ti",
+   "vez": 1,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 0,
+  "por": "se pega la nota Tú",
+  "dura": 0.3
+ },
+ {
+  "sonido": "pegar",
+  "en": {
+   "palabra": "Florida",
+   "vez": 1,
+   "mas": 0.03
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 2,
+  "por": "se pega la nota de Florida",
+  "dura": 0.3
+ },
+ {
+  "sonido": "ding",
+  "en": {
+   "palabra": "informacion",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -14,
+  "semitonos": 0,
+  "por": "check de información completa",
+  "dura": 0.5
+ },
+ {
+  "sonido": "golpe",
+  "en": {
+   "palabra": "gratis",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": 0,
+  "por": "el sello GRATIS cae",
+  "dura": 0.5
+ },
+ {
+  "sonido": "escribir",
+  "en": {
+   "palabra": "cupos",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -22,
+  "semitonos": 0,
+  "por": "las sillas se van llenando",
+  "dura": 0.6
+ },
+ {
+  "sonido": "ding",
+  "en": {
+   "palabra": "Toca",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 3,
+  "por": "aparece el botón Regístrate gratis",
+  "dura": 0.5
  }
 ]

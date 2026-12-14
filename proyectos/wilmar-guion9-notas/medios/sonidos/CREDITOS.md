@@ -3,3 +3,9 @@
 - pop.mp3: «Pop 2» de greenvwbeetle, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/greenvwbeetle/sounds/244654
 - zum.mp3: «Swipe Whoosh» de qubodup, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/qubodup/sounds/60007
 - vuelan.mp3: «Cartoony whooshes» de BranRainey, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/BranRainey/sounds/142348
+- ding.mp3: «ding.wav» de mark205, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/mark205/sounds/580649
+- golpe.mp3: «Thump.mp3» de mpuffenbarger, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/mpuffenbarger/sounds/683031
+- telefono.mp3: «Digital Phone Ring» de Perkin, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Perkin/sounds/178377
+- despegar.mp3: «Packaging Paper Tear Short.wav» de afleetingspeck, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/afleetingspeck/sounds/140461
+- escribir.mp3: «pencil scribble» de odilonmarcenaro, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/odilonmarcenaro/sounds/615052
+- bien.mp3: «correct» de ertfelda, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/ertfelda/sounds/243701

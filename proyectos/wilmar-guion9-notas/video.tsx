@@ -8,28 +8,35 @@ import { useVoz } from "@motor";
 
 // la letra de rotulador va en medios/ (Permanent Marker, libre, OFL): se carga desde aquí, sin depender de la red
 const MARKER = "Marker Local";
+const MARCA = "Montserrat Local"; // la letra de Wilmar: palo seco gruesa, en mayúsculas
 if (typeof document !== "undefined") {
   const espera = delayRender("letra de rotulador");
-  new FontFace(MARKER, `url(${staticFile("PermanentMarker.woff2")})`).load().then((ff) => {
-    document.fonts.add(ff);
+  Promise.all([
+    new FontFace(MARKER, `url(${staticFile("PermanentMarker.woff2")})`).load(),
+    new FontFace(MARCA, `url(${staticFile("Montserrat.woff2")})`, { weight: "100 900" }).load(),
+  ]).then((ffs) => {
+    ffs.forEach((ff) => document.fonts.add(ff));
     continueRender(espera);
   });
 }
 
 // el gancho: A (huecos con «?»), B (explosión de notas), C (golpe en Miami y zoom con 1-2-3-4)
-const GANCHO: "A" | "B" | "C" = "C";
+const GANCHO: "A" | "B" | "C" = "C"; // elegido por Valentina (14-dic)
 
-const AMARILLO = "#FFE15A";
-const ROSA = "#FF9EC0";
-const AZUL = "#8ED8FF";
-const VERDE = "#B4EB74";
-const NARANJA = "#FFB866";
+// los colores de Wilmar (sus anuncios): negro, amarillo oro y blanco. Las notas, en tonos de su amarillo y blanco
+const AMARILLO = "#F6C21C";
+const ROSA = "#FFFFFF";
+const AZUL = "#FFE48A";
+const VERDE = "#F4EBD6";
+const NARANJA = "#E8AE10";
+const NEGRO = "#111111";
+const ORO = "linear-gradient(180deg, #FFE27A 0%, #F6C21C 45%, #C9940A 100%)";
 const TINTA = "#1d1b1a";
 const ROJO = "#E0362C";
 
 // el centro del escenario en pantalla: entre el título (arriba) y el subtítulo (abajo)
 const CX = 540;
-const CY = 900;
+const CY = 885;
 
 const cl = (x: number) => Math.max(0, Math.min(1, x));
 const suave = Easing.bezier(0.45, 0, 0.2, 1);
@@ -229,38 +236,103 @@ const Check: React.FC<{ p: number; size?: number; x: number; y: number }> = ({ p
 
 // ───────── el título del anuncio, fijo arriba ─────────
 const Titulo: React.FC = () => (
-  <div style={{ position: "absolute", left: 70, right: 70, top: 282, zIndex: 100 }}>
+  <div style={{ position: "absolute", left: 60, right: 60, top: 280, zIndex: 100 }}>
     <div
       style={{
-        background: "#FFFDF6",
-        padding: "24px 30px 26px",
-        boxShadow: "0 14px 30px rgba(40,20,0,0.35)",
-        transform: "rotate(-1deg)",
-        borderRadius: 4,
-        position: "relative",
+        background: NEGRO,
+        padding: "24px 26px 26px",
+        boxShadow: "0 16px 34px rgba(0,0,0,0.55)",
+        borderRadius: 6,
+        borderBottom: `6px solid ${AMARILLO}`,
+        fontFamily: MARCA,
+        fontWeight: 900,
+        fontSize: 46,
+        lineHeight: 1.16,
+        color: "#FFFFFF",
+        textAlign: "center",
+        textTransform: "uppercase",
+        letterSpacing: -0.5,
       }}
     >
-      <div style={{ position: "absolute", left: -18, top: -14, width: 96, height: 34, background: "rgba(255,255,255,0.6)", transform: "rotate(-30deg)", boxShadow: "0 1px 3px rgba(0,0,0,0.15)" }} />
-      <div style={{ position: "absolute", right: -18, top: -14, width: 96, height: 34, background: "rgba(255,255,255,0.6)", transform: "rotate(30deg)", boxShadow: "0 1px 3px rgba(0,0,0,0.15)" }} />
-      <div style={{ fontFamily: "Figtree", fontWeight: 800, fontSize: 49, lineHeight: 1.12, color: TINTA, textAlign: "center", letterSpacing: -0.5 }}>
-        Para comprar propiedad en Miami necesitas <span style={{ color: ROJO }}>4 expertos.</span>
-        <br />
-        <span style={{ background: `linear-gradient(transparent 52%, ${AMARILLO} 52%, ${AMARILLO} 92%, transparent 92%)`, padding: "0 6px" }}>
-          Los reunimos en Bogotá
-        </span>
-      </div>
+      Para comprar propiedad en Miami necesitas{" "}
+      <span style={{ background: AMARILLO, color: NEGRO, padding: "0 10px" }}>4 expertos.</span>
+      <div style={{ height: 1, background: "rgba(255,255,255,0.5)", margin: "14px 40px 12px" }} />
+      Los reunimos en <span style={{ background: AMARILLO, color: NEGRO, padding: "0 10px" }}>Bogotá</span>
     </div>
+  </div>
+);
+
+// ───────── los fondos: uno por escena ─────────
+// Van detrás del tablero, a pantalla completa, y se mueven un poco con la cámara (paralaje) para que se note el viaje.
+// Cada escena nueva entra abriéndose en círculo desde el centro.
+const Ciudad: React.FC<{ f: number }> = ({ f }) => {
+  const edificios = Array.from({ length: 16 }, (_, i) => {
+    const w = 70 + ((i * 37) % 60), h = 380 + ((i * 113) % 520), x = i * 84 - 40;
+    return { x, w, h };
+  });
+  return (
+    <svg viewBox="0 0 1400 2400" preserveAspectRatio="xMidYMid slice" style={{ width: "100%", height: "100%" }}>
+      <defs>
+        <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#06080f" />
+          <stop offset="0.55" stopColor="#141a2a" />
+          <stop offset="0.8" stopColor="#5a3d12" />
+          <stop offset="1" stopColor="#0a0806" />
+        </linearGradient>
+      </defs>
+      <rect width="1400" height="2400" fill="url(#cielo)" />
+      {edificios.map((e, i) => (
+        <g key={i}>
+          <rect x={e.x} y={2050 - e.h} width={e.w} height={e.h + 400} fill="#07070a" />
+          {Array.from({ length: Math.floor(e.h / 34) }, (_, r) =>
+            Array.from({ length: Math.floor(e.w / 22) }, (_, c) => {
+              const on = ((i * 7 + r * 13 + c * 5) % 9) < 4;
+              const parpadea = ((i + r + c) % 23 === 0) ? 0.5 + 0.5 * Math.sin(f / 9 + r) : 1;
+              return on ? <rect key={`${r}-${c}`} x={e.x + 6 + c * 22} y={2050 - e.h + 12 + r * 34} width={11} height={16} fill="#F6C21C" opacity={0.75 * parpadea} /> : null;
+            }),
+          )}
+        </g>
+      ))}
+    </svg>
+  );
+};
+const Atardecer: React.FC<{ f: number }> = ({ f }) => (
+  <svg viewBox="0 0 1400 2400" preserveAspectRatio="xMidYMid slice" style={{ width: "100%", height: "100%" }}>
+    <defs>
+      <linearGradient id="tarde" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#120c04" />
+        <stop offset="0.45" stopColor="#6b4306" />
+        <stop offset="0.72" stopColor="#E8AE10" />
+        <stop offset="0.8" stopColor="#FFE27A" />
+        <stop offset="0.81" stopColor="#0b0b0b" />
+        <stop offset="1" stopColor="#0b0b0b" />
+      </linearGradient>
+    </defs>
+    <rect width="1400" height="2400" fill="url(#tarde)" />
+    <circle cx="700" cy={1900 + 6 * Math.sin(f / 40)} r="230" fill="#FFF1B8" opacity="0.85" />
+    {[[180, 1940, 1], [1220, 1950, -1], [420, 1960, 1]].map(([x, y, d], i) => (
+      <g key={i} transform={`translate(${x} ${y}) scale(${d} 1) rotate(${2 * Math.sin(f / 30 + i)})`} fill="#0b0b0b">
+        <path d="M0 0 C 10 -200 30 -380 60 -520 L 76 -516 C 50 -380 30 -200 22 0 Z" />
+        <path d="M66 -520 C 0 -560 -90 -540 -150 -480 C -70 -520 0 -510 66 -505 Z M66 -520 C 140 -580 230 -560 280 -500 C 200 -530 130 -520 66 -505 Z M66 -520 C 40 -600 -20 -650 -90 -660 C -20 -620 30 -580 60 -515 Z M66 -520 C 110 -610 180 -640 240 -630 C 170 -600 110 -570 70 -515 Z" />
+      </g>
+    ))}
+  </svg>
+);
+const Rayos: React.FC<{ f: number }> = ({ f }) => (
+  <div style={{ position: "absolute", inset: -600, background: `repeating-conic-gradient(from ${f * 0.35}deg at 50% 50%, #111 0deg 9deg, #1d1606 9deg 18deg)` }}>
+    <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%, rgba(246,194,28,0.35) 0%, transparent 40%)" }} />
   </div>
 );
 
 // ───────── la cámara ─────────
 type Cam = { x: number; y: number; s: number };
-function camara(f: number, claves: [number, Cam, number?][]): Cam {
+type Clave = [number, Cam, number?, ((t: number) => number)?];
+function camara(f: number, claves: Clave[]): Cam {
   let c = claves[0][1];
   for (let i = 1; i < claves.length; i++) {
-    const [ini, dest, dura = 42] = claves[i];
+    const [ini, dest, dura = 42, curva = suave] = claves[i];
     if (f <= ini) break;
-    const p = suave(cl((f - ini) / dura));
+    const p = curva(cl((f - ini) / dura));
     c = { x: c.x + (dest.x - c.x) * p, y: c.y + (dest.y - c.y) * p, s: c.s + (dest.s - c.s) * p };
   }
   return c;
@@ -321,21 +393,28 @@ export default function Video() {
   const miami = cue("Miami");
   const vas = cue("vas");
   const hablar = cue("hablar");
-  const inicio: [number, Cam, number?][] =
+  const inicio: Clave[] =
     GANCHO === "A"
       ? [[0, { x: 0, y: 60, s: 1.3 }], [6, { x: 0, y: 0, s: 1.02 }, miami - 6]]
       : GANCHO === "B"
         ? [[0, { x: 0, y: 0, s: 1.12 }], [12, { x: 0, y: 0, s: 1.02 }, 40]]
-        : [[0, { x: 0, y: 10, s: 2.75 }], [miami - 2, { x: 0, y: 0, s: 1.02 }, 16]];
+        : [
+            [0, { x: 0, y: 10, s: 2.6 }],
+            // mientras dice «para comprar una propiedad», la cámara se sigue acercando despacio: nada quieto
+            [1, { x: 0, y: 4, s: 2.9 }, miami - 12, Easing.bezier(0.3, 0, 0.7, 1)],
+            // en «Miami» sale hacia atrás: arranca rápida y se posa suave, sin frenazo
+            [miami - 10, { x: 0, y: 0, s: 1.02 }, 44, Easing.bezier(0.55, 0, 0.1, 1)],
+          ];
   const camEn = (g: number) => camara(g, [
     ...inicio,
     [T.colombia - 6, { x: 0, y: 250, s: 0.66 }, 48],
-    [T.elBanco - 6, { x: -250, y: -150, s: 1.32 }, 36],
-    [T.laConstructora - 8, { x: 250, y: -150, s: 1.32 }, 36],
+    [T.elBanco - 6, { x: -80, y: 50, s: 0.98 }, 36],
+    [T.laConstructora - 8, { x: 80, y: 50, s: 0.98 }, 36],
     [T.contador - 10, { x: 0, y: 110, s: 0.8 }, 40],
     [T.ahora - 4, { x: 0, y: 30, s: 0.92 }, 50],
-    [T.evento - 14, { x: 0, y: 1300, s: 0.92 }, 50],
-    [T.bancosAm - 10, { x: 0, y: 1440, s: 0.82 }, 40],
+    [T.salon + 10, { x: 0, y: 40, s: 1.08 }, T.evento - T.salon - 30, Easing.bezier(0.4, 0, 0.6, 1)],
+    [T.evento - 14, { x: 0, y: 1190, s: 0.92 }, 50],
+    [T.bancosAm - 10, { x: 0, y: 1400, s: 0.8 }, 40],
     [T.paraTi - 18, { x: 0, y: 2400, s: 0.95 }, 52],
     [T.gratis - 14, { x: 0, y: 3250, s: 0.95 }, 50],
   ]);
@@ -343,10 +422,10 @@ export default function Video() {
   // estela de movimiento: cuanto más rápido va la cámara, más se emborrona (como una cámara de verdad)
   const antes = camEn(f - 1);
   const velocidad = Math.hypot((cam.x - antes.x) * cam.s, (cam.y - antes.y) * cam.s) + Math.abs(cam.s - antes.s) * 900;
-  const estela = Math.min(10, Math.max(0, velocidad * 0.09 - 0.4));
+  const estela = Math.min(3.5, Math.max(0, velocidad * 0.035 - 0.3));
   // sacudidas: un golpe hace temblar el tablero
   const golpes: [number, number][] = [
-    ...(GANCHO === "B" ? [[10, 22]] : GANCHO === "C" ? [[0, 22], [miami + 12, 14]] : []) as [number, number][],
+    ...(GANCHO === "B" ? [[10, 22]] : GANCHO === "C" ? [[0, 16]] : []) as [number, number][],
     // cada experto que se pega da un golpecito al tablero
     ...[T.bancos, T.constructoras, T.agentes, T.asesores].map((g) => [g + 2, 7] as [number, number]),
   ];
@@ -390,7 +469,7 @@ export default function Video() {
     // temblor de lío
     const tiembla = lio * 1.8 * Math.sin(f / 3 + i * 2);
     return (
-      <Nota key={e.k} x={x} y={y} w={w} h={w} color={e.c} rot={interpolate(v, [0, 1], [e.r, (i % 2 ? 2 : -2)]) + tiembla} entra={entra} levanta={lev} resalta={resalta}>
+      <Nota key={e.k} x={x} y={y} w={w} h={w} color={e.c} rot={interpolate(v, [0, 1], [e.r, (i % 2 ? 2 : -2)]) + tiembla} entra={entra} levanta={lev} resalta={resalta} sale={rampa(T.evento - 16 + i * 2, 20)}>
         <Icono tipo={e.k} size={w * 0.42} />
         <div style={{ height: w * 0.04 }} />
         <Rotulo t={e.t} size={(e.t.length > 9 ? 33 : 40) * (w / 250)} />
@@ -400,9 +479,9 @@ export default function Video() {
 
   // la casa de Miami, el centro de todo; se va cuando se juntan
   const casa = (
-    <Nota x={0} y={5} w={300} h={260} color="#FFFFFF" rot={-1} entra={GANCHO === "C" ? sp(-4, 9) : sp(-30)} cinta sale={rampa(T.tenerlos, 30)} z={5}>
-      <Icono tipo="casa" size={130} color="#0f6f8f" />
-      <Rotulo t="Tu propiedad en Miami" size={30} color="#0f6f8f" />
+    <Nota x={0} y={5} w={300} h={260} color="#FFFFFF" rot={-1} entra={GANCHO === "C" ? sp(-5, 14, 0.8) : sp(-30)} cinta sale={rampa(T.tenerlos, 30)} z={5}>
+      <Icono tipo="casa" size={130} color={NEGRO} />
+      <Rotulo t="Tu propiedad en Miami" size={30} color={NEGRO} />
     </Nota>
   );
 
@@ -423,7 +502,7 @@ export default function Video() {
           top: e.y - 125,
           width: 250,
           height: 250,
-          border: "6px dashed rgba(255,250,235,0.85)",
+          border: `6px dashed ${GANCHO === "C" ? AMARILLO : "rgba(255,250,235,0.85)"}`,
           borderRadius: 10,
           transform: `rotate(${e.r + salto * 8}deg) scale(${interpolate(en, [0, 1], [0.3, 1]) * (1 + 0.03 * Math.sin(f / 9 + i) + 0.14 * salto)})`,
           opacity: op * cl(en * 2),
@@ -432,7 +511,8 @@ export default function Video() {
           justifyContent: "center",
           fontFamily: MARKER,
           fontSize: 130,
-          color: GANCHO === "C" ? "#FFFDF6" : "rgba(255,250,235,0.9)",
+          color: GANCHO === "C" ? AMARILLO : "rgba(255,250,235,0.9)",
+          fontWeight: 900,
           textShadow: GANCHO === "C" ? "0 6px 12px rgba(0,0,0,0.35)" : undefined,
         }}
       >
@@ -613,7 +693,7 @@ export default function Video() {
         borderRadius: 6,
         boxShadow: "0 22px 40px rgba(40,20,0,0.4)",
         transform: `rotate(-1.2deg) scale(${interpolate(salonE, [0, 1], [0.85, 1])})`,
-        opacity: cl(salonE * 2),
+        opacity: cl(salonE * 2) * (1 - rampa(T.evento - 16, 20)),
         zIndex: 4,
         backgroundImage: "repeating-linear-gradient(transparent 0 58px, rgba(60,120,200,0.18) 58px 61px)",
       }}
@@ -626,7 +706,7 @@ export default function Video() {
       </svg>
     </div>
   );
-  const checks = [T.uno1, T.uno2, T.cada, T.uno3].map((t, i) => <Check key={i} p={f < t ? 0 : suave(rampa(t, 12))} x={enSalon[i] + 60} y={150} size={110} />);
+  const checks = f > T.evento - 10 ? null : [T.uno1, T.uno2, T.cada, T.uno3].map((t, i) => <Check key={i} p={f < t ? 0 : suave(rampa(t, 12))} x={enSalon[i] + 60} y={150} size={110} />);
   // las dudas que se resuelven: interrogaciones que salen y estallan en «dudas»
   const dudas = [-360, -150, 60, 250, 380].map((x, i) => {
     const sale = f < T.resuelvan ? 0 : sp(T.resuelvan + i * 3, 10);
@@ -643,13 +723,13 @@ export default function Video() {
   const ev = f < T.evento ? 0 : sp(T.evento, 13);
   const escribe = (desde: number, dura = 16) => suave(rampa(desde, dura));
   const evento = (
-    <Nota x={0} y={1180} w={860} h={560} color={AMARILLO} rot={-1.5} entra={ev} cinta z={6}>
-      <div style={{ fontFamily: "Figtree", fontWeight: 800, fontSize: 40, letterSpacing: 8, color: ROJO, marginBottom: 14 }}>EVENTO · WILMAR SOSA</div>
-      <div style={{ fontFamily: MARKER, fontSize: 92, color: TINTA, lineHeight: 1, clipPath: `inset(0 ${100 - 100 * escribe(T.fecha, 30)}% 0 0)` }}>29 y 30 de enero</div>
+    <Nota x={0} y={1180} w={860} h={560} color={AMARILLO} rot={-1.5} entra={ev} cinta z={6} sale={rampa(T.paraTi - 20, 24)}>
+      <div style={{ fontFamily: MARCA, fontWeight: 900, fontSize: 34, letterSpacing: 2, color: AMARILLO, background: NEGRO, padding: "8px 22px", borderRadius: 30, marginBottom: 18 }}>EVENTO INMOBILIARIO</div>
+      <div style={{ fontFamily: MARCA, fontWeight: 900, fontSize: 80, color: NEGRO, lineHeight: 1, textTransform: "uppercase", whiteSpace: "nowrap", clipPath: `inset(0 ${100 - 100 * escribe(T.fecha, 30)}% 0 0)` }}>29 y 30 de enero</div>
       <div style={{ height: 22 }} />
-      <div style={{ fontFamily: MARKER, fontSize: 66, color: TINTA, lineHeight: 1, clipPath: `inset(0 ${100 - 100 * escribe(T.hotel, 22)}% 0 0)` }}>Hotel La Fontana</div>
+      <div style={{ fontFamily: MARCA, fontWeight: 800, fontSize: 64, color: NEGRO, lineHeight: 1, clipPath: `inset(0 ${100 - 100 * escribe(T.hotel, 22)}% 0 0)` }}>Hotel La Fontana</div>
       <div style={{ height: 18 }} />
-      <div style={{ fontFamily: MARKER, fontSize: 66, color: "#0f6f8f", lineHeight: 1, clipPath: `inset(0 ${100 - 100 * escribe(T.bogota, 14)}% 0 0)` }}>Bogotá</div>
+      <div style={{ fontFamily: MARCA, fontWeight: 800, fontSize: 64, color: NEGRO, lineHeight: 1, clipPath: `inset(0 ${100 - 100 * escribe(T.bogota, 14)}% 0 0)` }}>Bogotá</div>
     </Nota>
   );
   const quienes = [
@@ -660,7 +740,7 @@ export default function Video() {
   ].map((q, i) => {
     const x = -345 + i * 230;
     return (
-      <Nota key={i} x={x} y={1640} w={215} h={215} color={q.c === AMARILLO ? "#FFFFFF" : q.c} rot={[-3, 2, -2, 3][i]} entra={f < q.en ? 0 : sp(q.en)}>
+      <Nota key={i} x={x} y={1640} w={215} h={215} color={q.c === AMARILLO ? "#FFFFFF" : q.c} rot={[-3, 2, -2, 3][i]} entra={f < q.en ? 0 : sp(q.en)} sale={rampa(T.paraTi - 20 + i * 2, 24)}>
         <Icono tipo={q.k} size={80} />
         <div style={{ whiteSpace: "pre-line" }}>
           <Rotulo t={q.t} size={q.t.length > 9 ? 25 : 30} />
@@ -672,24 +752,24 @@ export default function Video() {
     { t: "Miami", en: T.miami3, x: -150 },
     { t: "Orlando", en: T.orlando, x: 150 },
   ].map((c, i) => {
-    const e = f < c.en ? 0 : sp(c.en, 11);
+    const e = (f < c.en ? 0 : sp(c.en, 11)) * (1 - rampa(T.paraTi - 20, 14));
     if (e <= 0.01) return null;
     return (
-      <div key={i} style={{ position: "absolute", left: c.x, top: 1840, transform: `translate(-50%, 0) scale(${e}) rotate(${i ? 3 : -3}deg)`, background: TINTA, color: "#fff", fontFamily: MARKER, fontSize: 46, padding: "10px 28px", borderRadius: 40, zIndex: 30, boxShadow: "0 8px 16px rgba(0,0,0,0.35)" }}>
-        <span style={{ display: "inline-block", width: 22, height: 22, borderRadius: 11, background: ROJO, marginRight: 12, verticalAlign: "middle" }} />{c.t}
+      <div key={i} style={{ position: "absolute", left: c.x * 1.4, top: 1372, transform: `translate(-50%, 0) scale(${e}) rotate(${i ? 3 : -3}deg)`, background: TINTA, color: "#fff", fontFamily: MARKER, fontSize: 46, padding: "10px 28px", borderRadius: 40, zIndex: 30, boxShadow: "0 8px 16px rgba(0,0,0,0.35)" }}>
+        <span style={{ display: "inline-block", width: 22, height: 22, borderRadius: 11, background: AMARILLO, marginRight: 12, verticalAlign: "middle" }} />{c.t}
       </div>
     );
   });
 
   // ── escena 4: es para ti ──
   const tu = (
-    <Nota x={-220} y={2300} w={300} h={300} color={ROSA} rot={-4} entra={f < T.paraTi ? 0 : sp(T.paraTi)}>
+    <Nota x={-220} y={2300} w={300} h={300} color={ROSA} rot={-4} entra={f < T.paraTi ? 0 : sp(T.paraTi)} sale={rampa(T.gratis - 16, 24)}>
       <Icono tipo="tu" size={130} />
       <Rotulo t="Tú" size={60} />
     </Nota>
   );
   const florida = (
-    <Nota x={220} y={2300} w={300} h={300} color={VERDE} rot={4} entra={f < T.florida ? 0 : sp(T.florida)}>
+    <Nota x={220} y={2300} w={300} h={300} color={VERDE} rot={4} entra={f < T.florida ? 0 : sp(T.florida)} sale={rampa(T.gratis - 14, 24)}>
       <svg viewBox="0 0 100 100" style={{ width: 130, height: 130 }}>
         {/* la península de Florida, a mano */}
         <path d="M10 20 L62 20 L66 30 C72 44 80 58 84 74 C86 84 80 92 74 86 C66 76 60 62 54 50 C50 40 44 34 34 32 L10 32 Z" fill="#0f6f8f" stroke={TINTA} strokeWidth={4} strokeLinejoin="round" />
@@ -699,7 +779,7 @@ export default function Video() {
   );
   const flecha1 = f < T.florida ? 0 : suave(rampa(T.florida + 4, 16));
   const info = (
-    <Nota x={0} y={2620} w={620} h={190} color="#FFFFFF" rot={-1} entra={f < T.completa ? 0 : sp(T.completa)} cinta>
+    <Nota x={0} y={2620} w={620} h={190} color="#FFFFFF" rot={-1} entra={f < T.completa ? 0 : sp(T.completa)} cinta sale={rampa(T.gratis - 12, 24)}>
       <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
         <svg viewBox="0 0 100 100" style={{ width: 80, height: 80 }}>
           <path d="M14 54 L40 78 L88 20" fill="none" stroke="#17a34a" strokeWidth={15} strokeLinecap="round" strokeLinejoin="round" />
@@ -716,19 +796,19 @@ export default function Video() {
       style={{
         position: "absolute",
         left: 0,
-        top: 3020,
+        top: 2985,
         transform: `translate(-50%, -50%) rotate(-8deg) scale(${interpolate(gratisE, [0, 1], [2.4, 1])})`,
         opacity: cl(gratisE * 2),
-        border: `12px solid ${ROJO}`,
+        border: `12px solid ${AMARILLO}`,
         borderRadius: 24,
         padding: "8px 50px",
-        fontFamily: "Figtree",
-        fontWeight: 800,
-        fontSize: 150,
+        fontFamily: MARCA,
+        fontWeight: 900,
+        fontSize: 140,
         letterSpacing: 6,
-        color: ROJO,
+        color: AMARILLO,
         zIndex: 50,
-        background: "rgba(255,253,246,0.92)",
+        background: NEGRO,
         boxShadow: "0 12px 30px rgba(0,0,0,0.35)",
       }}
     >
@@ -739,7 +819,7 @@ export default function Video() {
   const ocupadas = Math.floor(interpolate(f, [T.cupos, T.limitados + seg(0.5)], [0, 8], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
   const cuposE = f < T.cupos ? 0 : sp(T.cupos);
   const cupos = (
-    <Nota x={0} y={3330} w={860} h={250} color={AZUL} rot={1} entra={cuposE}>
+    <Nota x={0} y={3215} w={860} h={250} color={AZUL} rot={1} entra={cuposE}>
       <Rotulo t="Cupos limitados" size={52} />
       <div style={{ display: "flex", gap: 4, marginTop: 8 }}>
         {Array.from({ length: sillas }, (_, i) => {
@@ -747,7 +827,7 @@ export default function Video() {
           const pop = llena ? cl((f - (T.cupos + (i * (T.limitados + seg(0.5) - T.cupos)) / 8)) / 6) : 0;
           return (
             <div key={i} style={{ transform: `scale(${1 + 0.25 * Math.sin(pop * Math.PI)})` }}>
-              <Icono tipo="silla" size={70} color={llena ? ROJO : TINTA} />
+              <Icono tipo="silla" size={70} color={llena ? NEGRO : TINTA} />
             </div>
           );
         })}
@@ -756,38 +836,86 @@ export default function Video() {
   );
   const tocaE = f < T.toca ? 0 : sp(T.toca, 12);
   const bota = Math.abs(Math.sin((f - T.toca) / 7)) * 26;
-  const registrate = (
-    <Nota x={0} y={3620} w={560} h={190} color={AMARILLO} rot={-2} entra={tocaE} cinta z={40}>
-      <Rotulo t="Regístrate" size={84} color={ROJO} />
-    </Nota>
-  );
-  const flecha = tocaE > 0.01 && (
-    <svg viewBox="0 0 200 400" style={{ position: "absolute", left: -90, top: 3730 + bota, width: 180, height: 360, overflow: "visible", zIndex: 45 }}>
-      <path d="M100 10 C 90 120, 115 220, 100 340" fill="none" stroke={ROJO} strokeWidth={22} strokeLinecap="round" strokeDasharray={400} strokeDashoffset={400 * (1 - suave(rampa(T.toca + 4, 14)))} />
-      <path d="M40 270 L100 350 L160 270" fill="none" stroke={ROJO} strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" opacity={rampa(T.toca + 16, 6)} />
-    </svg>
-  );
-
-  // fondo de corcho: se mueve con la cámara (está en el mundo), así el tablero se siente uno solo
-  const corcho = (
+  const registrate = tocaE > 0.01 && (
     <div
       style={{
         position: "absolute",
-        left: -2600,
-        top: -2600,
-        width: 5200,
-        height: 9000,
-        backgroundImage: `url(${staticFile("corcho.jpg")})`,
-        backgroundSize: "700px 700px",
+        left: 0,
+        top: 3445,
+        transform: `translate(-50%, -50%) scale(${interpolate(tocaE, [0, 1], [0.5, 1]) * (1 + 0.03 * Math.sin((f - T.toca) / 5))})`,
+        background: ORO,
+        borderRadius: 26,
+        padding: "30px 70px",
+        boxShadow: "0 14px 34px rgba(0,0,0,0.6), inset 0 2px 0 rgba(255,255,255,0.6)",
+        border: "3px solid #8a6400",
+        fontFamily: MARCA,
+        fontWeight: 900,
+        fontSize: 70,
+        color: NEGRO,
+        whiteSpace: "nowrap",
+        zIndex: 40,
+        opacity: cl(tocaE * 2),
       }}
-    />
+    >
+      REGÍSTRATE GRATIS
+    </div>
+  );
+  const flecha = tocaE > 0.01 && (
+    <>
+      {[-330, 330].map((x, k) => (
+        <svg key={k} viewBox="0 0 200 400" style={{ position: "absolute", left: x - 70, top: 3520 + bota, width: 140, height: 280, overflow: "visible", zIndex: 45 }}>
+          <path d="M100 10 C 90 120, 115 220, 100 340" fill="none" stroke={AMARILLO} strokeWidth={24} strokeLinecap="round" strokeDasharray={400} strokeDashoffset={400 * (1 - suave(rampa(T.toca + 4 + k * 3, 14)))} />
+          <path d="M40 270 L100 350 L160 270" fill="none" stroke={AMARILLO} strokeWidth={24} strokeLinecap="round" strokeLinejoin="round" opacity={rampa(T.toca + 16 + k * 3, 6)} />
+        </svg>
+      ))}
+    </>
   );
   const marco = 1 - rampa(frames - 6, 6) * 0;
 
+  // ── los fondos de cada escena ──
+  const escenas: { desde: number; ancla: Cam; pinta: React.ReactNode; img?: string; tile?: number }[] = [
+    { desde: 0, ancla: { x: 0, y: 0, s: 1 }, pinta: null, img: "corcho-oscuro.jpg", tile: 700 }, // el tablero
+    { desde: T.elBanco - 8, ancla: { x: 0, y: -100, s: 1 }, pinta: null, img: "madera.jpg" }, // el escritorio del lío
+    { desde: T.ahora - 6, ancla: { x: 0, y: 30, s: 1 }, pinta: null, img: "salon.jpg" }, // el salón, con sus luces
+    { desde: T.evento - 16, ancla: { x: 0, y: 1300, s: 1 }, pinta: <Ciudad f={f} /> }, // Bogotá de noche
+    { desde: T.paraTi - 20, ancla: { x: 0, y: 2400, s: 1 }, pinta: <Atardecer f={f} /> }, // Florida
+    { desde: T.gratis - 16, ancla: { x: 0, y: 3250, s: 1 }, pinta: <Rayos f={f} /> }, // el cierre
+  ];
+  const actual = escenas.reduce((k, e, i) => (f >= e.desde ? i : k), 0);
+  const fondos = escenas.map((e, i) => {
+    if (i < actual - 1 || i > actual) return null;
+    const abre = i === 0 ? 1 : suave(rampa(e.desde, 22));
+    if (abre <= 0) return null;
+    // paralaje: el fondo se mueve a un cuarto de la cámara, alrededor de su ancla
+    const px = Math.max(-160, Math.min(160, -(cam.x - e.ancla.x) * 0.25 * cam.s));
+    const py = Math.max(-260, Math.min(260, -(cam.y - e.ancla.y) * 0.25 * cam.s));
+    const zoom = 1 + (cam.s - 1) * 0.12;
+    const r = abre >= 1 ? null : `circle(${(abre * 130).toFixed(1)}% at 50% 50%)`;
+    return (
+      <AbsoluteFill key={i} style={{ clipPath: r ?? undefined, overflow: "hidden" }}>
+        <div
+          style={{
+            position: "absolute",
+            left: -200,
+            top: -300,
+            width: 1480,
+            height: 2520,
+            transform: e.tile ? undefined : `translate(${px}px, ${py}px) scale(${zoom})`,
+            backgroundImage: e.img ? `url(${staticFile(e.img)})` : undefined,
+            backgroundSize: e.tile ? `${e.tile * cam.s}px ${e.tile * cam.s}px` : "cover",
+            backgroundPosition: e.tile ? `${740 - cam.x * cam.s + sx}px ${1200 - cam.y * cam.s + sy}px` : "center",
+          }}
+        >
+          {e.pinta}
+        </div>
+      </AbsoluteFill>
+    );
+  });
+
   return (
-    <AbsoluteFill style={{ background: "#b9864f", overflow: "hidden", opacity: marco }}>
+    <AbsoluteFill style={{ background: "#2a241f", overflow: "hidden", opacity: marco }}>
+      {fondos}
       <div style={{ position: "absolute", left: 0, top: 0, transform: mundo, transformOrigin: "0 0", filter: estela > 0.3 ? `blur(${estela.toFixed(1)}px)` : undefined }}>
-        {corcho}
         {huecos}
         {salon}
         {casa}
@@ -805,8 +933,8 @@ export default function Video() {
         {lioB}
         {hilos}
         {signo}
-        {bocadillo(-250, -380, "¡Haz esto!", T.unaCosa - 6, T.laConstructora - 4, "#fff", -5)}
-        {bocadillo(250, -380, "¡No, esto otro!", T.otra - 8, T.contador - 6, "#fff", 4)}
+        {bocadillo(-262, 5, "¡Haz esto!", T.unaCosa - 6, T.laConstructora - 4, "#fff", -5)}
+        {bocadillo(262, 5, "¡No, esto otro!", T.otra - 8, T.contador - 6, "#fff", 4)}
         {checks}
         {dudas}
         {evento}
@@ -814,7 +942,7 @@ export default function Video() {
         {ciudades}
         {tu}
         {florida}
-        {flecha1 > 0 && (
+        {flecha1 > 0 && f < T.gratis - 10 && (
           <svg viewBox="0 0 200 100" style={{ position: "absolute", left: -70, top: 2240, width: 140, height: 70, zIndex: 30, overflow: "visible" }}>
             <path d="M10 50 Q 100 10 180 50 M150 28 L182 50 L150 72" fill="none" stroke={TINTA} strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" pathLength={1} style={{ strokeDasharray: `${flecha1} 1` }} />
           </svg>
@@ -826,7 +954,7 @@ export default function Video() {
         {flecha}
       </div>
       {/* viñeta suave, como luz sobre el tablero */}
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, transparent 45%, rgba(30,12,0,0.45) 100%)", pointerEvents: "none" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(255,200,90,0.10) 0%, transparent 45%, rgba(0,0,0,0.55) 100%)", pointerEvents: "none" }} />
       <Titulo />
     </AbsoluteFill>
   );

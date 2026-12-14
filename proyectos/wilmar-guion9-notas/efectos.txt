@@ -1,10 +1,45 @@
   0.00 s  pegar         la casa de Miami se estampa contra el tablero (primer fotograma)
-  1.44 s  zum           la cámara sale disparada hacia atrás
+  1.30 s  zum           la cámara sale disparada hacia atrás
   2.01 s  pop           aparece el hueco número 1
   2.11 s  pop           aparece el hueco número 2
   2.21 s  pop           aparece el hueco número 3
   2.31 s  pop           aparece el hueco número 4
-  3.20 s  pegar         se pega la nota del banco
-  3.82 s  pegar         se pega la nota de la constructora
-  4.82 s  pegar         se pega la nota del agente
-  6.26 s  pegar         se pega la nota del asesor tributario
+  3.20 s  pegar         se pega la nota bancos
+  3.82 s  pegar         se pega la nota constructoras
+  4.82 s  pegar         se pega la nota agentes
+  6.26 s  pegar         se pega la nota asesores
+  8.62 s  pegar2        se pega la nota de Colombia
+ 10.31 s  escribir      se van tachando los días del calendario
+ 11.11 s  telefono      el teléfono suena y tiembla
+ 11.79 s  pegar2        se amontona la reunión 1
+ 11.89 s  pegar2        se amontona la reunión 2
+ 11.99 s  pegar2        se amontona la reunión 3
+ 13.60 s  pop           sale el bocadillo del banco
+ 14.87 s  pop           sale el bocadillo de la constructora
+ 15.74 s  pegar2        se pega la nota del contador
+ 17.11 s  golpe         aparece la ? roja grande
+ 18.85 s  despegar      se despega la nota 1
+ 19.01 s  despegar      se despega la nota 2
+ 19.13 s  despegar      se despega la nota 3
+ 19.26 s  despegar      se despega la nota 4
+ 20.94 s  pegar         las notas aterrizan en el salón
+ 22.07 s  bien          check en la nota 1
+ 22.47 s  bien          check en la nota 2
+ 22.99 s  bien          check en la nota 3
+ 23.37 s  bien          check en la nota 4
+ 25.28 s  pop           estallan las interrogaciones
+ 27.84 s  pegar         llega la nota grande del evento
+ 28.58 s  escribir      se escribe la fecha
+ 30.68 s  escribir      se escribe el hotel
+ 32.60 s  pegar2        se pega bancos
+ 33.76 s  pegar2        se pega constructoras
+ 34.70 s  pegar2        se pega asesores
+ 36.21 s  pegar2        se pega agentes
+ 37.36 s  pop           sale la pastilla Miami
+ 37.98 s  pop           sale la pastilla Orlando
+ 39.20 s  pegar         se pega la nota Tú
+ 40.94 s  pegar         se pega la nota de Florida
+ 42.69 s  ding          check de información completa
+ 44.30 s  golpe         el sello GRATIS cae
+ 45.32 s  escribir      las sillas se van llenando
+ 46.77 s  ding          aparece el botón Regístrate gratis
