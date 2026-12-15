@@ -238,9 +238,9 @@ const Check: React.FC<{ p: number; size?: number; x: number; y: number }> = ({ p
 };
 
 // ───────── el título del anuncio, fijo arriba ─────────
-const Titulo: React.FC = () => (
+const Titulo: React.FC<{ o: number }> = ({ o }) => (
   // estilo simple pedido por Valentina: cajas blancas por línea, letra negra en altas
-  <div style={{ position: "absolute", left: 40, right: 40, top: 290, zIndex: 100, display: "flex", flexDirection: "column", alignItems: "center", filter: "drop-shadow(0 6px 14px rgba(0,0,0,0.28))" }}>
+  <div style={{ position: "absolute", left: 40, right: 40, top: 290 - 30 * (1 - o), opacity: o, zIndex: 100, display: "flex", flexDirection: "column", alignItems: "center", filter: "drop-shadow(0 6px 14px rgba(0,0,0,0.28))" }}>
     {["Para comprar propiedad en", "Miami necesitas 4 expertos.", "Los reunimos en Bogotá"].map((l, i) => (
       <div
         key={i}
@@ -1077,7 +1077,8 @@ export default function Video() {
       {/* en el gancho, la viñeta marrón del corcho de la primera versión (tal cual la pidió Valentina); en el cuerpo, la oscura */}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, transparent 45%, rgba(30,12,0,0.45) 100%)", pointerEvents: "none", opacity: 1 - corchoSale }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(255,200,90,0.10) 0%, transparent 45%, rgba(0,0,0,0.55) 100%)", pointerEvents: "none", opacity: corchoSale }} />
-      <Titulo />
+      {/* el título solo los primeros 6 segundos (pedido por Valentina) */}
+      {f < 6.5 * fps && <Titulo o={1 - suave(cl((f - 6 * fps) / (0.4 * fps)))} />}
       <SubtituloPropio />
     </AbsoluteFill>
   );

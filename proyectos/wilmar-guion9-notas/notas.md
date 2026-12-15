@@ -64,3 +64,5 @@ Valentina: «Me gusta la voz, mándame 2 opciones más de hook, agrega mucho mov
 - Valentina: el cursor tapaba las letras del botón. Ahora la punta del cursor queda en el borde de abajo del botón (210, 3505), debajo de las letras.
 
 - Valentina: título de arriba más simple, como su referencia: cajas blancas por línea, letra negra Montserrat 800 en altas, sin amarillo.
+
+- Valentina: el título se ve solo los primeros 6 s y se va (fundido y sube un poco, 6.0–6.4 s).
