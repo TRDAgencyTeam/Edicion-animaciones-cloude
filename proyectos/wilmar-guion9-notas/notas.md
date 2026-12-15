@@ -57,3 +57,6 @@ Valentina: «Me gusta la voz, mándame 2 opciones más de hook, agrega mucho mov
   (la tarea dice que las tiene Audiovisual). Pedidas. Commons respondió con límite de peticiones; no se insiste.
 - Valentina mandó una foto del hotel («mira usa esa»): medios/hotel/hotel-1.jpg, en una polaroid que se pega sobre la
   nota del evento en «Hotel» y sale volando en «con». Las de Commons no hacen falta.
+- «Borra esas flechas amarillas y ponle un cursor al botón que dice regístrate gratis»: sin flechas; un cursor blanco
+  entra desde abajo a la derecha y pulsa el botón en «botón» y en «regístrate» (el botón se hunde, sale una onda y
+  suena un pop grave).

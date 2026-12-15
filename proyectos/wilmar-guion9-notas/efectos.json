@@ -579,5 +579,31 @@
   "semitonos": 3,
   "por": "aparece el botón Regístrate gratis",
   "dura": 0.5
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "boton",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -10,
+  "semitonos": -3,
+  "dura": 0.14,
+  "por": "el cursor pulsa el botón en «boton»"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "registrate",
+   "vez": 1,
+   "mas": 0.0
+  },
+  "parte": "ataque",
+  "db": -10,
+  "semitonos": -1,
+  "dura": 0.14,
+  "por": "el cursor pulsa el botón en «registrate»"
  }
 ]

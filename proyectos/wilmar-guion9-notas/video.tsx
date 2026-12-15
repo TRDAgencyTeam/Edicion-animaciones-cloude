@@ -930,13 +930,17 @@ export default function Video() {
   );
   const tocaE = f < T.toca ? 0 : sp(T.toca, 12);
   const bota = Math.abs(Math.sin((f - T.toca) / 7)) * 26;
+  // el cursor: cuándo llega y cuándo pulsa (el botón se hunde un poco con cada clic)
+  const clics = [T.boton, cue("registrate")];
+  const llega = suave(rampa(T.toca + 6, 22));
+  const pulsa = clics.reduce((m, c) => Math.max(m, f >= c - 3 && f < c + 9 ? Math.sin(cl((f - c + 3) / 12) * Math.PI) : 0), 0);
   const registrate = tocaE > 0.01 && (
     <div
       style={{
         position: "absolute",
         left: 0,
         top: 3445,
-        transform: `translate(-50%, -50%) scale(${interpolate(tocaE, [0, 1], [0.5, 1]) * (1 + 0.03 * Math.sin((f - T.toca) / 5))})`,
+        transform: `translate(-50%, -50%) scale(${interpolate(tocaE, [0, 1], [0.5, 1]) * (1 + 0.03 * Math.sin((f - T.toca) / 5)) * (1 - 0.06 * pulsa)})`,
         background: ORO,
         borderRadius: 26,
         padding: "30px 70px",
@@ -954,14 +958,34 @@ export default function Video() {
       REGÍSTRATE GRATIS
     </div>
   );
-  const flecha = tocaE > 0.01 && (
+  // el cursor que va al botón y lo pulsa en «botón» y en «regístrate» (pedido por Valentina en vez de las flechas)
+  const cursor = tocaE > 0.01 && (
     <>
-      {[-330, 330].map((x, k) => (
-        <svg key={k} viewBox="0 0 200 400" style={{ position: "absolute", left: x - 70, top: 3520 + bota, width: 140, height: 280, overflow: "visible", zIndex: 45 }}>
-          <path d="M100 10 C 90 120, 115 220, 100 340" fill="none" stroke={AMARILLO} strokeWidth={24} strokeLinecap="round" strokeDasharray={400} strokeDashoffset={400 * (1 - suave(rampa(T.toca + 4 + k * 3, 14)))} />
-          <path d="M40 270 L100 350 L160 270" fill="none" stroke={AMARILLO} strokeWidth={24} strokeLinecap="round" strokeLinejoin="round" opacity={rampa(T.toca + 16 + k * 3, 6)} />
-        </svg>
-      ))}
+      {clics.map((c, k) => {
+        const r = rampa(c, 22);
+        if (f < c || r >= 1) return null;
+        return (
+          <div key={k} style={{ position: "absolute", left: 150 - 90 * (0.3 + r), top: 3432 - 90 * (0.3 + r), width: 180 * (0.3 + r), height: 180 * (0.3 + r), borderRadius: "50%", border: `8px solid rgba(255,255,255,${(1 - r) * 0.9})`, zIndex: 46 }} />
+        );
+      })}
+      <svg
+        viewBox="0 0 64 80"
+        style={{
+          position: "absolute",
+          left: interpolate(llega, [0, 1], [420, 150]) - 8,
+          top: interpolate(llega, [0, 1], [3780, 3432]) - 4,
+          width: 110,
+          height: 138,
+          zIndex: 47,
+          overflow: "visible",
+          opacity: cl(llega * 3),
+          transform: `scale(${1 - 0.16 * pulsa}) rotate(${-8 + 8 * llega}deg)`,
+          transformOrigin: "8px 4px",
+          filter: "drop-shadow(0 8px 10px rgba(0,0,0,0.55))",
+        }}
+      >
+        <path d="M6 4 L6 62 L20 49 L30 72 L40 67 L30 45 L49 45 Z" fill="#FFFFFF" stroke="#111111" strokeWidth={4} strokeLinejoin="round" />
+      </svg>
     </>
   );
   const marco = 1 - rampa(frames - 6, 6) * 0;
@@ -1048,7 +1072,7 @@ export default function Video() {
         {gratis}
         {cupos}
         {registrate}
-        {flecha}
+        {cursor}
       </div>
       {/* viñeta suave, como luz sobre el tablero */}
       {/* en el gancho, la viñeta marrón del corcho de la primera versión (tal cual la pidió Valentina); en el cuerpo, la oscura */}

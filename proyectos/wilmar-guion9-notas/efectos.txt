@@ -43,3 +43,5 @@
  44.30 s  golpe         el sello GRATIS cae
  45.32 s  escribir      las sillas se van llenando
  46.77 s  ding          aparece el botón Regístrate gratis
+ 47.07 s  pop           el cursor pulsa el botón en «boton»
+ 47.67 s  pop           el cursor pulsa el botón en «registrate»
