@@ -60,3 +60,5 @@ Valentina: «Me gusta la voz, mándame 2 opciones más de hook, agrega mucho mov
 - «Borra esas flechas amarillas y ponle un cursor al botón que dice regístrate gratis»: sin flechas; un cursor blanco
   entra desde abajo a la derecha y pulsa el botón en «botón» y en «regístrate» (el botón se hunde, sale una onda y
   suena un pop grave).
+
+- Valentina: el cursor tapaba las letras del botón. Ahora la punta del cursor queda en el borde de abajo del botón (210, 3505), debajo de las letras.

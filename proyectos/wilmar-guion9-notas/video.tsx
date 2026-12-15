@@ -965,15 +965,15 @@ export default function Video() {
         const r = rampa(c, 22);
         if (f < c || r >= 1) return null;
         return (
-          <div key={k} style={{ position: "absolute", left: 150 - 90 * (0.3 + r), top: 3432 - 90 * (0.3 + r), width: 180 * (0.3 + r), height: 180 * (0.3 + r), borderRadius: "50%", border: `8px solid rgba(255,255,255,${(1 - r) * 0.9})`, zIndex: 46 }} />
+          <div key={k} style={{ position: "absolute", left: 210 - 90 * (0.3 + r), top: 3505 - 90 * (0.3 + r), width: 180 * (0.3 + r), height: 180 * (0.3 + r), borderRadius: "50%", border: `8px solid rgba(255,255,255,${(1 - r) * 0.9})`, zIndex: 46 }} />
         );
       })}
       <svg
         viewBox="0 0 64 80"
         style={{
           position: "absolute",
-          left: interpolate(llega, [0, 1], [420, 150]) - 8,
-          top: interpolate(llega, [0, 1], [3780, 3432]) - 4,
+          left: interpolate(llega, [0, 1], [440, 210]) - 8,
+          top: interpolate(llega, [0, 1], [3820, 3505]) - 4,
           width: 110,
           height: 138,
           zIndex: 47,
