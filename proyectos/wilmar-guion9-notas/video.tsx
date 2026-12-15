@@ -239,29 +239,28 @@ const Check: React.FC<{ p: number; size?: number; x: number; y: number }> = ({ p
 
 // ───────── el título del anuncio, fijo arriba ─────────
 const Titulo: React.FC = () => (
-  <div style={{ position: "absolute", left: 60, right: 60, top: 280, zIndex: 100 }}>
-    <div
-      style={{
-        background: NEGRO,
-        padding: "24px 26px 26px",
-        boxShadow: "0 16px 34px rgba(0,0,0,0.55)",
-        borderRadius: 6,
-        borderBottom: `6px solid ${AMARILLO}`,
-        fontFamily: MARCA,
-        fontWeight: 900,
-        fontSize: 46,
-        lineHeight: 1.16,
-        color: "#FFFFFF",
-        textAlign: "center",
-        textTransform: "uppercase",
-        letterSpacing: -0.5,
-      }}
-    >
-      Para comprar propiedad en Miami necesitas{" "}
-      <span style={{ background: AMARILLO, color: NEGRO, padding: "0 10px" }}>4 expertos.</span>
-      <div style={{ height: 1, background: "rgba(255,255,255,0.5)", margin: "14px 40px 12px" }} />
-      Los reunimos en <span style={{ background: AMARILLO, color: NEGRO, padding: "0 10px" }}>Bogotá</span>
-    </div>
+  // estilo simple pedido por Valentina: cajas blancas por línea, letra negra en altas
+  <div style={{ position: "absolute", left: 40, right: 40, top: 290, zIndex: 100, display: "flex", flexDirection: "column", alignItems: "center", filter: "drop-shadow(0 6px 14px rgba(0,0,0,0.28))" }}>
+    {["Para comprar propiedad en", "Miami necesitas 4 expertos.", "Los reunimos en Bogotá"].map((l, i) => (
+      <div
+        key={i}
+        style={{
+          background: "#FFFFFF",
+          color: NEGRO,
+          padding: "4px 16px 6px",
+          fontFamily: MARCA,
+          fontWeight: 800,
+          fontSize: 54,
+          lineHeight: 1.08,
+          textTransform: "uppercase",
+          letterSpacing: -0.5,
+          whiteSpace: "nowrap",
+          textAlign: "center",
+        }}
+      >
+        {l}
+      </div>
+    ))}
   </div>
 );
 
