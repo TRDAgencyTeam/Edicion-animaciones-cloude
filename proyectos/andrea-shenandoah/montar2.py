@@ -17,7 +17,7 @@ TMP = f"/tmp/claude-0/s/821279764828/scratchpad/build/v2_{MUS}"; os.makedirs(TMP
 REF = 0.5797  # los pulsos de PLANOS están contados con la música de 103,5 BPM; se reescalan al pulso de la música elegida
 b = lambda k: FASE + round(k * REF / BEAT) * BEAT
 XF = 0.2  # fundido corto centrado en cada corte
-XF_CORTE = {11: 0.6}  # corte nº 11 (vestidor → habitación principal): fundido más largo, había un salto
+XF_CORTE = {11: 0.6}  # corte nº 11 (vestidor → la casa desde el jardín): fundido más largo
 xf = lambda i: XF_CORTE.get(i, XF)  # fundido del corte que abre el plano i
 
 # (inicio, fin en el material, pulso en el que termina, nombre)
@@ -30,10 +30,10 @@ PLANOS = [
     (85.6, 91.6, 36, "sala de estar"),
     (103.0, 107.0, 40, "habitación azul"),
     (109.8, 113.8, 44, "habitación rosa"),
-    (133.0, 141.0, 52, "habitación principal"),
-    (147.2, 151.2, 56, "baño principal"),
-    (153.4, 156.9, 60, "vestidor"),  # termina en las perchas, antes de la pared vacía
-    (161.6, 167.6, 66, "habitación principal, ventana"),
+    (133.0, 141.6, 54, "habitación principal"),
+    (147.0, 151.4, 59, "baño principal"),
+    (153.4, 157.0, 64, "vestidor"),  # termina en las perchas, antes de la pared vacía
+    # se quitó «habitación principal, ventana» (161.6–167.6): repetía la habitación y el salto desde el vestidor se veía raro
     (67.4, 73.0, 74, "cierre: la casa desde el jardín"),
 ]
 

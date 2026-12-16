@@ -31,3 +31,4 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - Valentina eligió la opción 2 (Infraction, «Dance»). Corrección: salto en 34–35 s (el vestidor acababa en una pared vacía y saltaba a la habitación).
   Vestidor recortado a 153.4–156.9 (acaba en las perchas) y fundido de 0,6 s en ese corte. Versión final en salida/AndreaHidalgo_Proyecto-Shenandoah_14122026_RRSS.mp4, 43,2 s.
   Al publicar: «Música: Dance de Infraction (CC BY 3.0)».
+- Seguía viéndose raro el paso vestidor → habitación (en el material también hay un corte ahí y la habitación ya salía antes). Se quitó el plano «habitación principal, ventana»; el vestidor pasa con fundido de 0,6 s al cierre (la casa desde el jardín). Se alargaron habitación principal, baño, vestidor y cierre. 43,2 s.
