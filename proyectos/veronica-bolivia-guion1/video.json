@@ -1,0 +1,22 @@
+{
+  "titulo": "VeronicaV_BoliviaIAAnimado_Guion 1",
+  "voz": {
+    "id": "vTh15aXpXCElYDOJnJK0",
+    "nombre": "Renata (Verónica, latina neutra)",
+    "modelo": "eleven_v3",
+    "estabilidad": 0.5,
+    "similitud": 0.75,
+    "estilo": 0,
+    "velocidad": 1,
+    "pausa": 0.25
+  },
+  "vozEmpresario": {
+    "id": "rvkKrzjt4AvjaecZ0LRq",
+    "nombre": "Mayk (empresario, latino neutro)"
+  },
+  "duracion": 3,
+  "subtitulo": {
+    "arriba": 1250,
+    "borde": true
+  }
+}
