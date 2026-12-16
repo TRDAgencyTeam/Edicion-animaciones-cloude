@@ -14,3 +14,9 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - Cámara con tomas encadenadas en las palabras de la voz, golpes de zoom en cada momento fuerte, destello y chispas
   doradas en «quinientos», sonido para cada movimiento de cámara (whoosh/swipe), subida hasta la cifra e impacto.
 - Subtítulo en y 1300 para que la segunda línea quede lejos del borde de abajo.
+
+## Alex (16-12): «los movimientos del C están perfectos, brutales… ponle movimientos de ese estilo y más animación»
+- Cámara al estilo de C: arranca en primerísimo plano, latigazos cortos (12–18 fotogramas) a un detalle en cada palabra,
+  el plano se ladea distinto en cada toma, mucho contraste de zoom, y todo flota en 3D (cabeceo y ladeo senoidales)
+  con un reflejo de luz que barre.
+- A: billetes sueltos girando en 3D todo el rato, revientan hacia fuera en «quinientos»; el contador rueda como un cuentakilómetros.

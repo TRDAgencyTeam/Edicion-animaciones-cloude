@@ -1,7 +1,7 @@
 [
  {
   "sonido": "whoosh",
-  "en": 0.2,
+  "en": 0.32,
   "parte": "pico",
   "db": -12,
   "por": "la cámara se abre de golpe desde la faja de un fajo a toda la pila"
@@ -38,16 +38,6 @@
   "por": "aterriza la tercera tanda",
   "dura": 0.4,
   "semitonos": 2
- },
- {
-  "sonido": "swipe",
-  "en": {
-   "palabra": "esto",
-   "mas": 0.25
-  },
-  "parte": "pico",
-  "db": -16,
-  "por": "la cámara baja y gira alrededor de la pila"
  },
  {
   "sonido": "fajo",
@@ -103,5 +93,49 @@
   "parte": "ataque",
   "db": -12,
   "por": "aparece la etiqueta de pesos"
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "herencia",
+   "mas": -0.02
+  },
+  "parte": "pico",
+  "db": -14,
+  "por": "latigazo de cámara al extremo derecho de la pila",
+  "semitonos": 1
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "casi",
+   "mas": -0.02
+  },
+  "parte": "pico",
+  "db": -14,
+  "por": "latigazo de cámara al otro extremo, desde abajo",
+  "semitonos": -1
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "supongamos",
+   "mas": 0.05
+  },
+  "parte": "pico",
+  "db": -14,
+  "por": "la cámara se abre a la pila entera",
+  "semitonos": -2
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "pesos",
+   "mas": -0.05
+  },
+  "parte": "pico",
+  "db": -16,
+  "por": "la cámara gira hacia el otro lado",
+  "semitonos": 2
  }
 ]

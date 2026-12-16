@@ -25,12 +25,12 @@ const centroTecla = (fila: number, col: number) => ({
 });
 const POR = centroTecla(1, 3);
 
-type Toma = { en: number; dura: number; x: number; y: number; z: number };
+type Toma = { en: number; dura: number; x: number; y: number; z: number; r: number };
 function camara(f: number, tomas: Toma[]) {
   let c = { ...tomas[0] };
   for (const k of tomas.slice(1)) {
     const p = interpolate(f, [k.en, k.en + k.dura], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.bezier(0.6, 0, 0.25, 1) });
-    c = { ...c, x: c.x + (k.x - c.x) * p, y: c.y + (k.y - c.y) * p, z: c.z + (k.z - c.z) * p };
+    c = { ...c, x: c.x + (k.x - c.x) * p, y: c.y + (k.y - c.y) * p, z: c.z + (k.z - c.z) * p, r: c.r + (k.r - c.r) * p };
   }
   return c;
 }
@@ -52,18 +52,26 @@ export default function Video() {
   const crudo = "500" + "0".repeat(ceros);
   const escrito = crudo.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
   const ultimo = tiempos[ceros - 1] ?? -99;
-  const salta = 1 + 0.06 * Math.max(0, golpe(f, ultimo));
+  const salta = 1 + 0.12 * Math.max(0, golpe(f, ultimo));
+  const destello = interpolate(f - ultimo, [0, 10], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
+  // como el cheque: primerísimo plano, latigazos de un detalle a otro en cada palabra y el plano ladeado
+  const her = cue("herencia"), sup = cue("supongamos"), pes = cue("pesos");
   const cam = camara(f, [
-    { en: 0, dura: 1, x: 790, y: 690, z: 1.8 },
-    { en: 4, dura: 22, x: 700, y: 690, z: 1.7 },
-    { en: 27, dura: 26, x: 540, y: 900, z: 1.12 },
-    { en: pulsa - 20, dura: 22, x: 780, y: 1020, z: 1.4 },
-    { en: esto - 8, dura: 30, x: 540, y: 760, z: 1.1 },
-    { en: q + 4, dura: 50, x: 540, y: 800, z: 1.04 },
+    { en: 0, dura: 1, x: 840, y: 690, z: 2.7, r: -10 },
+    { en: 4, dura: 20, x: 700, y: 690, z: 2.3, r: -6 },
+    { en: her - 6, dura: 18, x: 540, y: 900, z: 0.95, r: -3 },
+    { en: pulsa - 16, dura: 14, x: POR.x - 40, y: POR.y - 40, z: 1.9, r: 6 },
+    { en: esto - 6, dura: 16, x: 620, y: 690, z: 1.6, r: -5 },
+    { en: sup - 6, dura: 18, x: 540, y: 900, z: 0.95, r: 0 },
+    { en: q - 4, dura: 12, x: 545, y: 720, z: 1.14, r: -3 },
+    { en: pes - 14, dura: 22, x: 570, y: 760, z: 1.2, r: 3 },
   ]);
-  const z = cam.z * (1 + 0.1 * Math.max(0, golpe(f, q)) + 0.05 * Math.max(0, golpe(f, pulsa)));
-  const ladeo = Math.sin(f / 45) * 5;
+  const z = cam.z * (1 + 0.1 * Math.max(0, golpe(f, q)) + 0.06 * Math.max(0, golpe(f, pulsa)));
+  // flota en 3D, como el cheque
+  const ladeo = Math.cos(f / 55) * 7;
+  const cabeceo = Math.sin(f / 40) * 6;
+  const reflejo = ((f % 150) / 150) * 2.4 - 0.7;
 
   // el dedo: entra por abajo a la derecha, se posa en «×», pulsa y se va
   const dedoEntra = interpolate(f, [pulsa - 26, pulsa - 4], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
@@ -85,7 +93,7 @@ export default function Video() {
           left: 0,
           top: 0,
           transformOrigin: "0 0",
-          transform: `translate(540px, 900px) scale(${z}) rotateY(${ladeo}deg) rotateX(4deg) translate(${-cam.x}px, ${-cam.y}px)`,
+          transform: `translate(540px, 880px) scale(${z}) rotate(${cam.r}deg) rotateY(${ladeo}deg) rotateX(${cabeceo}deg) translate(${-cam.x}px, ${-cam.y}px)`,
         }}
       >
         {/* el teléfono */}
@@ -103,8 +111,9 @@ export default function Video() {
             fontFamily: LETRA,
           }}
         >
-          <div style={{ position: "absolute", right: 70, top: 250, fontSize: 64, color: "#8e8e93", fontWeight: 400 }}>
+          <div style={{ position: "absolute", right: 70, top: 250, fontSize: 64, color: f >= her ? "#d8d8dc" : "#8e8e93", fontWeight: 400, transform: `scale(${1 + 0.12 * Math.max(0, golpe(f, her))})`, transformOrigin: "right center" }}>
             herencia{f >= pulsa ? " ×" : ""}
+            <div style={{ height: 6, borderRadius: 3, background: ORO, marginTop: 4, transformOrigin: "left", transform: `scaleX(${interpolate(f, [her, her + 14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })})` }} />
           </div>
           <div
             style={{
@@ -117,7 +126,7 @@ export default function Video() {
               letterSpacing: -4,
               transform: `scale(${salta})`,
               transformOrigin: "right center",
-              textShadow: `0 0 ${60 * oro}px rgba(242,193,78,${0.7 * oro})`,
+              textShadow: oro > 0 ? `0 0 ${60 * oro}px rgba(242,193,78,${0.7 * oro})` : `0 0 ${40 * destello}px rgba(255,255,255,${0.6 * destello})`,
               WebkitMaskImage: oro > 0 && barrido < 1.3 ? `linear-gradient(100deg, #000 ${barrido * 100 - 30}%, rgba(0,0,0,0.55) ${barrido * 100}%, #000 ${barrido * 100 + 30}%)` : undefined,
             }}
           >
@@ -157,6 +166,8 @@ export default function Video() {
             })}
           </div>
         </div>
+        {/* reflejo que barre el cristal */}
+        <div style={{ position: "absolute", left: TEL.x, top: TEL.y, width: TEL.w, height: 1300, borderRadius: 120, pointerEvents: "none", background: `linear-gradient(115deg, rgba(255,255,255,0) ${reflejo * 100 - 10}%, rgba(255,255,255,0.13) ${reflejo * 100}%, rgba(255,255,255,0) ${reflejo * 100 + 10}%)` }} />
         {/* onda al pulsar «×» */}
         {f >= pulsa && f < pulsa + 30 && (
           <div

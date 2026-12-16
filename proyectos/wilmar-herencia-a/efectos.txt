@@ -1,10 +1,13 @@
-  0.09 s  whoosh        la cámara se abre de golpe desde la faja de un fajo a toda la pila
+  0.21 s  whoosh        la cámara se abre de golpe desde la faja de un fajo a toda la pila
   0.44 s  fajo          aterriza la primera tanda de fajos
+  0.74 s  swipe         latigazo de cámara al extremo derecho de la pila
   0.83 s  fajo          aterriza la segunda tanda
+  1.48 s  swipe         latigazo de cámara al otro extremo, desde abajo
   1.57 s  fajo          aterriza la tercera tanda
   2.48 s  subida        la tensión sube hasta que la cifra llega a 500 millones
-  2.66 s  swipe         la cámara baja y gira alrededor de la pila
+  3.18 s  whoosh        la cámara se abre a la pila entera
   3.77 s  fajo          cae la última tanda, la grande
   3.77 s  impacto       golpe y destello: la cifra se clava en 500.000.000
   3.82 s  brillos       saltan las chispas doradas
+  4.61 s  whoosh        la cámara gira hacia el otro lado
   4.81 s  pop           aparece la etiqueta de pesos

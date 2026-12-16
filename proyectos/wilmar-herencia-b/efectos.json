@@ -54,13 +54,6 @@
   "semitonos": 1
  },
  {
-  "sonido": "whoosh",
-  "en": 0.62,
-  "parte": "pico",
-  "db": -13,
-  "por": "la cámara se aleja de la cifra y aparece el teléfono"
- },
- {
   "sonido": "swipe",
   "en": {
    "palabra": "casi",
@@ -146,5 +139,48 @@
   "parte": "ataque",
   "db": -12,
   "por": "aparece la etiqueta de pesos"
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "herencia",
+   "mas": -0.05
+  },
+  "parte": "pico",
+  "db": -13,
+  "por": "la cámara se aleja de la cifra y aparece el teléfono"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "herencia",
+   "mas": 0.1
+  },
+  "parte": "ataque",
+  "db": -15,
+  "por": "«herencia» se subraya en dorado",
+  "semitonos": 3
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "supongamos",
+   "mas": 0.05
+  },
+  "parte": "pico",
+  "db": -14,
+  "por": "la cámara se abre al teléfono entero",
+  "semitonos": -2
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "pesos",
+   "mas": -0.1
+  },
+  "parte": "pico",
+  "db": -15,
+  "por": "la cámara se acerca a «PESOS COLOMBIANOS»",
+  "semitonos": 2
  }
 ]

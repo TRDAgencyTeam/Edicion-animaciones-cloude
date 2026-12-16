@@ -72,12 +72,14 @@ const Fajo: React.FC<{ x: number; y: number; z: number; cae: number; giro?: numb
 );
 
 // ── cámara: tomas con su instante, encadenadas con aceleración y frenada suaves ─────────────────────────────────────
-type Toma = { en: number; dura: number; zoom: number; giro: number; incl: number; x: number; y: number };
+// x, y, z: el punto de la pila que se mira; zoom; giro e incl: desde dónde se mira; r: lo que se ladea el plano
+type Toma = { en: number; dura: number; zoom: number; giro: number; incl: number; x: number; y: number; z: number; r: number };
+const EJES = ["zoom", "giro", "incl", "x", "y", "z", "r"] as const;
 function camara(f: number, tomas: Toma[]) {
-  let c = { ...tomas[0] };
+  const c = { ...tomas[0] };
   for (const k of tomas.slice(1)) {
     const p = interpolate(f, [k.en, k.en + k.dura], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.bezier(0.6, 0, 0.25, 1) });
-    c = { ...c, zoom: c.zoom + (k.zoom - c.zoom) * p, giro: c.giro + (k.giro - c.giro) * p, incl: c.incl + (k.incl - c.incl) * p, x: c.x + (k.x - c.x) * p, y: c.y + (k.y - c.y) * p };
+    for (const e of EJES) c[e] = c[e] + (k[e] - c[e]) * p;
   }
   return c;
 }
@@ -89,6 +91,38 @@ const rnd = (i: number) => {
   const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
   return x - Math.floor(x);
 };
+
+// el contador rueda como un cuentakilómetros: cada cifra sube a la siguiente según lo que falta
+const ALTO = 148;
+const Rueda: React.FC<{ v: number }> = ({ v }) => {
+  const cols = [100, 10, 1].map((p) => {
+    const d = Math.floor(v / p) % 10;
+    const resto = v % (p * 10);
+    const frac = p === 1 ? v % 1 : Math.max(0, resto - (p * 10 - 1)) ;
+    return { d, frac: Math.min(1, frac) };
+  });
+  return (
+    <span style={{ display: "inline-flex", height: ALTO, overflow: "hidden", verticalAlign: "top" }}>
+      {cols.map((c, i) => (
+        <span key={i} style={{ display: "inline-block", width: "0.6em", textAlign: "center" }}>
+          <span style={{ display: "block", transform: `translateY(${-c.frac * ALTO}px)`, filter: c.frac > 0.05 && c.frac < 0.95 ? "blur(1.5px)" : "none" }}>
+            <span style={{ display: "block", height: ALTO }}>{c.d}</span>
+            <span style={{ display: "block", height: ALTO }}>{(c.d + 1) % 10}</span>
+          </span>
+        </span>
+      ))}
+    </span>
+  );
+};
+
+// un billete suelto que vuela girando en 3D
+const Vuela: React.FC<{ x: number; y: number; rx: number; ry: number; rz: number; s: number; blur: number; o: number }> = ({ x, y, rx, ry, rz, s, blur, o }) => (
+  <div style={{ position: "absolute", left: x - 110, top: y - 55, perspective: 900, opacity: o, filter: blur ? `blur(${blur}px)` : undefined }}>
+    <div style={{ transform: `scale(${s}) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg)`, boxShadow: "0 20px 40px rgba(0,0,0,0.5)" }}>
+      <Billete w={220} d={110} />
+    </div>
+  </div>
+);
 
 export default function Video() {
   const { f, fps, cue } = useVoz();
@@ -118,18 +152,25 @@ export default function Video() {
   // la cifra rueda entre tanda y tanda
   let total = 320;
   aterrizajes.forEach((a, i) => {
-    const de = 320 + i * 40, a40 = i === 3 ? 500 : de + 40;
-    total = Math.round(interpolate(f, [a - 10, a + 4], [total === de ? de : total, a40], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+    const de = 320 + i * 40, hasta = i === 3 ? 500 : de + 40;
+    if (f >= a - 12) total = interpolate(f, [a - 12, a + 4], [de, hasta], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
   });
 
   // cámara: arranca pegada a la faja de un fajo y se abre de golpe; luego orbita, baja y empuja hasta «quinientos»
+  // como el cheque: primerísimo plano y latigazos de un detalle a otro en cada palabra, ladeando el plano
+  const her = cue("herencia"), casi = cue("casi"), esto = cue("esto"), sup = cue("supongamos"), pes = cue("pesos");
   const cam = camara(f, [
-    { en: 0, dura: 1, zoom: 2.3, giro: -62, incl: 62, x: 90, y: 60 },
-    { en: 2, dura: 30, zoom: 1.0, giro: -32, incl: 56, x: 0, y: 0 },
-    { en: cue("casi") - 6, dura: 50, zoom: 1.06, giro: -22, incl: 60, x: 0, y: -20 },
-    { en: cue("esto") - 4, dura: q - cue("esto"), zoom: 1.16, giro: -10, incl: 48, x: 0, y: 30 },
-    { en: q + 2, dura: 40, zoom: 0.98, giro: -14, incl: 52, x: 0, y: 0 },
+    { en: 0, dura: 1, zoom: 3.0, giro: -52, incl: 60, x: -120, y: 60, z: 190, r: -12 },
+    { en: 14, dura: 24, zoom: 0.95, giro: -30, incl: 55, x: 0, y: 0, z: 120, r: -3 },
+    { en: her - 6, dura: 16, zoom: 1.8, giro: -16, incl: 62, x: 400, y: 60, z: 200, r: 6 },
+    { en: casi - 6, dura: 16, zoom: 1.7, giro: -44, incl: 40, x: -400, y: 60, z: 160, r: -7 },
+    { en: esto - 2, dura: sup - esto, zoom: 1.35, giro: -24, incl: 50, x: 0, y: 0, z: 250, r: -2 },
+    { en: sup - 4, dura: 16, zoom: 0.9, giro: -32, incl: 56, x: 0, y: 0, z: 150, r: 0 },
+    { en: q - 2, dura: 12, zoom: 1.18, giro: -24, incl: 52, x: 0, y: 0, z: 280, r: -3 },
+    { en: pes - 10, dura: 22, zoom: 1.02, giro: -38, incl: 52, x: -60, y: 0, z: 200, r: 4 },
   ]);
+  // flota, como el cheque
+  const flotaX = Math.sin(f / 40) * 4, flotaZ = Math.cos(f / 55) * 3;
   const orbita = Math.sin(f / 50) * 2;
   const sacude = aterrizajes.reduce((s, a, i) => s + golpe(f, a, i === 3 ? 1 : 0.35), 0);
   const tiembla = (rnd(Math.floor(f)) - 0.5) * 14 * Math.min(1, Math.abs(sacude));
@@ -145,13 +186,13 @@ export default function Video() {
       <div
         style={{
           position: "absolute",
-          left: 540 + cam.x + tiembla,
-          top: 1010 + cam.y + tiembla * 0.6,
+          left: 540 + tiembla,
+          top: 1010 + tiembla * 0.6,
           perspective: 2200,
-          transform: `scale(${cam.zoom * (1 + 0.035 * sacude)})`,
+          transform: `scale(${cam.zoom * (1 + 0.035 * sacude)}) rotate(${cam.r}deg)`,
         }}
       >
-        <div style={{ transformStyle: "preserve-3d", transform: `rotateX(${cam.incl}deg) rotateZ(${cam.giro + orbita}deg)` }}>
+        <div style={{ transformStyle: "preserve-3d", transform: `rotateX(${cam.incl + flotaX}deg) rotateZ(${cam.giro + orbita + flotaZ}deg) translate3d(${-cam.x}px, ${-cam.y}px, ${-cam.z}px)` }}>
           {fajos.map((b) => {
             const ini = inicioDe(b.n);
             if (f < ini) return null;
@@ -162,6 +203,45 @@ export default function Video() {
         </div>
       </div>
 
+      {/* billetes sueltos que caen girando todo el rato (unos lejos y desenfocados, otros cerca) */}
+      {Array.from({ length: 9 }).map((_, i) => {
+        const vida = 150 + rnd(i + 20) * 90;
+        const t = (f + rnd(i + 30) * vida) % vida;
+        const cerca = i % 3 === 0;
+        return (
+          <Vuela
+            key={`v${i}`}
+            x={80 + rnd(i + 40) * 920 + Math.sin((f + i * 30) / 20) * 60}
+            y={-150 + (t / vida) * 2200}
+            rx={f * (3 + rnd(i) * 4) + i * 40}
+            ry={f * (2 + rnd(i + 1) * 3)}
+            rz={Math.sin((f + i * 17) / 25) * 40}
+            s={cerca ? 1.1 : 0.45 + rnd(i + 2) * 0.3}
+            blur={cerca ? 3 : 1}
+            o={cerca ? 0.95 : 0.55}
+          />
+        );
+      })}
+      {/* en «quinientos» revientan billetes hacia fuera */}
+      {Array.from({ length: 16 }).map((_, i) => {
+        const t = f - q;
+        if (t < 0 || t > 80) return null;
+        const ang = (i / 16) * Math.PI * 2 + rnd(i + 50);
+        const v = 18 + rnd(i + 60) * 16;
+        return (
+          <Vuela
+            key={`b${i}`}
+            x={540 + Math.cos(ang) * v * t}
+            y={980 + Math.sin(ang) * v * t * 0.7 + t * t * 0.18}
+            rx={t * (8 + rnd(i) * 8)}
+            ry={t * 6}
+            rz={ang * 57 + t * 4}
+            s={0.55 + rnd(i + 70) * 0.5}
+            blur={0}
+            o={interpolate(t, [0, 4, 70, 80], [0, 1, 1, 0])}
+          />
+        );
+      })}
       {/* chispas doradas que suben en «quinientos» */}
       {Array.from({ length: 46 }).map((_, i) => {
         const t = f - q - rnd(i + 7) * 10;
@@ -206,7 +286,7 @@ export default function Video() {
             fontVariantNumeric: "tabular-nums",
           }}
         >
-          ${total}.000.000
+          $<Rueda v={total} />.000.000
         </div>
         <div style={{ fontSize: 46, fontWeight: 800, letterSpacing: 6, color: "#fff", opacity: pesos, transform: `scale(${0.6 + 0.4 * pesos + 0.15 * Math.max(0, golpe(f, cue("pesos") + 4, 1))})` }}>EN PESOS</div>
       </div>
