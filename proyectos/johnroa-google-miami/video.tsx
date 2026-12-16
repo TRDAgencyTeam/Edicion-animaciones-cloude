@@ -312,7 +312,7 @@ const Portada: React.FC<{ fund: number; google: number; comprar: number; prop: n
   const entrada = portada ? 1 : interpolate(f, [1, 10], [1.3, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const camara = entrada * (portada ? 1 : 1 + t * 0.05) * golpe(google, 0.06) * golpe(miami, 0.08);
   const muelle = (d: number) => (portada ? 1 : spring({ frame: f - d, fps, config: { damping: 11, mass: 0.55 } }));
-  const ePage = muelle(fund), eBrin = muelle(google);
+  const ePage = muelle(Math.min(fund, 8)), eBrin = muelle(Math.min(google, 13));
   const flota = (fase: number) => (portada ? 0 : Math.sin(t * 2.4 + fase) * 10);
   const linea = (d: number) => {
     const e = muelle(d);
@@ -344,9 +344,9 @@ const Portada: React.FC<{ fund: number; google: number; comprar: number; prop: n
       </AbsoluteFill>
       <div style={{ position: "absolute", left: 60, right: 60, top: 300, textAlign: "center" }}>
         <div style={{ display: "inline-block", fontFamily: SANS, fontWeight: 800, fontSize: 40, letterSpacing: 4, color: "#fff", background: ROJO, padding: "6px 22px", marginBottom: 16, ...linea(1) }}>MIAMI · REAL ESTATE</div>
-        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 84, lineHeight: 1, color: "#fff", textShadow: sombra, ...linea(fund) }}>LOS FUNDADORES</div>
-        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 84, lineHeight: 1, color: "#fff", textShadow: sombra, ...linea(google), transform: `${linea(google).transform} scale(${golpe(google, 0.1)})` }}>DE GOOGLE</div>
-        <div style={{ display: "inline-block", marginTop: 14, fontFamily: SERIF, fontStyle: "italic", fontWeight: 800, fontSize: 92, color: "#fff", background: ROJO, padding: "0 28px 8px", boxShadow: sombra, opacity: linea(comprar).opacity, transform: `${linea(comprar).transform} rotate(-2deg) scale(${golpe(miami, 0.12)})` }}>compraron en Miami</div>
+        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 84, lineHeight: 1, color: "#fff", textShadow: sombra, ...linea(3) }}>LOS FUNDADORES</div>
+        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 84, lineHeight: 1, color: "#fff", textShadow: sombra, ...linea(6), transform: `${linea(6).transform} scale(${golpe(google, 0.1)})` }}>DE GOOGLE</div>
+        <div style={{ display: "inline-block", marginTop: 14, fontFamily: SERIF, fontStyle: "italic", fontWeight: 800, fontSize: 80, color: "#fff", background: ROJO, padding: "0 28px 8px", boxShadow: sombra, opacity: linea(9).opacity, transform: `${linea(9).transform} rotate(-2deg) scale(${golpe(comprar, 0.1) * golpe(miami, 0.12)})` }}>compraron en Miami</div>
       </div>
     </AbsoluteFill>
   );
@@ -510,7 +510,7 @@ const Gigante: React.FC<{ texto: string; desde: number; top: number; tam: number
   const { f, fps } = useVoz();
   // cabe en 860 px (márgenes de 110 px a cada lado, con hueco para el temblor de la cámara)
   const ancho = [...texto].reduce((a, ch) => a + (ch === " " ? 0.28 : serif ? 0.5 : 0.72), 0);
-  const t = Math.min(tam, Math.floor(860 / ancho));
+  const t = Math.min(tam, Math.floor(720 / ancho));
   const vivo = f >= desde ? 1 + 0.025 * ((f - desde) / fps) : 1; // nunca quieto: crece despacio
   return (
     <Golpe desde={desde} style={{ left: 0, right: 0, top, textAlign: "center" }} desdeEscala={1.8}>

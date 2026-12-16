@@ -45,3 +45,22 @@ Tarea ClickUp: https://app.clickup.com/t/1dfjxwv9x2w · guion: Google Doc, pesta
 
 - Los créditos de ElevenLabs se acabaron, así que la transcripción por palabras salió de la v1, recalculada con los cortes y el 1.1x.
 - Freepik solo tenía 6 créditos: no alcanzaba para música con IA, así que la música es de Jamendo.
+
+## v3 (feedback de Alex, 16-12)
+
+- «a John le falta una parte»: el recorte de MediaPipe se comía la manga y metía la silla. Rehecho con Robust Video
+  Matting (ONNX, mobilenetv3, downsample 0,4), unos 5 fotogramas/s en CPU. Brazo completo y sin silla. Portada
+  rehecha con el mismo recorte.
+- «el fotograma 0 es literalmente el fotograma 0»: la portada solo existe en f=0. Desde f=1, gancho animado:
+  - golpe de cámara y empuje continuo;
+  - título que entra línea a línea;
+  - GOOGLE en contorno que se desliza;
+  - Larry y Sergey entran volando;
+  - John entra andando, recortado delante del fondo de Brickell.
+- La cámara respira siempre (zoom y deriva suaves) y los textos gigantes crecen despacio: nunca hay un fotograma quieto.
+- «el rojo está muuuuy rojo»: fondo rojo al 62 % de opacidad, con la ventana visible detrás.
+- «cuidar las márgenes del texto»: los textos gigantes caben en 720 px estimados (DECISIÓN se salía).
+- «mucho espacio vacío»: «es una / DECISIÓN / FINANCIERA» apilado más abajo y John más grande (solo John hace el zoom, no
+  los textos).
+- Subtítulos que tapaban «Larry Page / Sergey Brin»: las pegatinas suben y «$ CIENTOS DE MILLONES» baja.
+- CAPITAL entra con «Quiere» (había un segundo vacío) y se quita «en el centro financiero», que repetía el subtítulo.
