@@ -18,3 +18,9 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
   Ahora: fachada 3–10 → salto corto (0,2 s) a la puerta 11–12 a 1/2,2 de velocidad (minterpolate) para sostenerla y que el fundido al comedor siga cayendo en 8,70 → comedor y sala 24–33.82. El resto, igual. 43,3 s.
 - Corrección 5 de Valentina: quitar 32–38 s (patio con parque y zona cubierta) y poner antes de la habitación la sala de estar de arriba (1:26 del material).
   Ahora: fachada → puerta → comedor y sala → cocina → sala de estar 85.4–92.96 → habitación 133–140.42 → casa desde el jardín 68–72.94. Fundidos en los mismos tiempos de la música. 43,3 s.
+
+## Versión 2 (después de la revisión)
+- Valentina: muy lento, la música lo hace más lento, tomas inestables; más rápido, 43–45 s, se pueden añadir habitaciones.
+- montar2.py: cada plano estabilizado con vidstab (smoothing 24, zoom 6 %), acelerado ×1,73 (fachada y puerta ×1,37, cierre ×1,21), 13 planos y cortes en el pulso de la música, con fundidos de 0,2 s.
+- Música nueva: «Free Uplifting Music» de Seth_Makes_Sounds (freesound, CC0, no hace falta nombrarlo), 103,5 BPM. La anterior (ZHRØ) ya no se usa.
+- Planos: fachada · puerta · comedor de diario · comedor y sala · cocina · sala de estar · habitación azul · habitación rosa · habitación principal · baño principal · vestidor · habitación principal (ventana) · la casa desde el jardín. 43,4 s.
