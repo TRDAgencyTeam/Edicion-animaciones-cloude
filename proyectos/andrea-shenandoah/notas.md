@@ -28,3 +28,6 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
   1. «Inspiring Advertising – Upbeat Summer Corporate» de Rafael Krux (CC BY 4.0), 120 BPM, desde el segundo 7,98 de la pista. 43,4 s.
   2. «Dance (Upbeat Creative Future Pop)» de Infraction (CC BY 3.0), 105,5 BPM, desde el segundo 13,8. 43,2 s.
   Las dos piden nombrar al autor al publicar. Están en salida/opciones-musica/.
+- Valentina eligió la opción 2 (Infraction, «Dance»). Corrección: salto en 34–35 s (el vestidor acababa en una pared vacía y saltaba a la habitación).
+  Vestidor recortado a 153.4–156.9 (acaba en las perchas) y fundido de 0,6 s en ese corte. Versión final en salida/AndreaHidalgo_Proyecto-Shenandoah_14122026_RRSS.mp4, 43,2 s.
+  Al publicar: «Música: Dance de Infraction (CC BY 3.0)».

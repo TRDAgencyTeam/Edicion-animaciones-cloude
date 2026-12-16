@@ -17,6 +17,8 @@ TMP = f"/tmp/claude-0/s/821279764828/scratchpad/build/v2_{MUS}"; os.makedirs(TMP
 REF = 0.5797  # los pulsos de PLANOS están contados con la música de 103,5 BPM; se reescalan al pulso de la música elegida
 b = lambda k: FASE + round(k * REF / BEAT) * BEAT
 XF = 0.2  # fundido corto centrado en cada corte
+XF_CORTE = {11: 0.6}  # corte nº 11 (vestidor → habitación principal): fundido más largo, había un salto
+xf = lambda i: XF_CORTE.get(i, XF)  # fundido del corte que abre el plano i
 
 # (inicio, fin en el material, pulso en el que termina, nombre)
 PLANOS = [
@@ -30,7 +32,7 @@ PLANOS = [
     (109.8, 113.8, 44, "habitación rosa"),
     (133.0, 141.0, 52, "habitación principal"),
     (147.2, 151.2, 56, "baño principal"),
-    (154.0, 158.0, 60, "vestidor"),
+    (153.4, 156.9, 60, "vestidor"),  # termina en las perchas, antes de la pared vacía
     (161.6, 167.6, 66, "habitación principal, ventana"),
     (67.4, 73.0, 74, "cierre: la casa desde el jardín"),
 ]
@@ -43,8 +45,8 @@ clips = []
 for i, (a, z, _, nombre) in enumerate(PLANOS):
     t0, t1 = cortes[i], cortes[i + 1]
     vel = (z - a) / (t1 - t0)
-    pre = 0 if i == 0 else XF / 2
-    post = 0 if i == len(PLANOS) - 1 else XF / 2
+    pre = 0 if i == 0 else xf(i) / 2
+    post = 0 if i == len(PLANOS) - 1 else xf(i + 1) / 2
     sa, sz = a - pre * vel, z + post * vel
     dur = (t1 - t0) + pre + post
     out = f"{TMP}/c{i:02d}.mp4"; trf = f"{TMP}/c{i:02d}.trf"
@@ -65,8 +67,8 @@ for i, (c, _) in enumerate(clips):
     inp += ["-i", c]; fc.append(f"[{i}:v]settb=AVTB,setpts=PTS-STARTPTS[v{i}]")
 prev, dur = "v0", clips[0][1]
 for i in range(1, len(clips)):
-    off = dur - XF
-    fc.append(f"[{prev}][v{i}]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]")
+    off = dur - xf(i)
+    fc.append(f"[{prev}][v{i}]xfade=transition=fade:duration={xf(i)}:offset={off:.3f}[x{i}]")
     prev, dur = f"x{i}", off + clips[i][1]
 m = len(clips)
 inp += ["-i", f"{P}/medios/sonidos/{ARCH}"]
