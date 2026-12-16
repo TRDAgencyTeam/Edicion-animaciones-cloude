@@ -17,3 +17,13 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 ## Voz
 - ElevenLabs: sin créditos (quedan 48, hacen falta ~350). Voz elegida allí: Claudia Isabel (colombiana, cálida).
 - Fish Audio: clave guardada en el entorno pero la API responde 401. Candidata: «Colombiana IA» (e296306da5d449999f6e35c2b9f60aea).
+
+## 16-12 · Voz de Sofía y 4 ganchos
+- Alex subió la locución (vo_sofia.mp3, 54,5 s) y pidió ignorar las indicaciones de ClickUp: solo vale el guion.
+  Ya no hay título fijo ni obligación de pizarra.
+- Alineación: ElevenLabs sin créditos (ni para alinear). Se hizo con faster-whisper «medium» en local; dice el guion
+  palabra por palabra. Las cifras («500», «9 %», «45», «29», «30») se repartieron entre sus palabras del guion.
+  palabras.json ya es el real (no recortado: la toma va tal cual en medios/voz.mp3).
+- Ganchos propuestos (código en ganchos/): A · los 50 fajos de billetes en 3D con el contador subiendo a 500.000.000;
+  B · la calculadora del móvil con 500.000.000 y el dedo pulsando «×»; C · el cheque «Páguese a mis hijos» firmado, con
+  círculo rojo en la cifra; D · la pizarra limpia.

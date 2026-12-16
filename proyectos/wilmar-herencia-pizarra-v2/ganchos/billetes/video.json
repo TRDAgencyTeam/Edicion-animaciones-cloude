@@ -1,0 +1,18 @@
+{
+  "titulo": "gancho billetes",
+  "voz": {
+    "id": "heUagVbSyc7SphaYWFT3",
+    "nombre": "Claudia Isabel (colombiana, cálida)",
+    "modelo": "eleven_multilingual_v2",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.2,
+    "velocidad": 1.08,
+    "pausa": 0.25
+  },
+  "subtitulo": {
+    "arriba": 1220,
+    "borde": true
+  },
+  "duracion": 6
+}
