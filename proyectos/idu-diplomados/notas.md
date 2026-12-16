@@ -26,3 +26,15 @@
 - Los tramos del guion se ajustan a frase: el gancho corta tras «…Desarrollo Urbano» (no a mitad), el tramo 4 acaba
   en «avanzar», el 5 empieza en «También felicitar» y se quita el «Gracias» de Astrid.
 - Queda un «pues ya» pegado en video_4 (≈ 1:14) que no se puede cortar sin comerse «se empiecen».
+
+## Ronda 2 (pedido: cortes estables, apoyos, subtítulos de 3 palabras, sin logos)
+- Quitado el zoom alterno por corte: el plano queda fijo. Los saltos de una misma toma se tapan con planos de apoyo
+  (fuentes/apoyos.py → apoyos.json: 50 de 55 saltos); los 5 restantes se funden 8 fotogramas desde el último fotograma.
+- Apoyos: vídeos del evento (APOYO_2, APOYO_3, BENEFICIOS_CURSOS a media velocidad, SOMOS CONSULTORÍA) y las 10 fotos
+  (la de grupo entera sobre fondo desenfocado; las de diplomas, en la entrega). ASTRID_2 no se usa: es Astrid hablando
+  y sus labios no irían con la voz.
+- Repeticiones quitadas del audio: el «Hola» de Astrid (justo después del de Sebastián) y el primer «con estos» de
+  «con estos… con estos cursos».
+- Subtítulo propio en video.tsx: una línea de 3 palabras (2 o 4 solo al final de frase) que entra entera, sin cortar
+  en «de», «el», «que»; la palabra clave en recuadro naranja. Tamaño ajustado para que no toque los bordes.
+- Fuera los logos de arriba; el logo de Ascend del cierre se queda.

@@ -1,8 +1,10 @@
 // IDU × Ascend: las entrevistas montadas (medios/base.mp4, sin audio; la voz es medios/voz.mp3) con la marca de Ascend:
-// logos arriba, rótulos de nombre, textos de apoyo por momento, cortinilla diagonal entre momentos y cierre con el logo.
+// planos de apoyo del evento sobre los saltos de corte (apoyos.json), rótulos de nombre, textos de apoyo por momento,
+// subtítulo de una línea de 3 palabras, cortinilla diagonal entre momentos y cierre con el logo.
 import React, { useEffect, useState } from "react";
-import { AbsoluteFill, Easing, Img, OffthreadVideo, continueRender, delayRender, interpolate, spring, staticFile } from "remotion";
-import { Subtitulo, useVoz } from "@motor";
+import { AbsoluteFill, Easing, Freeze, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, spring, staticFile } from "remotion";
+import { useVoz } from "@motor";
+import apoyos from "./apoyos.json";
 import cortes from "./cortes.json";
 import voz from "./palabras.json";
 
@@ -26,37 +28,86 @@ type Corte = { t: number; fuente: string; momento: number };
 const CORTES = cortes as Corte[];
 const inicioMomento = (m: number) => CORTES.find((c) => c.momento === m)!.t;
 
-/** el plano: cada corte alterna encuadre (abierto / cerrado) para que el salto no se note, con un empuje lento */
+type ApoyoPlano = { desde: number; hasta: number; momento: number; tipo: "v" | "f"; src: string; inicio?: number; lento?: number; sentido: number };
+const APOYOS = apoyos as ApoyoPlano[];
+const tapado = (t: number) => APOYOS.some((a) => a.desde < t && t <= a.hasta + 0.01);
+// los saltos dentro de una misma toma que ningún apoyo tapa: se funden en 8 fotogramas
+const FUNDIDOS = CORTES.filter((c, i) => i > 0 && CORTES[i - 1].fuente === c.fuente && CORTES[i - 1].momento === c.momento && !tapado(c.t)).map((c) => c.t);
+const ES_CORTE = (t: number) => CORTES.some((c) => Math.abs(c.t - t) < 0.05);
+
+/** el plano de la entrevista: encuadre fijo, sin zoom; los saltos sin apoyo se funden con el último fotograma */
 const Plano: React.FC = () => {
   const { f, fps } = useVoz();
-  const t = f / fps;
-  let k = 0;
-  while (k + 1 < CORTES.length && CORTES[k + 1].t <= t + 1e-6) k++;
-  const desde = CORTES[k].t, hasta = CORTES[k + 1]?.t ?? FIN_VOZ;
-  const cerca = k % 2 === 1;
-  const empuje = interpolate(t, [desde, hasta], [0, 0.025], clamp);
-  const escala = (cerca ? 1.13 : 1.02) + empuje;
+  const video = { width: W, height: H };
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: C.noche }}>
-      <OffthreadVideo src={staticFile("base.mp4")} muted style={{ width: W, height: H, transform: `scale(${escala})`, transformOrigin: "50% 30%" }} />
-      {/* degradados para que lean los logos y el subtítulo */}
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(9,21,67,0.55) 0%, rgba(9,21,67,0) 24%, rgba(9,21,67,0) 55%, rgba(9,21,67,0.55) 78%, rgba(9,21,67,0.7) 100%)" }} />
+      <OffthreadVideo src={staticFile("base.mp4")} muted style={video} />
+      {FUNDIDOS.map((t) => {
+        const F = Math.round(t * fps);
+        if (f < F || f >= F + 8) return null;
+        return (
+          <AbsoluteFill key={t} style={{ opacity: interpolate(f, [F, F + 8], [1, 0], { ...clamp, easing: Easing.inOut(Easing.quad) }) }}>
+            <Freeze frame={F - 1}>
+              <OffthreadVideo src={staticFile("base.mp4")} muted style={video} />
+            </Freeze>
+          </AbsoluteFill>
+        );
+      })}
     </AbsoluteFill>
   );
 };
 
-/** Ascend × IDU arriba, siempre (entran al principio) */
-const Logos: React.FC = () => {
+/** un plano de apoyo: vídeo del evento o foto con movimiento lento; entra y sale con un fundido corto salvo en un corte */
+const PlanoApoyo: React.FC<{ a: ApoyoPlano }> = ({ a }) => {
   const { f, fps } = useVoz();
-  const e = spring({ frame: f - 4, fps, config: { damping: 18, mass: 0.7 } });
+  const t = f / fps;
+  const p = interpolate(t, [a.desde, a.hasta], [0, 1], clamp);
+  const fi = ES_CORTE(a.desde) ? 1 : interpolate(t, [a.desde, a.desde + 0.17], [0, 1], clamp);
+  const fo = ES_CORTE(a.hasta) ? 1 : interpolate(t, [a.hasta - 0.17, a.hasta], [1, 0], clamp);
+  let dentro: React.ReactNode;
+  if (a.tipo === "v") {
+    dentro = (
+      <Sequence from={Math.round(a.desde * fps)} layout="none">
+        <OffthreadVideo src={staticFile(a.src)} muted playbackRate={a.lento ?? 1} startFrom={Math.round((a.inicio ?? 0) * fps)}
+          style={{ width: W, height: H, transform: `scale(${1.04 + 0.05 * p})` }} />
+      </Sequence>
+    );
+  } else if (a.src.endsWith("foto3.jpg")) {
+    // la foto de grupo es apaisada: entera sobre la misma foto desenfocada, para que salgan todos
+    dentro = (
+      <AbsoluteFill>
+        <Img src={staticFile(a.src)} style={{ position: "absolute", height: H, left: "50%", transform: "translateX(-50%) scale(1.15)", filter: "blur(28px) brightness(0.55)" }} />
+        <Img src={staticFile(a.src)} style={{ position: "absolute", width: W, top: 520, transform: `scale(${1.0 + 0.05 * p})`, boxShadow: "0 20px 60px rgba(0,0,0,0.5)" }} />
+      </AbsoluteFill>
+    );
+  } else {
+    // vertical: llena la pantalla y se acerca despacio; apaisada: llena el alto y recorre de lado
+    const apaisada = /foto[456]\.jpg$/.test(a.src);
+    dentro = apaisada ? (
+      <Img src={staticFile(a.src)} style={{ position: "absolute", height: H, left: "50%", transform: `translateX(calc(-50% + ${a.sentido * (220 - 440 * p)}px)) scale(1.04)` }} />
+    ) : (
+      <Img src={staticFile(a.src)} style={{ position: "absolute", width: W, height: H, objectFit: "cover", objectPosition: "50% 35%", transform: `scale(${a.sentido > 0 ? 1.04 + 0.07 * p : 1.11 - 0.07 * p})` }} />
+    );
+  }
+  return <AbsoluteFill style={{ overflow: "hidden", opacity: Math.min(fi, fo) }}>{dentro}</AbsoluteFill>;
+};
+
+const Apoyos: React.FC = () => {
+  const { f, fps } = useVoz();
+  const t = f / fps;
   return (
-    <div style={{ position: "absolute", top: 292, left: 0, right: 0, display: "flex", justifyContent: "center", alignItems: "center", gap: 34, opacity: e, transform: `translateY(${(1 - e) * -30}px)` }}>
-      <Img src={staticFile("ascend_blanco.png")} style={{ height: 66, filter: "drop-shadow(0 3px 10px rgba(0,0,0,0.35))" }} />
-      <div style={{ width: 3, height: 62, background: C.naranja, transform: "skewX(-22deg)", borderRadius: 2 }} />
-      <Img src={staticFile("idu_blanco.png")} style={{ height: 58, filter: "drop-shadow(0 3px 10px rgba(0,0,0,0.35))" }} />
-    </div>
+    <>
+      {APOYOS.filter((a) => t >= a.desde && t < a.hasta).map((a) => (
+        <PlanoApoyo key={a.desde} a={a} />
+      ))}
+    </>
   );
 };
+
+/** degradado abajo para que lean el subtítulo y los textos */
+const Degradado: React.FC = () => (
+  <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(9,21,67,0) 0%, rgba(9,21,67,0) 52%, rgba(9,21,67,0.45) 72%, rgba(9,21,67,0.6) 100%)" }} />
+);
 
 /** las dos franjas diagonales de la marca (naranja gruesa + fina), como en el manual */
 const Franjas: React.FC<{ x: number; color?: string; fina?: string; alto?: number; grosor?: number }> = ({ x, color = C.naranja, fina = C.naranja, alto = 2600, grosor = 34 }) => (
@@ -128,6 +179,29 @@ const Apoyo: React.FC<{ en: number; dura?: number; arriba: string; abajo?: strin
   );
 };
 
+/** el subtítulo: una sola línea de 3 palabras que entra entera (no palabra a palabra); la palabra clave, en naranja */
+const Linea: React.FC = () => {
+  const { f, fps, bloques, palabras } = useVoz();
+  const b = bloques.find((x) => f >= x.desde && f < x.hasta);
+  if (!b || f / fps >= FIN_VOZ - 0.1) return null;
+  const ws = b.palabras.map((i) => palabras[i]);
+  const letras = ws.reduce((n, w) => n + w.texto.length, 0) + ws.length - 1 + (ws.some((w) => w.clave) ? 1.2 : 0);
+  const tam = Math.min(66, Math.floor(880 / (letras * 0.6)));  // que no llegue a los bordes
+  const e = interpolate(f, [b.desde, b.desde + 4], [0, 1], { ...clamp, easing: suave });
+  const sale = interpolate(f, [b.hasta - 3, b.hasta], [1, 0], clamp);
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1290, display: "flex", justifyContent: "center", fontFamily: UBUNTU, fontWeight: 700, fontSize: tam, lineHeight: `${tam * 1.3}px`, whiteSpace: "nowrap", opacity: e * sale, transform: `translateY(${(1 - e) * 14}px)` }}>
+      {ws.map((w, k) => (
+        <span key={k} style={{ marginLeft: k ? tam * 0.26 : 0, ...(w.clave
+          ? { background: C.naranja, color: "#fff", padding: `0 ${tam * 0.2}px`, borderRadius: 6, boxShadow: "0 6px 18px rgba(0,0,0,0.3)" }
+          : { color: "#fff", WebkitTextStroke: `7px ${C.noche}`, paintOrder: "stroke fill", textShadow: "0 4px 14px rgba(0,0,0,0.5)" }) }}>
+          {w.texto}
+        </span>
+      ))}
+    </div>
+  );
+};
+
 /** el cierre: fondo noche, las franjas entran y el logo de Ascend se asienta */
 const Cierre: React.FC = () => {
   const { f, fps } = useVoz();
@@ -168,7 +242,8 @@ export default function Video() {
   return (
     <AbsoluteFill style={{ background: C.noche }}>
       <Plano />
-      <Logos />
+      <Apoyos />
+      <Degradado />
       <Rotulo desde={0.15} hasta={CORTES[astrid].t - 0.1} nombre="Sebastián Morales" cargo={["BIM Manager", "Instituto de Desarrollo Urbano (IDU)"]} />
       <Rotulo desde={CORTES[astrid].t + 0.1} hasta={CORTES[astrid + 1].t - 0.1} nombre="Astrid González" cargo={["Área de Capacitación", "IDU"]} />
       <Apoyo en={cue("transformacion", 1)} arriba="Transformación digital" abajo="en infraestructura" />
@@ -176,7 +251,7 @@ export default function Video() {
       <Apoyo en={cue("inteligencia", 1, m3)} dura={5.5} arriba="BIM + Inteligencia Artificial" abajo="aplicada a procesos" />
       <Apoyo en={cue("acompanamiento", 1)} arriba="Acompañamiento cercano" abajo="y respuesta ágil" color={C.naranja} />
       <Apoyo en={cue("felicitar")} dura={5.5} arriba="Equipos listos para el futuro" abajo="BIM + IA" />
-      <Subtitulo estilo={{ letra: UBUNTU, tamano: 64, interlineado: 76, ancho: 760, arriba: 1262, borde: { color: C.noche, grosor: 8, sombra: "0 4px 14px rgba(0,0,0,0.5)" }, dicha: "#FFFFFF", recuadro: { color: C.naranja, relleno: 0.3, trazo: 3, tirador: 20, retardo: 4 } }} />
+      <Linea />
       {[2, 3, 4, 5].map((m) => (
         <Cortinilla key={m} en={inicioMomento(m)} />
       ))}

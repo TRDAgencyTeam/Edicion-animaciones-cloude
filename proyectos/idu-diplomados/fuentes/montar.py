@@ -24,7 +24,7 @@ TRAMOS = [
 ARREGLOS = {"asen": "Ascend", "ascend": "Ascend", "ascent": "Ascend", "ce": "CDE", "compiar": "confiar"}
 MULETILLAS = {"bueno", "pues", "eh", "em", "mmm", "ya"}
 # frases sobrantes (repeticiones), por fuente y tiempo de inicio de su primera palabra
-QUITAR = [("V3", 27.09, 28.47, "o les sirve mucho"), ("V3", 48.54, 48.81, "pues ya")]  # tiempos de Vosk
+QUITAR = [("V3", 27.09, 28.47, "o les sirve mucho"), ("V3", 48.54, 48.81, "pues ya"), ("V3", 45.69, 46.47, "con estos (se repite)"), ("A", 0.25, 0.72, "hola (repetido)")]  # tiempos de Vosk
 HUECO = 0.0    # (sin uso: el silencio entre trozos es MARGEN×2) que se deja entre palabras dentro de un trozo
 PEGA = 0.22    # dos palabras con menos hueco que esto van en el mismo trozo
 MARGEN = 0.07  # aire antes y después de cada trozo
@@ -68,6 +68,9 @@ def palabras(f):
     if f == "V3":  # «BIM manager»: la transcripción se comió «BIM»
         i = next(k for k, x in enumerate(w) if normal(x["text"]) == "manager")
         w.insert(i, {"text": "BIM", "start": 3.30, "end": 3.52})
+        # «con estos… con estos cursos»: el primer «con estos» se quita (QUITAR) y el segundo, que Whisper no oyó, se pone
+        i = next(k for k, x in enumerate(w) if normal(x["text"]) == "cursos" and x["start"] > 46)
+        w[i:i] = [{"text": "con", "start": 46.83, "end": 47.01, "vosk": True}, {"text": "estos", "start": 47.01, "end": 47.28, "vosk": True}]
     return w
 
 def energia(f):  # rms cada 10 ms

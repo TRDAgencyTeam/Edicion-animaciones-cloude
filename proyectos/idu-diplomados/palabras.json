@@ -1,5 +1,5 @@
 {
-"duracion": 167.933,
+"duracion": 166.933,
 "palabras": [
 {
 "texto": "Hola,",
@@ -67,2354 +67,2349 @@
 "fin": 4.72
 },
 {
-"texto": "Hola,",
-"inicio": 4.93,
-"fin": 5.32
-},
-{
-"texto": "soy",
-"inicio": 5.32,
-"fin": 5.5
+"texto": "Soy",
+"inicio": 4.9,
+"fin": 5.06
 },
 {
 "texto": "Astrid",
-"inicio": 5.502,
-"fin": 5.86
+"inicio": 5.062,
+"fin": 5.42
 },
 {
 "texto": "González,",
-"inicio": 5.86,
-"fin": 6.46
+"inicio": 5.42,
+"fin": 6.02
 },
 {
 "texto": "soy",
-"inicio": 6.46,
-"fin": 6.52
+"inicio": 6.02,
+"fin": 6.08
 },
 {
 "texto": "la",
-"inicio": 6.524,
-"fin": 6.61
+"inicio": 6.084,
+"fin": 6.17
 },
 {
 "texto": "persona",
-"inicio": 6.61,
-"fin": 6.91
+"inicio": 6.17,
+"fin": 6.47
 },
 {
 "texto": "que",
-"inicio": 6.912,
-"fin": 7.03
+"inicio": 6.472,
+"fin": 6.59
 },
 {
 "texto": "maneja",
-"inicio": 7.03,
-"fin": 7.27
+"inicio": 6.59,
+"fin": 6.83
 },
 {
 "texto": "el",
-"inicio": 7.27,
-"fin": 7.33
+"inicio": 6.83,
+"fin": 6.89
 },
 {
 "texto": "área",
-"inicio": 7.33,
-"fin": 7.529
+"inicio": 6.89,
+"fin": 7.089
 },
 {
 "texto": "de",
-"inicio": 7.529,
-"fin": 7.579
+"inicio": 7.089,
+"fin": 7.139
 },
 {
 "texto": "capacitación",
-"inicio": 7.55,
-"fin": 8.2
+"inicio": 7.11,
+"fin": 7.76
 },
 {
 "texto": "aquí",
-"inicio": 8.2,
-"fin": 8.31
+"inicio": 7.76,
+"fin": 7.87
 },
 {
 "texto": "en",
-"inicio": 8.31,
-"fin": 8.42
+"inicio": 7.87,
+"fin": 7.98
 },
 {
 "texto": "el",
-"inicio": 8.42,
-"fin": 8.53
+"inicio": 7.98,
+"fin": 8.09
 },
 {
 "texto": "Instituto",
-"inicio": 8.53,
-"fin": 9.1
+"inicio": 8.09,
+"fin": 8.66
 },
 {
 "texto": "de",
-"inicio": 9.1,
-"fin": 9.159
+"inicio": 8.66,
+"fin": 8.719
 },
 {
 "texto": "Desarrollo",
-"inicio": 9.159,
-"fin": 9.58
+"inicio": 8.719,
+"fin": 9.14
 },
 {
 "texto": "Urbano.",
-"inicio": 9.58,
-"fin": 10.09
+"inicio": 9.14,
+"fin": 9.65
 },
 {
 "texto": "Hoy",
-"inicio": 10.167,
-"fin": 10.507
+"inicio": 9.7,
+"fin": 10.04
 },
 {
 "texto": "estamos",
-"inicio": 10.657,
-"fin": 11.047
+"inicio": 10.19,
+"fin": 10.58
 },
 {
 "texto": "aquí",
-"inicio": 11.047,
-"fin": 11.437
+"inicio": 10.58,
+"fin": 10.97
 },
 {
 "texto": "en",
-"inicio": 11.497,
-"fin": 11.617
+"inicio": 11.03,
+"fin": 11.15
 },
 {
 "texto": "la",
-"inicio": 11.617,
-"fin": 11.677
+"inicio": 11.15,
+"fin": 11.21
 },
 {
 "texto": "entrega",
-"inicio": 11.677,
-"fin": 12.217
+"inicio": 11.21,
+"fin": 11.75
 },
 {
 "texto": "de",
-"inicio": 12.277,
-"fin": 12.607
+"inicio": 11.81,
+"fin": 12.14
 },
 {
 "texto": "certificados",
-"inicio": 12.667,
-"fin": 13.417
+"inicio": 12.2,
+"fin": 12.95
 },
 {
 "texto": "y",
-"inicio": 13.417,
-"fin": 13.537
+"inicio": 12.95,
+"fin": 13.07
 },
 {
 "texto": "diplomas",
-"inicio": 13.537,
-"fin": 14.077
+"inicio": 13.07,
+"fin": 13.61
 },
 {
 "texto": "de",
-"inicio": 14.077,
-"fin": 14.377
+"inicio": 13.61,
+"fin": 13.91
 },
 {
 "texto": "el",
-"inicio": 14.497,
-"fin": 14.617
+"inicio": 14.03,
+"fin": 14.15
 },
 {
 "texto": "Diplomado",
-"inicio": 14.617,
-"fin": 15.267
+"inicio": 14.15,
+"fin": 14.8
 },
 {
 "texto": "de",
-"inicio": 15.287,
-"fin": 15.407
+"inicio": 14.82,
+"fin": 14.94
 },
 {
 "texto": "Metodología",
-"inicio": 15.407,
-"fin": 16.037
+"inicio": 14.94,
+"fin": 15.57
 },
 {
 "texto": "BIM",
-"inicio": 16.037,
-"fin": 16.397
+"inicio": 15.57,
+"fin": 15.93
 },
 {
 "texto": "y",
-"inicio": 16.577,
-"fin": 16.697
+"inicio": 16.11,
+"fin": 16.23
 },
 {
 "texto": "de",
-"inicio": 16.697,
-"fin": 16.879
+"inicio": 16.23,
+"fin": 16.412
 },
 {
 "texto": "BIM",
-"inicio": 16.879,
-"fin": 17.061
+"inicio": 16.412,
+"fin": 16.595
 },
 {
 "texto": "con",
-"inicio": 17.061,
-"fin": 17.237
+"inicio": 16.595,
+"fin": 16.77
 },
 {
 "texto": "Inteligencia",
-"inicio": 17.237,
-"fin": 17.747
+"inicio": 16.77,
+"fin": 17.28
 },
 {
 "texto": "Artificial,",
-"inicio": 17.747,
-"fin": 18.377
+"inicio": 17.28,
+"fin": 17.91
 },
 {
 "texto": "Estos",
-"inicio": 18.713,
-"fin": 19.043
+"inicio": 18.247,
+"fin": 18.577
 },
 {
 "texto": "aprendizajes",
-"inicio": 19.043,
-"fin": 19.703
+"inicio": 18.577,
+"fin": 19.237
 },
 {
 "texto": "para",
-"inicio": 19.704,
-"fin": 19.943
+"inicio": 19.238,
+"fin": 19.477
 },
 {
 "texto": "nuestros",
-"inicio": 19.943,
-"fin": 20.363
+"inicio": 19.477,
+"fin": 19.897
 },
 {
 "texto": "funcionarios",
-"inicio": 20.363,
-"fin": 20.967
+"inicio": 19.897,
+"fin": 20.5
 },
 {
 "texto": "sirven",
-"inicio": 21.757,
-"fin": 22.147
+"inicio": 21.29,
+"fin": 21.68
 },
 {
 "texto": "mucho",
-"inicio": 22.147,
-"fin": 22.567
+"inicio": 21.68,
+"fin": 22.1
 },
 {
 "texto": "para",
-"inicio": 22.633,
-"fin": 23.113
+"inicio": 22.167,
+"fin": 22.647
 },
 {
 "texto": "la",
-"inicio": 23.233,
-"fin": 23.353
+"inicio": 22.767,
+"fin": 22.887
 },
 {
 "texto": "transformación",
-"inicio": 23.353,
-"fin": 23.953
+"inicio": 22.887,
+"fin": 23.487
 },
 {
 "texto": "digital",
-"inicio": 23.953,
-"fin": 24.283
+"inicio": 23.487,
+"fin": 23.817
 },
 {
 "texto": "que",
-"inicio": 24.283,
-"fin": 24.373
+"inicio": 23.817,
+"fin": 23.907
 },
 {
 "texto": "está",
-"inicio": 24.373,
-"fin": 24.523
+"inicio": 23.907,
+"fin": 24.057
 },
 {
 "texto": "viviendo",
-"inicio": 24.523,
-"fin": 24.793
+"inicio": 24.057,
+"fin": 24.327
 },
 {
 "texto": "el",
-"inicio": 24.793,
-"fin": 24.853
+"inicio": 24.327,
+"fin": 24.387
 },
 {
 "texto": "país,",
-"inicio": 24.853,
-"fin": 25.243
+"inicio": 24.387,
+"fin": 24.777
 },
 {
 "texto": "hoy",
-"inicio": 25.363,
-"fin": 25.543
+"inicio": 24.897,
+"fin": 25.077
 },
 {
 "texto": "en",
-"inicio": 25.543,
-"fin": 25.633
+"inicio": 25.077,
+"fin": 25.167
 },
 {
 "texto": "día",
-"inicio": 25.633,
-"fin": 25.903
+"inicio": 25.167,
+"fin": 25.437
 },
 {
 "texto": "la",
-"inicio": 25.933,
-"fin": 26.023
+"inicio": 25.467,
+"fin": 25.557
 },
 {
 "texto": "metodología",
-"inicio": 26.023,
-"fin": 26.593
+"inicio": 25.557,
+"fin": 26.127
 },
 {
 "texto": "BIM",
-"inicio": 26.593,
-"fin": 26.883
+"inicio": 26.127,
+"fin": 26.417
 },
 {
 "texto": "es",
-"inicio": 26.92,
-"fin": 27.07
+"inicio": 26.453,
+"fin": 26.603
 },
 {
 "texto": "pionera",
-"inicio": 27.07,
-"fin": 27.55
+"inicio": 26.603,
+"fin": 27.083
 },
 {
 "texto": "en",
-"inicio": 27.67,
-"fin": 27.82
+"inicio": 27.203,
+"fin": 27.353
 },
 {
 "texto": "los",
-"inicio": 27.82,
-"fin": 28.03
+"inicio": 27.353,
+"fin": 27.563
 },
 {
 "texto": "proyectos,",
-"inicio": 28.03,
-"fin": 28.66
+"inicio": 27.563,
+"fin": 28.193
 },
 {
 "texto": "en",
-"inicio": 28.66,
-"fin": 28.805
+"inicio": 28.193,
+"fin": 28.338
 },
 {
 "texto": "nuestro",
-"inicio": 28.805,
-"fin": 29.17
+"inicio": 28.338,
+"fin": 28.703
 },
 {
 "texto": "caso",
-"inicio": 29.17,
-"fin": 29.5
+"inicio": 28.703,
+"fin": 29.033
 },
 {
 "texto": "de",
-"inicio": 29.59,
-"fin": 29.77
+"inicio": 29.123,
+"fin": 29.303
 },
 {
 "texto": "infraestructura",
-"inicio": 29.77,
-"fin": 30.667
+"inicio": 29.303,
+"fin": 30.2
 },
 {
 "texto": "y",
-"inicio": 31.097,
-"fin": 31.217
+"inicio": 30.63,
+"fin": 30.75
 },
 {
 "texto": "por",
-"inicio": 31.217,
-"fin": 31.397
+"inicio": 30.75,
+"fin": 30.93
 },
 {
 "texto": "lo",
-"inicio": 31.397,
-"fin": 31.487
+"inicio": 30.93,
+"fin": 31.02
 },
 {
 "texto": "cual",
-"inicio": 31.487,
-"fin": 31.757
+"inicio": 31.02,
+"fin": 31.29
 },
 {
 "texto": "con",
-"inicio": 31.8,
-"fin": 32.0
+"inicio": 31.333,
+"fin": 31.533
 },
 {
 "texto": "el",
-"inicio": 32.0,
-"fin": 32.12
+"inicio": 31.533,
+"fin": 31.653
 },
 {
 "texto": "mandato",
-"inicio": 32.12,
-"fin": 32.66
+"inicio": 31.653,
+"fin": 32.193
 },
 {
 "texto": "todos",
-"inicio": 33.23,
-"fin": 33.667
+"inicio": 32.763,
+"fin": 33.2
 },
 {
 "texto": "tenemos",
-"inicio": 33.667,
-"fin": 34.027
+"inicio": 33.2,
+"fin": 33.56
 },
 {
 "texto": "subirnos",
-"inicio": 34.1,
-"fin": 34.51
+"inicio": 33.633,
+"fin": 34.043
 },
 {
 "texto": "a",
-"inicio": 34.51,
-"fin": 34.56
+"inicio": 34.043,
+"fin": 34.093
 },
 {
 "texto": "ese",
-"inicio": 34.54,
-"fin": 34.72
+"inicio": 34.074,
+"fin": 34.253
 },
 {
 "texto": "bus",
-"inicio": 34.72,
-"fin": 34.91
+"inicio": 34.253,
+"fin": 34.443
 },
 {
 "texto": "que",
-"inicio": 34.91,
-"fin": 35.02
+"inicio": 34.443,
+"fin": 34.553
 },
 {
 "texto": "es",
-"inicio": 35.033,
-"fin": 35.203
+"inicio": 34.567,
+"fin": 34.737
 },
 {
 "texto": "la",
-"inicio": 35.203,
-"fin": 35.323
+"inicio": 34.737,
+"fin": 34.857
 },
 {
 "texto": "metodología",
-"inicio": 35.323,
-"fin": 35.893
+"inicio": 34.857,
+"fin": 35.427
 },
 {
 "texto": "BIM",
-"inicio": 35.893,
-"fin": 36.133
+"inicio": 35.427,
+"fin": 35.667
 },
 {
 "texto": "y",
-"inicio": 36.217,
-"fin": 36.337
+"inicio": 35.75,
+"fin": 35.87
 },
 {
 "texto": "con",
-"inicio": 36.42,
-"fin": 36.6
+"inicio": 36.293,
+"fin": 36.473
 },
 {
 "texto": "estos",
-"inicio": 36.6,
-"fin": 37.2
+"inicio": 36.473,
+"fin": 36.743
 },
 {
 "texto": "cursos,",
-"inicio": 37.773,
-"fin": 38.221
+"inicio": 36.743,
+"fin": 37.191
 },
 {
 "texto": "estos",
-"inicio": 38.221,
-"fin": 38.283
+"inicio": 37.191,
+"fin": 37.253
 },
 {
 "texto": "diplomados,",
-"inicio": 38.283,
-"fin": 39.033
+"inicio": 37.253,
+"fin": 38.003
 },
 {
 "texto": "nuestros",
-"inicio": 39.127,
-"fin": 39.427
+"inicio": 38.127,
+"fin": 38.427
 },
 {
 "texto": "funcionarios",
-"inicio": 39.427,
-"fin": 39.967
+"inicio": 38.427,
+"fin": 38.967
 },
 {
 "texto": "van",
-"inicio": 39.967,
-"fin": 40.147
+"inicio": 38.967,
+"fin": 39.147
 },
 {
 "texto": "a",
-"inicio": 40.147,
-"fin": 40.197
+"inicio": 39.147,
+"fin": 39.197
 },
 {
 "texto": "poder,",
-"inicio": 40.177,
-"fin": 40.667
+"inicio": 39.177,
+"fin": 39.667
 },
 {
 "texto": "subir",
-"inicio": 40.667,
-"fin": 40.947
+"inicio": 39.667,
+"fin": 39.947
 },
 {
 "texto": "ese",
-"inicio": 40.947,
-"fin": 41.067
+"inicio": 39.947,
+"fin": 40.067
 },
 {
 "texto": "primer",
-"inicio": 41.067,
-"fin": 41.337
+"inicio": 40.067,
+"fin": 40.337
 },
 {
 "texto": "peldaño",
-"inicio": 41.337,
-"fin": 41.867
+"inicio": 40.337,
+"fin": 40.867
 },
 {
 "texto": "para",
-"inicio": 41.867,
-"fin": 42.247
+"inicio": 40.867,
+"fin": 41.247
 },
 {
 "texto": "empezar",
-"inicio": 42.337,
-"fin": 42.967
+"inicio": 41.337,
+"fin": 41.967
 },
 {
 "texto": "a",
-"inicio": 43.117,
-"fin": 43.417
+"inicio": 42.117,
+"fin": 42.417
 },
 {
 "texto": "avanzar",
-"inicio": 43.447,
-"fin": 43.897
+"inicio": 42.447,
+"fin": 42.897
 },
 {
 "texto": "Habilidades",
-"inicio": 44.028,
-"fin": 44.863
+"inicio": 43.028,
+"fin": 43.863
 },
 {
 "texto": "que",
-"inicio": 45.013,
-"fin": 45.133
+"inicio": 44.013,
+"fin": 44.133
 },
 {
 "texto": "nuestros",
-"inicio": 45.133,
-"fin": 45.463
+"inicio": 44.133,
+"fin": 44.463
 },
 {
 "texto": "funcionarios",
-"inicio": 45.463,
-"fin": 45.973
+"inicio": 44.463,
+"fin": 44.973
 },
 {
 "texto": "adquirieron",
-"inicio": 45.978,
-"fin": 46.483
+"inicio": 44.978,
+"fin": 45.483
 },
 {
 "texto": "con",
-"inicio": 46.483,
-"fin": 46.633
+"inicio": 45.483,
+"fin": 45.633
 },
 {
 "texto": "estos",
-"inicio": 46.634,
-"fin": 47.05
+"inicio": 45.634,
+"fin": 46.05
 },
 {
 "texto": "dos",
-"inicio": 47.059,
-"fin": 47.351
+"inicio": 46.059,
+"fin": 46.351
 },
 {
 "texto": "cursos.",
-"inicio": 47.353,
-"fin": 47.8
+"inicio": 46.353,
+"fin": 46.8
 },
 {
 "texto": "Primero,",
-"inicio": 48.48,
-"fin": 48.96
+"inicio": 47.48,
+"fin": 47.96
 },
 {
 "texto": "tenemos",
-"inicio": 49.153,
-"fin": 49.393
+"inicio": 48.153,
+"fin": 48.393
 },
 {
 "texto": "que",
-"inicio": 49.393,
-"fin": 49.633
+"inicio": 48.393,
+"fin": 48.633
 },
 {
 "texto": "entender",
-"inicio": 49.723,
-"fin": 50.293
+"inicio": 48.723,
+"fin": 49.293
 },
 {
 "texto": "la",
-"inicio": 50.293,
-"fin": 50.413
+"inicio": 49.293,
+"fin": 49.413
 },
 {
 "texto": "metodología",
-"inicio": 50.413,
-"fin": 51.013
+"inicio": 49.413,
+"fin": 50.013
 },
 {
 "texto": "BIM,",
-"inicio": 51.013,
-"fin": 51.3
+"inicio": 50.013,
+"fin": 50.3
 },
 {
 "texto": "cómo",
-"inicio": 51.3,
-"fin": 51.67
+"inicio": 50.3,
+"fin": 50.67
 },
 {
 "texto": "valga",
-"inicio": 51.82,
-"fin": 52.03
+"inicio": 50.82,
+"fin": 51.03
 },
 {
 "texto": "la",
-"inicio": 52.03,
-"fin": 52.12
+"inicio": 51.03,
+"fin": 51.12
 },
 {
 "texto": "redundancia",
-"inicio": 52.12,
-"fin": 52.6
+"inicio": 51.12,
+"fin": 51.6
 },
 {
 "texto": "una",
-"inicio": 52.6,
-"fin": 52.72
+"inicio": 51.6,
+"fin": 51.72
 },
 {
 "texto": "metodología",
-"inicio": 52.72,
-"fin": 53.433
+"inicio": 51.72,
+"fin": 52.433
 },
 {
 "texto": "que",
-"inicio": 53.433,
-"fin": 53.523
+"inicio": 52.433,
+"fin": 52.523
 },
 {
 "texto": "vuelve",
-"inicio": 53.523,
-"fin": 53.853
+"inicio": 52.523,
+"fin": 52.853
 },
 {
 "texto": "mucho",
-"inicio": 53.859,
-"fin": 54.153
+"inicio": 52.859,
+"fin": 53.153
 },
 {
 "texto": "más",
-"inicio": 54.183,
-"fin": 54.453
+"inicio": 53.183,
+"fin": 53.453
 },
 {
 "texto": "eficientes",
-"inicio": 54.453,
-"fin": 55.023
+"inicio": 53.453,
+"fin": 54.023
 },
 {
 "texto": "los",
-"inicio": 55.023,
-"fin": 55.203
+"inicio": 54.023,
+"fin": 54.203
 },
 {
 "texto": "procesos",
-"inicio": 55.203,
-"fin": 55.663
+"inicio": 54.203,
+"fin": 54.663
 },
 {
 "texto": "en",
-"inicio": 55.697,
-"fin": 55.937
+"inicio": 54.697,
+"fin": 54.937
 },
 {
 "texto": "la",
-"inicio": 55.997,
-"fin": 56.117
+"inicio": 54.997,
+"fin": 55.117
 },
 {
 "texto": "centralización,",
-"inicio": 56.124,
-"fin": 56.957
+"inicio": 55.124,
+"fin": 55.957
 },
 {
 "texto": "cómo",
-"inicio": 56.967,
-"fin": 57.297
+"inicio": 55.967,
+"fin": 56.297
 },
 {
 "texto": "va",
-"inicio": 57.297,
-"fin": 57.507
+"inicio": 56.297,
+"fin": 56.507
 },
 {
 "texto": "el",
-"inicio": 57.537,
-"fin": 57.657
+"inicio": 56.537,
+"fin": 56.657
 },
 {
 "texto": "flujo",
-"inicio": 57.657,
-"fin": 57.927
+"inicio": 56.657,
+"fin": 56.927
 },
 {
 "texto": "de",
-"inicio": 57.927,
-"fin": 57.987
+"inicio": 56.927,
+"fin": 56.987
 },
 {
 "texto": "trabajo",
-"inicio": 57.987,
-"fin": 58.377
+"inicio": 56.987,
+"fin": 57.377
 },
 {
 "texto": "y",
-"inicio": 58.377,
-"fin": 58.427
+"inicio": 57.377,
+"fin": 57.427
 },
 {
 "texto": "la",
-"inicio": 58.407,
-"fin": 58.497
+"inicio": 57.407,
+"fin": 57.497
 },
 {
 "texto": "centralización",
-"inicio": 58.504,
-"fin": 59.097
+"inicio": 57.504,
+"fin": 58.097
 },
 {
 "texto": "de",
-"inicio": 59.097,
-"fin": 59.217
+"inicio": 58.097,
+"fin": 58.217
 },
 {
 "texto": "la",
-"inicio": 59.218,
-"fin": 59.307
+"inicio": 58.218,
+"fin": 58.307
 },
 {
 "texto": "información",
-"inicio": 59.307,
-"fin": 59.649
+"inicio": 58.307,
+"fin": 58.649
 },
 {
 "texto": "en",
-"inicio": 59.649,
-"fin": 59.735
+"inicio": 58.649,
+"fin": 58.735
 },
 {
 "texto": "el",
-"inicio": 59.742,
-"fin": 59.854
+"inicio": 58.742,
+"fin": 58.854
 },
 {
 "texto": "CDE,",
-"inicio": 59.854,
-"fin": 60.126
+"inicio": 58.854,
+"fin": 59.126
 },
 {
 "texto": "que",
-"inicio": 60.507,
-"fin": 60.627
+"inicio": 59.507,
+"fin": 59.627
 },
 {
 "texto": "no",
-"inicio": 60.627,
-"fin": 60.717
+"inicio": 59.627,
+"fin": 59.717
 },
 {
 "texto": "importa",
-"inicio": 60.717,
-"fin": 61.197
+"inicio": 59.717,
+"fin": 60.197
 },
 {
 "texto": "no",
-"inicio": 61.29,
-"fin": 61.47
+"inicio": 60.29,
+"fin": 60.47
 },
 {
 "texto": "son",
-"inicio": 61.47,
-"fin": 61.8
+"inicio": 60.47,
+"fin": 60.8
 },
 {
 "texto": "arquitectos",
-"inicio": 61.8,
-"fin": 62.369
+"inicio": 60.8,
+"fin": 61.369
 },
 {
 "texto": "y",
-"inicio": 62.37,
-"fin": 62.43
+"inicio": 61.37,
+"fin": 61.43
 },
 {
 "texto": "no",
-"inicio": 62.431,
-"fin": 62.58
+"inicio": 61.431,
+"fin": 61.58
 },
 {
 "texto": "son",
-"inicio": 62.58,
-"fin": 62.699
+"inicio": 61.58,
+"fin": 61.699
 },
 {
 "texto": "ingenieros,",
-"inicio": 62.699,
-"fin": 63.27
+"inicio": 61.699,
+"fin": 62.27
 },
 {
 "texto": "nosotros",
-"inicio": 63.333,
-"fin": 63.824
+"inicio": 62.333,
+"fin": 62.824
 },
 {
 "texto": "como",
-"inicio": 63.824,
-"fin": 64.334
+"inicio": 62.824,
+"fin": 63.334
 },
 {
 "texto": "entidad",
-"inicio": 64.334,
-"fin": 64.753
+"inicio": 63.334,
+"fin": 63.753
 },
 {
 "texto": "vamos",
-"inicio": 64.753,
-"fin": 65.203
+"inicio": 63.753,
+"fin": 64.203
 },
 {
 "texto": "a",
-"inicio": 65.353,
-"fin": 65.473
+"inicio": 64.353,
+"fin": 64.473
 },
 {
 "texto": "manejar",
-"inicio": 65.473,
-"fin": 65.983
+"inicio": 64.473,
+"fin": 64.983
 },
 {
 "texto": "todos",
-"inicio": 65.983,
-"fin": 66.248
+"inicio": 64.983,
+"fin": 65.248
 },
 {
 "texto": "nuestros",
-"inicio": 66.283,
-"fin": 66.493
+"inicio": 65.283,
+"fin": 65.493
 },
 {
 "texto": "proyectos",
-"inicio": 66.493,
-"fin": 66.943
+"inicio": 65.493,
+"fin": 65.943
 },
 {
 "texto": "centralizados",
-"inicio": 66.943,
-"fin": 67.813
+"inicio": 65.943,
+"fin": 66.813
 },
 {
 "texto": "en",
-"inicio": 68.203,
-"fin": 68.353
+"inicio": 67.203,
+"fin": 67.353
 },
 {
 "texto": "un",
-"inicio": 68.353,
-"fin": 68.473
+"inicio": 67.353,
+"fin": 67.473
 },
 {
 "texto": "centro",
-"inicio": 68.473,
-"fin": 68.713
+"inicio": 67.473,
+"fin": 67.713
 },
 {
 "texto": "común",
-"inicio": 68.713,
-"fin": 68.923
+"inicio": 67.713,
+"fin": 67.923
 },
 {
 "texto": "de",
-"inicio": 68.923,
-"fin": 69.043
+"inicio": 67.923,
+"fin": 68.043
 },
 {
 "texto": "datos.",
-"inicio": 69.043,
-"fin": 69.403
+"inicio": 68.043,
+"fin": 68.403
 },
 {
 "texto": "Entonces,",
-"inicio": 69.493,
-"fin": 70.003
+"inicio": 68.493,
+"fin": 69.003
 },
 {
 "texto": "es",
-"inicio": 70.187,
-"fin": 70.337
+"inicio": 69.187,
+"fin": 69.337
 },
 {
 "texto": "importante",
-"inicio": 70.337,
-"fin": 70.907
+"inicio": 69.337,
+"fin": 69.907
 },
 {
 "texto": "que",
-"inicio": 70.907,
-"fin": 71.006
+"inicio": 69.907,
+"fin": 70.006
 },
 {
 "texto": "esas",
-"inicio": 71.468,
-"fin": 71.755
+"inicio": 70.468,
+"fin": 70.755
 },
 {
 "texto": "habilidades",
-"inicio": 72.27,
-"fin": 72.84
+"inicio": 71.27,
+"fin": 71.84
 },
 {
 "texto": "ya",
-"inicio": 72.84,
-"fin": 72.93
+"inicio": 71.84,
+"fin": 71.93
 },
 {
 "texto": "adquiridas",
-"inicio": 72.93,
-"fin": 73.5
+"inicio": 71.93,
+"fin": 72.5
 },
 {
 "texto": "a",
-"inicio": 73.5,
-"fin": 73.56
+"inicio": 72.5,
+"fin": 72.56
 },
 {
 "texto": "través",
-"inicio": 73.56,
-"fin": 73.89
+"inicio": 72.56,
+"fin": 72.89
 },
 {
 "texto": "de",
-"inicio": 73.89,
-"fin": 74.01
+"inicio": 72.89,
+"fin": 73.01
 },
 {
 "texto": "estos",
-"inicio": 74.01,
-"fin": 74.25
+"inicio": 73.01,
+"fin": 73.25
 },
 {
 "texto": "diplomados,",
-"inicio": 74.25,
-"fin": 74.58
+"inicio": 73.25,
+"fin": 73.58
 },
 {
 "texto": "pues",
-"inicio": 74.58,
-"fin": 74.8
+"inicio": 73.58,
+"fin": 73.8
 },
 {
 "texto": "se",
-"inicio": 74.92,
-"fin": 75.25
+"inicio": 73.92,
+"fin": 74.25
 },
 {
 "texto": "empiecen",
-"inicio": 75.25,
-"fin": 75.64
+"inicio": 74.25,
+"fin": 74.64
 },
 {
 "texto": "a",
-"inicio": 75.64,
-"fin": 75.726
+"inicio": 74.64,
+"fin": 74.726
 },
 {
 "texto": "aplicar",
-"inicio": 75.73,
-"fin": 76.24
+"inicio": 74.73,
+"fin": 75.24
 },
 {
 "texto": "en",
-"inicio": 76.51,
-"fin": 76.63
+"inicio": 75.51,
+"fin": 75.63
 },
 {
 "texto": "la",
-"inicio": 76.63,
-"fin": 76.75
+"inicio": 75.63,
+"fin": 75.75
 },
 {
 "texto": "gestión",
-"inicio": 76.75,
-"fin": 77.17
+"inicio": 75.75,
+"fin": 76.17
 },
 {
 "texto": "de",
-"inicio": 77.17,
-"fin": 77.253
+"inicio": 76.17,
+"fin": 76.253
 },
 {
 "texto": "información",
-"inicio": 77.283,
-"fin": 77.71
+"inicio": 76.283,
+"fin": 76.71
 },
 {
 "texto": "dentro",
-"inicio": 77.71,
-"fin": 77.957
+"inicio": 76.71,
+"fin": 76.957
 },
 {
 "texto": "de",
-"inicio": 77.957,
-"fin": 78.045
+"inicio": 76.957,
+"fin": 77.045
 },
 {
 "texto": "esos",
-"inicio": 78.109,
-"fin": 78.313
+"inicio": 77.109,
+"fin": 77.313
 },
 {
 "texto": "centros",
-"inicio": 78.313,
-"fin": 78.61
+"inicio": 77.313,
+"fin": 77.61
 },
 {
 "texto": "comunes",
-"inicio": 78.61,
-"fin": 78.85
+"inicio": 77.61,
+"fin": 77.85
 },
 {
 "texto": "de",
-"inicio": 78.85,
-"fin": 79.0
+"inicio": 77.85,
+"fin": 78.0
 },
 {
 "texto": "datos.",
-"inicio": 79.0,
-"fin": 79.267
+"inicio": 78.0,
+"fin": 78.267
 },
 {
 "texto": "También,",
-"inicio": 79.267,
-"fin": 79.747
+"inicio": 78.267,
+"fin": 78.747
 },
 {
 "texto": "habilidades",
-"inicio": 80.017,
-"fin": 80.677
+"inicio": 79.017,
+"fin": 79.677
 },
 {
 "texto": "que",
-"inicio": 80.677,
-"fin": 80.917
+"inicio": 79.677,
+"fin": 79.917
 },
 {
 "texto": "a",
-"inicio": 81.005,
-"fin": 81.055
+"inicio": 80.005,
+"fin": 80.055
 },
 {
 "texto": "través",
-"inicio": 81.053,
-"fin": 81.323
+"inicio": 80.053,
+"fin": 80.323
 },
 {
 "texto": "del",
-"inicio": 81.323,
-"fin": 81.563
+"inicio": 80.323,
+"fin": 80.563
 },
 {
 "texto": "otro",
-"inicio": 82.133,
-"fin": 82.313
+"inicio": 81.133,
+"fin": 81.313
 },
 {
 "texto": "curso",
-"inicio": 82.313,
-"fin": 82.583
+"inicio": 81.313,
+"fin": 81.583
 },
 {
 "texto": "que",
-"inicio": 82.583,
-"fin": 82.663
+"inicio": 81.583,
+"fin": 81.663
 },
 {
 "texto": "fue",
-"inicio": 82.663,
-"fin": 82.743
+"inicio": 81.663,
+"fin": 81.743
 },
 {
 "texto": "el",
-"inicio": 82.743,
-"fin": 82.823
+"inicio": 81.743,
+"fin": 81.823
 },
 {
 "texto": "de",
-"inicio": 82.823,
-"fin": 82.883
+"inicio": 81.823,
+"fin": 81.883
 },
 {
 "texto": "Inteligencia",
-"inicio": 82.883,
-"fin": 83.393
+"inicio": 81.883,
+"fin": 82.393
 },
 {
 "texto": "Artificial,",
-"inicio": 83.393,
-"fin": 83.993
+"inicio": 82.393,
+"fin": 82.993
 },
 {
 "texto": "obviamente",
-"inicio": 84.113,
-"fin": 84.533
+"inicio": 83.113,
+"fin": 83.533
 },
 {
 "texto": "conectado",
-"inicio": 84.533,
-"fin": 84.98
+"inicio": 83.533,
+"fin": 83.98
 },
 {
 "texto": "con",
-"inicio": 84.983,
-"fin": 85.098
+"inicio": 83.983,
+"fin": 84.098
 },
 {
 "texto": "la",
-"inicio": 85.098,
-"fin": 85.163
+"inicio": 84.098,
+"fin": 84.163
 },
 {
 "texto": "metodología",
-"inicio": 85.163,
-"fin": 85.703
+"inicio": 84.163,
+"fin": 84.703
 },
 {
 "texto": "BIM,",
-"inicio": 85.703,
-"fin": 85.933
+"inicio": 84.703,
+"fin": 84.933
 },
 {
 "texto": "entendemos",
-"inicio": 85.983,
-"fin": 86.583
+"inicio": 84.983,
+"fin": 85.583
 },
 {
 "texto": "que",
-"inicio": 86.583,
-"fin": 86.823
+"inicio": 85.583,
+"fin": 85.823
 },
 {
 "texto": "también",
-"inicio": 86.883,
-"fin": 87.183
+"inicio": 85.883,
+"fin": 86.183
 },
 {
 "texto": "la",
-"inicio": 87.213,
-"fin": 87.303
+"inicio": 86.213,
+"fin": 86.303
 },
 {
 "texto": "transformación",
-"inicio": 87.303,
-"fin": 87.903
+"inicio": 86.303,
+"fin": 86.903
 },
 {
 "texto": "digital",
-"inicio": 87.903,
-"fin": 88.323
+"inicio": 86.903,
+"fin": 87.323
 },
 {
 "texto": "que",
-"inicio": 88.323,
-"fin": 88.593
+"inicio": 87.323,
+"fin": 87.593
 },
 {
 "texto": "ha",
-"inicio": 88.623,
-"fin": 88.743
+"inicio": 87.623,
+"fin": 87.743
 },
 {
 "texto": "vivido",
-"inicio": 88.743,
-"fin": 89.043
+"inicio": 87.743,
+"fin": 88.043
 },
 {
 "texto": "el",
-"inicio": 89.043,
-"fin": 89.103
+"inicio": 88.043,
+"fin": 88.103
 },
 {
 "texto": "mundo,",
-"inicio": 89.103,
-"fin": 89.523
+"inicio": 88.103,
+"fin": 88.523
 },
 {
 "texto": "que",
-"inicio": 89.523,
-"fin": 89.746
+"inicio": 88.523,
+"fin": 88.746
 },
 {
 "texto": "no",
-"inicio": 89.746,
-"fin": 89.968
+"inicio": 88.746,
+"fin": 88.968
 },
 {
 "texto": "es",
-"inicio": 89.968,
-"fin": 90.052
+"inicio": 88.968,
+"fin": 89.052
 },
 {
 "texto": "solo",
-"inicio": 90.052,
-"fin": 90.243
+"inicio": 89.052,
+"fin": 89.243
 },
 {
 "texto": "el",
-"inicio": 90.243,
-"fin": 90.303
+"inicio": 89.243,
+"fin": 89.303
 },
 {
 "texto": "país",
-"inicio": 90.303,
-"fin": 90.632
+"inicio": 89.303,
+"fin": 89.632
 },
 {
 "texto": "sino",
-"inicio": 90.633,
-"fin": 90.772
+"inicio": 89.633,
+"fin": 89.772
 },
 {
 "texto": "el",
-"inicio": 90.772,
-"fin": 90.834
+"inicio": 89.772,
+"fin": 89.834
 },
 {
 "texto": "mundo,",
-"inicio": 90.834,
-"fin": 91.233
+"inicio": 89.834,
+"fin": 90.233
 },
 {
 "texto": "a",
-"inicio": 91.35,
-"fin": 91.44
+"inicio": 90.35,
+"fin": 90.44
 },
 {
 "texto": "través",
-"inicio": 91.44,
-"fin": 91.68
+"inicio": 90.44,
+"fin": 90.68
 },
 {
 "texto": "de",
-"inicio": 91.68,
-"fin": 91.74
+"inicio": 90.68,
+"fin": 90.74
 },
 {
 "texto": "la",
-"inicio": 91.74,
-"fin": 91.8
+"inicio": 90.74,
+"fin": 90.8
 },
 {
 "texto": "Inteligencia",
-"inicio": 91.8,
-"fin": 92.25
+"inicio": 90.8,
+"fin": 91.25
 },
 {
 "texto": "Artificial",
-"inicio": 92.25,
-"fin": 92.73
+"inicio": 91.25,
+"fin": 91.73
 },
 {
 "texto": "se",
-"inicio": 92.73,
-"fin": 92.82
+"inicio": 91.73,
+"fin": 91.82
 },
 {
 "texto": "han",
-"inicio": 92.82,
-"fin": 92.88
+"inicio": 91.82,
+"fin": 91.88
 },
 {
 "texto": "mejorado",
-"inicio": 92.88,
-"fin": 93.3
+"inicio": 91.88,
+"fin": 92.3
 },
 {
 "texto": "muchos",
-"inicio": 93.3,
-"fin": 93.538
+"inicio": 92.3,
+"fin": 92.538
 },
 {
 "texto": "procesos,",
-"inicio": 93.54,
-"fin": 93.96
+"inicio": 92.54,
+"fin": 92.96
 },
 {
 "texto": "que",
-"inicio": 93.96,
-"fin": 94.084
+"inicio": 92.96,
+"fin": 93.084
 },
 {
 "texto": "no",
-"inicio": 94.153,
-"fin": 94.333
+"inicio": 93.153,
+"fin": 93.333
 },
 {
 "texto": "es",
-"inicio": 94.333,
-"fin": 94.513
+"inicio": 93.333,
+"fin": 93.513
 },
 {
 "texto": "confiar",
-"inicio": 94.71,
-"fin": 95.07
+"inicio": 93.71,
+"fin": 94.07
 },
 {
 "texto": "totalmente",
-"inicio": 95.07,
-"fin": 95.55
+"inicio": 94.07,
+"fin": 94.55
 },
 {
 "texto": "en",
-"inicio": 95.55,
-"fin": 95.61
+"inicio": 94.55,
+"fin": 94.61
 },
 {
 "texto": "ella,",
-"inicio": 95.61,
-"fin": 95.79
+"inicio": 94.61,
+"fin": 94.79
 },
 {
 "texto": "pero",
-"inicio": 95.79,
-"fin": 96.0
+"inicio": 94.79,
+"fin": 95.0
 },
 {
 "texto": "sí",
-"inicio": 96.0,
-"fin": 96.177
+"inicio": 95.0,
+"fin": 95.177
 },
 {
 "texto": "usarla",
-"inicio": 96.191,
-"fin": 96.6
+"inicio": 95.191,
+"fin": 95.6
 },
 {
 "texto": "como",
-"inicio": 96.6,
-"fin": 96.81
+"inicio": 95.6,
+"fin": 95.81
 },
 {
 "texto": "herramienta",
-"inicio": 96.81,
-"fin": 97.14
+"inicio": 95.81,
+"fin": 96.14
 },
 {
 "texto": "y",
-"inicio": 97.14,
-"fin": 97.2
+"inicio": 96.14,
+"fin": 96.2
 },
 {
 "texto": "apoyo",
-"inicio": 97.2,
-"fin": 97.567
+"inicio": 96.2,
+"fin": 96.567
 },
 {
 "texto": "para",
-"inicio": 97.567,
-"fin": 98.007
+"inicio": 96.567,
+"fin": 97.007
 },
 {
 "texto": "gestionar",
-"inicio": 98.127,
-"fin": 98.757
+"inicio": 97.127,
+"fin": 97.757
 },
 {
 "texto": "eficientemente",
-"inicio": 99.177,
-"fin": 99.987
+"inicio": 98.177,
+"fin": 98.987
 },
 {
 "texto": "todos",
-"inicio": 99.987,
-"fin": 100.257
+"inicio": 98.987,
+"fin": 99.257
 },
 {
 "texto": "nuestros",
-"inicio": 100.257,
-"fin": 100.587
+"inicio": 99.257,
+"fin": 99.587
 },
 {
 "texto": "procesos",
-"inicio": 100.587,
-"fin": 101.067
+"inicio": 99.587,
+"fin": 100.067
 },
 {
 "texto": "unidos",
-"inicio": 101.087,
-"fin": 101.477
+"inicio": 100.087,
+"fin": 100.477
 },
 {
 "texto": "y",
-"inicio": 101.477,
-"fin": 101.527
+"inicio": 100.477,
+"fin": 100.527
 },
 {
 "texto": "articulados",
-"inicio": 101.507,
-"fin": 102.017
+"inicio": 100.507,
+"fin": 101.017
 },
 {
 "texto": "con",
-"inicio": 102.047,
-"fin": 102.1
+"inicio": 101.047,
+"fin": 101.1
 },
 {
 "texto": "la",
-"inicio": 102.1,
-"fin": 102.167
+"inicio": 101.1,
+"fin": 101.167
 },
 {
 "texto": "metodología",
-"inicio": 102.167,
-"fin": 102.677
+"inicio": 101.167,
+"fin": 101.677
 },
 {
 "texto": "BIM.",
-"inicio": 102.677,
-"fin": 102.887
+"inicio": 101.677,
+"fin": 101.887
 },
 {
 "texto": "En",
-"inicio": 102.9,
-"fin": 102.95
+"inicio": 101.9,
+"fin": 101.95
 },
 {
 "texto": "cuanto",
-"inicio": 102.94,
-"fin": 103.21
+"inicio": 101.94,
+"fin": 102.21
 },
 {
 "texto": "al",
-"inicio": 103.21,
-"fin": 103.27
+"inicio": 102.21,
+"fin": 102.27
 },
 {
 "texto": "proceso,",
-"inicio": 103.27,
-"fin": 103.96
+"inicio": 102.27,
+"fin": 102.96
 },
 {
 "texto": "estuvimos",
-"inicio": 104.8,
-"fin": 105.19
+"inicio": 103.8,
+"fin": 104.19
 },
 {
 "texto": "en",
-"inicio": 105.19,
-"fin": 105.28
+"inicio": 104.19,
+"fin": 104.28
 },
 {
 "texto": "el",
-"inicio": 105.28,
-"fin": 105.37
+"inicio": 104.28,
+"fin": 104.37
 },
 {
 "texto": "instituto",
-"inicio": 105.37,
-"fin": 105.76
+"inicio": 104.37,
+"fin": 104.76
 },
 {
 "texto": "muy",
-"inicio": 105.76,
-"fin": 105.88
+"inicio": 104.76,
+"fin": 104.88
 },
 {
 "texto": "contentos",
-"inicio": 105.88,
-"fin": 106.33
+"inicio": 104.88,
+"fin": 105.33
 },
 {
 "texto": "con",
-"inicio": 106.33,
-"fin": 106.48
+"inicio": 105.33,
+"fin": 105.48
 },
 {
 "texto": "todo",
-"inicio": 106.48,
-"fin": 106.596
+"inicio": 105.48,
+"fin": 105.596
 },
 {
 "texto": "el",
-"inicio": 106.596,
-"fin": 106.654
+"inicio": 105.596,
+"fin": 105.654
 },
 {
 "texto": "acompañamiento",
-"inicio": 106.657,
-"fin": 107.29
+"inicio": 105.657,
+"fin": 106.29
 },
 {
 "texto": "que",
-"inicio": 107.29,
-"fin": 107.38
+"inicio": 106.29,
+"fin": 106.38
 },
 {
 "texto": "recibimos",
-"inicio": 107.38,
-"fin": 107.8
+"inicio": 106.38,
+"fin": 106.8
 },
 {
 "texto": "por",
-"inicio": 107.8,
-"fin": 107.98
+"inicio": 106.8,
+"fin": 106.98
 },
 {
 "texto": "parte",
-"inicio": 107.98,
-"fin": 108.34
+"inicio": 106.98,
+"fin": 107.34
 },
 {
 "texto": "de",
-"inicio": 108.34,
-"fin": 108.46
+"inicio": 107.34,
+"fin": 107.46
 },
 {
 "texto": "Ascend,",
-"inicio": 108.46,
-"fin": 108.82
+"inicio": 107.46,
+"fin": 107.82
 },
 {
 "texto": "Sara",
-"inicio": 109.133,
-"fin": 109.463
+"inicio": 108.133,
+"fin": 108.463
 },
 {
 "texto": "principalmente",
-"inicio": 109.463,
-"fin": 110.213
+"inicio": 108.463,
+"fin": 109.213
 },
 {
 "texto": "que",
-"inicio": 110.213,
-"fin": 110.303
+"inicio": 109.213,
+"fin": 109.303
 },
 {
 "texto": "era",
-"inicio": 110.303,
-"fin": 110.423
+"inicio": 109.303,
+"fin": 109.423
 },
 {
 "texto": "nuestro",
-"inicio": 110.424,
-"fin": 110.753
+"inicio": 109.424,
+"fin": 109.753
 },
 {
 "texto": "primer",
-"inicio": 110.753,
-"fin": 111.053
+"inicio": 109.753,
+"fin": 110.053
 },
 {
 "texto": "contacto",
-"inicio": 111.053,
-"fin": 111.743
+"inicio": 110.053,
+"fin": 110.743
 },
 {
 "texto": "para",
-"inicio": 111.767,
-"fin": 111.947
+"inicio": 110.767,
+"fin": 110.947
 },
 {
 "texto": "poder",
-"inicio": 111.947,
-"fin": 112.217
+"inicio": 110.947,
+"fin": 111.217
 },
 {
 "texto": "atender",
-"inicio": 112.217,
-"fin": 112.937
+"inicio": 111.217,
+"fin": 111.937
 },
 {
 "texto": "todas",
-"inicio": 112.937,
-"fin": 113.297
+"inicio": 111.937,
+"fin": 112.297
 },
 {
 "texto": "las",
-"inicio": 113.297,
-"fin": 113.597
+"inicio": 112.297,
+"fin": 112.597
 },
 {
 "texto": "inquietudes,",
-"inicio": 113.597,
-"fin": 114.434
+"inicio": 112.597,
+"fin": 113.434
 },
 {
 "texto": "las",
-"inicio": 114.436,
-"fin": 114.556
+"inicio": 113.436,
+"fin": 113.556
 },
 {
 "texto": "necesidades",
-"inicio": 114.556,
-"fin": 115.127
+"inicio": 113.556,
+"fin": 114.127
 },
 {
 "texto": "de",
-"inicio": 115.127,
-"fin": 115.217
+"inicio": 114.127,
+"fin": 114.217
 },
 {
 "texto": "nuestros",
-"inicio": 115.217,
-"fin": 115.547
+"inicio": 114.217,
+"fin": 114.547
 },
 {
 "texto": "funcionarios,",
-"inicio": 115.547,
-"fin": 116.4
+"inicio": 114.547,
+"fin": 115.4
 },
 {
 "texto": "poder",
-"inicio": 116.4,
-"fin": 116.72
+"inicio": 115.4,
+"fin": 115.72
 },
 {
 "texto": "responder",
-"inicio": 116.72,
-"fin": 117.2
+"inicio": 115.72,
+"fin": 116.2
 },
 {
 "texto": "en",
-"inicio": 117.2,
-"fin": 117.29
+"inicio": 116.2,
+"fin": 116.29
 },
 {
 "texto": "el",
-"inicio": 117.29,
-"fin": 117.38
+"inicio": 116.29,
+"fin": 116.38
 },
 {
 "texto": "menor",
-"inicio": 117.38,
-"fin": 117.65
+"inicio": 116.38,
+"fin": 116.65
 },
 {
 "texto": "tiempo",
-"inicio": 117.65,
-"fin": 117.95
+"inicio": 116.65,
+"fin": 116.95
 },
 {
 "texto": "posible",
-"inicio": 117.95,
-"fin": 118.73
+"inicio": 116.95,
+"fin": 117.73
 },
 {
 "texto": "lo",
-"inicio": 119.223,
-"fin": 119.343
+"inicio": 118.223,
+"fin": 118.343
 },
 {
 "texto": "que",
-"inicio": 119.343,
-"fin": 119.493
+"inicio": 118.343,
+"fin": 118.493
 },
 {
 "texto": "necesitaran",
-"inicio": 119.493,
-"fin": 120.267
+"inicio": 118.493,
+"fin": 119.267
 },
 {
 "texto": "para",
-"inicio": 120.267,
-"fin": 120.497
+"inicio": 119.267,
+"fin": 119.497
 },
 {
 "texto": "poder",
-"inicio": 120.497,
-"fin": 120.827
+"inicio": 119.497,
+"fin": 119.827
 },
 {
 "texto": "avanzar",
-"inicio": 120.827,
-"fin": 121.337
+"inicio": 119.827,
+"fin": 120.337
 },
 {
 "texto": "en",
-"inicio": 121.337,
-"fin": 121.457
+"inicio": 120.337,
+"fin": 120.457
 },
 {
 "texto": "los",
-"inicio": 121.457,
-"fin": 121.607
+"inicio": 120.457,
+"fin": 120.607
 },
 {
 "texto": "cursos,",
-"inicio": 121.607,
-"fin": 122.177
+"inicio": 120.607,
+"fin": 121.177
 },
 {
 "texto": "en",
-"inicio": 122.179,
-"fin": 122.297
+"inicio": 121.179,
+"fin": 121.297
 },
 {
 "texto": "las",
-"inicio": 122.297,
-"fin": 122.447
+"inicio": 121.297,
+"fin": 121.447
 },
 {
 "texto": "plataformas,",
-"inicio": 122.447,
-"fin": 123.287
+"inicio": 121.447,
+"fin": 122.287
 },
 {
 "texto": "en",
-"inicio": 123.287,
-"fin": 123.377
+"inicio": 122.287,
+"fin": 122.377
 },
 {
 "texto": "el",
-"inicio": 123.377,
-"fin": 123.467
+"inicio": 122.377,
+"fin": 122.467
 },
 {
 "texto": "desarrollo",
-"inicio": 123.467,
-"fin": 123.977
+"inicio": 122.467,
+"fin": 122.977
 },
 {
 "texto": "como",
-"inicio": 123.977,
-"fin": 124.187
+"inicio": 122.977,
+"fin": 123.187
 },
 {
 "texto": "tal",
-"inicio": 124.187,
-"fin": 124.427
+"inicio": 123.187,
+"fin": 123.427
 },
 {
 "texto": "de",
-"inicio": 124.427,
-"fin": 124.633
+"inicio": 123.427,
+"fin": 123.633
 },
 {
 "texto": "los",
-"inicio": 124.773,
-"fin": 124.893
+"inicio": 123.773,
+"fin": 123.893
 },
 {
 "texto": "cursos",
-"inicio": 124.893,
-"fin": 125.193
+"inicio": 123.893,
+"fin": 124.193
 },
 {
 "texto": "que",
-"inicio": 125.193,
-"fin": 125.313
+"inicio": 124.193,
+"fin": 124.313
 },
 {
 "texto": "realizamos",
-"inicio": 125.313,
-"fin": 125.823
+"inicio": 124.313,
+"fin": 124.823
 },
 {
 "texto": "en",
-"inicio": 125.823,
-"fin": 125.883
+"inicio": 124.823,
+"fin": 124.883
 },
 {
 "texto": "la",
-"inicio": 125.883,
-"fin": 125.973
+"inicio": 124.883,
+"fin": 124.973
 },
 {
 "texto": "entidad.",
-"inicio": 125.973,
-"fin": 126.3
+"inicio": 124.973,
+"fin": 125.3
 },
 {
 "texto": "Y",
-"inicio": 126.393,
-"fin": 126.489
+"inicio": 125.393,
+"fin": 125.489
 },
 {
 "texto": "hoy",
-"inicio": 126.489,
-"fin": 126.6
+"inicio": 125.489,
+"fin": 125.6
 },
 {
 "texto": "estamos",
-"inicio": 126.602,
-"fin": 126.99
+"inicio": 125.602,
+"fin": 125.99
 },
 {
 "texto": "aquí,",
-"inicio": 126.99,
-"fin": 127.53
+"inicio": 125.99,
+"fin": 126.53
 },
 {
 "texto": "en",
-"inicio": 127.65,
-"fin": 127.77
+"inicio": 126.65,
+"fin": 126.77
 },
 {
 "texto": "nuestro",
-"inicio": 127.77,
-"fin": 128.16
+"inicio": 126.77,
+"fin": 127.16
 },
 {
 "texto": "día",
-"inicio": 128.16,
-"fin": 128.4
+"inicio": 127.16,
+"fin": 127.4
 },
 {
 "texto": "de",
-"inicio": 128.401,
-"fin": 128.49
+"inicio": 127.401,
+"fin": 127.49
 },
 {
 "texto": "clausura,",
-"inicio": 128.49,
-"fin": 129.15
+"inicio": 127.49,
+"fin": 128.15
 },
 {
 "texto": "donde",
-"inicio": 129.207,
-"fin": 129.387
+"inicio": 128.207,
+"fin": 128.387
 },
 {
 "texto": "logramos",
-"inicio": 129.387,
-"fin": 130.197
+"inicio": 128.387,
+"fin": 129.197
 },
 {
 "texto": "la",
-"inicio": 130.677,
-"fin": 130.797
+"inicio": 129.677,
+"fin": 129.797
 },
 {
 "texto": "participación",
-"inicio": 130.797,
-"fin": 131.487
+"inicio": 129.797,
+"fin": 130.487
 },
 {
 "texto": "de",
-"inicio": 131.487,
-"fin": 131.547
+"inicio": 130.487,
+"fin": 130.547
 },
 {
 "texto": "los",
-"inicio": 131.547,
-"fin": 131.697
+"inicio": 130.547,
+"fin": 130.697
 },
 {
 "texto": "funcionarios",
-"inicio": 131.697,
-"fin": 132.367
+"inicio": 130.697,
+"fin": 131.367
 },
 {
 "texto": "que",
-"inicio": 132.387,
-"fin": 132.446
+"inicio": 131.387,
+"fin": 131.446
 },
 {
 "texto": "asistieron",
-"inicio": 132.446,
-"fin": 132.927
+"inicio": 131.446,
+"fin": 131.927
 },
 {
 "texto": "a",
-"inicio": 132.927,
-"fin": 133.017
+"inicio": 131.927,
+"fin": 132.017
 },
 {
 "texto": "cada",
-"inicio": 133.017,
-"fin": 133.287
+"inicio": 132.017,
+"fin": 132.287
 },
 {
 "texto": "uno",
-"inicio": 133.287,
-"fin": 133.467
+"inicio": 132.287,
+"fin": 132.467
 },
 {
 "texto": "de",
-"inicio": 133.467,
-"fin": 133.527
+"inicio": 132.467,
+"fin": 132.527
 },
 {
 "texto": "los",
-"inicio": 133.527,
-"fin": 133.707
+"inicio": 132.527,
+"fin": 132.707
 },
 {
 "texto": "cursos,",
-"inicio": 133.707,
-"fin": 134.457
+"inicio": 132.707,
+"fin": 133.457
 },
 {
 "texto": "recibieron",
-"inicio": 134.57,
-"fin": 135.11
+"inicio": 133.57,
+"fin": 134.11
 },
 {
 "texto": "su",
-"inicio": 135.11,
-"fin": 135.26
+"inicio": 134.11,
+"fin": 134.26
 },
 {
 "texto": "diploma,",
-"inicio": 135.26,
-"fin": 135.86
+"inicio": 134.26,
+"fin": 134.86
 },
 {
 "texto": "estuvimos",
-"inicio": 135.86,
-"fin": 136.19
+"inicio": 134.86,
+"fin": 135.19
 },
 {
 "texto": "acompañados",
-"inicio": 136.19,
-"fin": 136.79
+"inicio": 135.19,
+"fin": 135.79
 },
 {
 "texto": "también",
-"inicio": 136.79,
-"fin": 137.121
+"inicio": 135.79,
+"fin": 136.121
 },
 {
 "texto": "de",
-"inicio": 137.121,
-"fin": 137.18
+"inicio": 136.121,
+"fin": 136.18
 },
 {
 "texto": "nuestro",
-"inicio": 137.184,
-"fin": 137.509
+"inicio": 136.184,
+"fin": 136.509
 },
 {
 "texto": "Subdirector",
-"inicio": 137.572,
-"fin": 138.02
+"inicio": 136.572,
+"fin": 137.02
 },
 {
 "texto": "Técnico",
-"inicio": 138.02,
-"fin": 138.38
+"inicio": 137.02,
+"fin": 137.38
 },
 {
 "texto": "de",
-"inicio": 138.38,
-"fin": 138.44
+"inicio": 137.38,
+"fin": 137.44
 },
 {
 "texto": "Recursos",
-"inicio": 138.44,
-"fin": 138.86
+"inicio": 137.44,
+"fin": 137.86
 },
 {
 "texto": "Humanos,",
-"inicio": 138.86,
-"fin": 139.26
+"inicio": 137.86,
+"fin": 138.26
 },
 {
 "texto": "Rodríguez,",
-"inicio": 139.477,
-"fin": 140.167
+"inicio": 138.477,
+"fin": 139.167
 },
 {
 "texto": "y",
-"inicio": 140.207,
-"fin": 140.327
+"inicio": 139.207,
+"fin": 139.327
 },
 {
 "texto": "de",
-"inicio": 140.327,
-"fin": 140.447
+"inicio": 139.327,
+"fin": 139.447
 },
 {
 "texto": "todo",
-"inicio": 140.447,
-"fin": 140.687
+"inicio": 139.447,
+"fin": 139.687
 },
 {
 "texto": "el",
-"inicio": 140.687,
-"fin": 140.747
+"inicio": 139.687,
+"fin": 139.747
 },
 {
 "texto": "equipo",
-"inicio": 140.747,
-"fin": 141.107
+"inicio": 139.747,
+"fin": 140.107
 },
 {
 "texto": "de",
-"inicio": 141.107,
-"fin": 141.257
+"inicio": 140.107,
+"fin": 140.257
 },
 {
 "texto": "Ascend",
-"inicio": 141.257,
-"fin": 141.737
+"inicio": 140.257,
+"fin": 140.737
 },
 {
 "texto": "que",
-"inicio": 142.007,
-"fin": 142.127
+"inicio": 141.007,
+"fin": 141.127
 },
 {
 "texto": "nos",
-"inicio": 142.127,
-"fin": 142.307
+"inicio": 141.127,
+"fin": 141.307
 },
 {
 "texto": "acompañó",
-"inicio": 142.307,
-"fin": 142.847
+"inicio": 141.307,
+"fin": 141.847
 },
 {
 "texto": "durante",
-"inicio": 142.847,
-"fin": 143.177
+"inicio": 141.847,
+"fin": 142.177
 },
 {
 "texto": "todo",
-"inicio": 143.177,
-"fin": 143.357
+"inicio": 142.177,
+"fin": 142.357
 },
 {
 "texto": "el",
-"inicio": 143.357,
-"fin": 143.447
+"inicio": 142.357,
+"fin": 142.447
 },
 {
 "texto": "proceso.",
-"inicio": 143.447,
-"fin": 143.957
+"inicio": 142.447,
+"fin": 142.957
 },
 {
 "texto": "Todo",
-"inicio": 144.717,
-"fin": 144.987
+"inicio": 143.717,
+"fin": 143.987
 },
 {
 "texto": "salió",
-"inicio": 144.987,
-"fin": 145.227
+"inicio": 143.987,
+"fin": 144.227
 },
 {
 "texto": "muy",
-"inicio": 145.227,
-"fin": 145.377
+"inicio": 144.227,
+"fin": 144.377
 },
 {
 "texto": "bien",
-"inicio": 145.377,
-"fin": 145.767
+"inicio": 144.377,
+"fin": 144.767
 },
 {
 "texto": "y",
-"inicio": 145.767,
-"fin": 146.157
+"inicio": 144.767,
+"fin": 145.157
 },
 {
 "texto": "la",
-"inicio": 146.187,
-"fin": 146.367
+"inicio": 145.187,
+"fin": 145.367
 },
 {
 "texto": "gente",
-"inicio": 146.367,
-"fin": 146.577
+"inicio": 145.367,
+"fin": 145.577
 },
 {
 "texto": "se",
-"inicio": 146.577,
-"fin": 146.697
+"inicio": 145.577,
+"fin": 145.697
 },
 {
 "texto": "fue",
-"inicio": 146.697,
-"fin": 146.847
+"inicio": 145.697,
+"fin": 145.847
 },
 {
 "texto": "muy",
-"inicio": 146.847,
-"fin": 147.087
+"inicio": 145.847,
+"fin": 146.087
 },
 {
 "texto": "contenta.",
-"inicio": 147.087,
-"fin": 147.657
+"inicio": 146.087,
+"fin": 146.657
 },
 {
 "texto": "También",
-"inicio": 147.82,
-"fin": 148.091
+"inicio": 146.82,
+"fin": 147.091
 },
 {
 "texto": "felicitar",
-"inicio": 148.163,
-"fin": 148.733
+"inicio": 147.163,
+"fin": 147.733
 },
 {
 "texto": "a",
-"inicio": 148.823,
-"fin": 148.913
+"inicio": 147.823,
+"fin": 147.913
 },
 {
 "texto": "todos",
-"inicio": 148.913,
-"fin": 149.363
+"inicio": 147.913,
+"fin": 148.363
 },
 {
 "texto": "estos",
-"inicio": 149.423,
-"fin": 149.753
+"inicio": 148.423,
+"fin": 148.753
 },
 {
 "texto": "funcionarios",
-"inicio": 149.753,
-"fin": 150.323
+"inicio": 148.753,
+"fin": 149.323
 },
 {
 "texto": "que",
-"inicio": 150.323,
-"fin": 150.473
+"inicio": 149.323,
+"fin": 149.473
 },
 {
 "texto": "lograron",
-"inicio": 150.473,
-"fin": 151.103
+"inicio": 149.473,
+"fin": 150.103
 },
 {
 "texto": "eficientemente",
-"inicio": 151.913,
-"fin": 152.544
+"inicio": 150.913,
+"fin": 151.544
 },
 {
 "texto": "culminar",
-"inicio": 152.62,
-"fin": 153.19
+"inicio": 151.62,
+"fin": 152.19
 },
 {
 "texto": "el",
-"inicio": 153.25,
-"fin": 153.37
+"inicio": 152.25,
+"fin": 152.37
 },
 {
 "texto": "curso",
-"inicio": 153.37,
-"fin": 153.79
+"inicio": 152.37,
+"fin": 152.79
 },
 {
 "texto": "con",
-"inicio": 153.867,
-"fin": 154.077
+"inicio": 152.867,
+"fin": 153.077
 },
 {
 "texto": "sus",
-"inicio": 154.077,
-"fin": 154.527
+"inicio": 153.077,
+"fin": 153.527
 },
 {
 "texto": "certificados",
-"inicio": 154.587,
-"fin": 155.487
+"inicio": 153.587,
+"fin": 154.487
 },
 {
 "texto": "y",
-"inicio": 155.52,
-"fin": 155.94
+"inicio": 154.52,
+"fin": 154.94
 },
 {
 "texto": "nosotros",
-"inicio": 156.32,
-"fin": 156.8
+"inicio": 155.32,
+"fin": 155.8
 },
 {
 "texto": "como",
-"inicio": 156.852,
-"fin": 156.973
+"inicio": 155.852,
+"fin": 155.973
 },
 {
 "texto": "entidad",
-"inicio": 156.975,
-"fin": 157.363
+"inicio": 155.975,
+"fin": 156.363
 },
 {
 "texto": "vamos",
-"inicio": 157.363,
-"fin": 157.633
+"inicio": 156.363,
+"fin": 156.633
 },
 {
 "texto": "a",
-"inicio": 157.633,
-"fin": 157.693
+"inicio": 156.633,
+"fin": 156.693
 },
 {
 "texto": "seguir",
-"inicio": 157.693,
-"fin": 158.143
+"inicio": 156.693,
+"fin": 157.143
 },
 {
 "texto": "impulsando",
-"inicio": 158.773,
-"fin": 159.553
+"inicio": 157.773,
+"fin": 158.553
 },
 {
 "texto": "al",
-"inicio": 160.2,
-"fin": 160.35
+"inicio": 159.2,
+"fin": 159.35
 },
 {
 "texto": "distrito",
-"inicio": 160.35,
-"fin": 160.92
+"inicio": 159.35,
+"fin": 159.92
 },
 {
 "texto": "y",
-"inicio": 160.963,
-"fin": 161.173
+"inicio": 159.963,
+"fin": 160.173
 },
 {
 "texto": "también",
-"inicio": 161.267,
-"fin": 161.767
+"inicio": 160.267,
+"fin": 160.767
 },
 {
 "texto": "de",
-"inicio": 161.887,
-"fin": 162.097
+"inicio": 160.887,
+"fin": 161.097
 },
 {
 "texto": "mano",
-"inicio": 162.097,
-"fin": 162.367
+"inicio": 161.097,
+"fin": 161.367
 },
 {
 "texto": "al",
-"inicio": 162.859,
-"fin": 163.013
+"inicio": 161.859,
+"fin": 162.013
 },
 {
 "texto": "país",
-"inicio": 163.073,
-"fin": 163.537
+"inicio": 162.073,
+"fin": 162.537
 },
 {
 "texto": "en",
-"inicio": 163.567,
-"fin": 163.627
+"inicio": 162.567,
+"fin": 162.627
 },
 {
 "texto": "esta",
-"inicio": 163.627,
-"fin": 163.837
+"inicio": 162.627,
+"fin": 162.837
 },
 {
 "texto": "metodología",
-"inicio": 163.837,
-"fin": 164.437
+"inicio": 162.837,
+"fin": 163.437
 },
 {
 "texto": "BIM",
-"inicio": 164.437,
-"fin": 164.707
+"inicio": 163.437,
+"fin": 163.707
 },
 {
 "texto": "que",
-"inicio": 164.767,
-"fin": 165.097
+"inicio": 163.767,
+"fin": 164.097
 },
 {
 "texto": "como",
-"inicio": 165.1,
-"fin": 165.34
+"inicio": 164.1,
+"fin": 164.34
 },
 {
 "texto": "dije",
-"inicio": 165.34,
-"fin": 165.636
+"inicio": 164.34,
+"fin": 164.636
 },
 {
 "texto": "día",
-"inicio": 165.636,
-"fin": 165.932
+"inicio": 164.636,
+"fin": 164.932
 },
 {
 "texto": "a",
-"inicio": 165.932,
-"fin": 166.227
+"inicio": 164.932,
+"fin": 165.227
 },
 {
 "texto": "día",
-"inicio": 166.227,
-"fin": 166.523
+"inicio": 165.227,
+"fin": 165.523
 },
 {
 "texto": "va",
-"inicio": 166.523,
-"fin": 166.654
+"inicio": 165.523,
+"fin": 165.654
 },
 {
 "texto": "evolucionando",
-"inicio": 166.96,
-"fin": 167.5
+"inicio": 165.96,
+"fin": 166.5
 },
 {
 "texto": "mucho",
-"inicio": 167.5,
-"fin": 167.71
+"inicio": 166.5,
+"fin": 166.71
 },
 {
 "texto": "más",
-"inicio": 167.71,
-"fin": 167.92
+"inicio": 166.71,
+"fin": 166.92
 }
 ]
 }
