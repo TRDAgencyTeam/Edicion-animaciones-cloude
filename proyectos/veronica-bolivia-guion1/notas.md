@@ -19,3 +19,9 @@ Gancho (E1): el teléfono del empresario con sus fotos de Miami y la videollamad
 «Tu departamento en Miami: vacaciones con tu familia y renta el resto del año» (no promete «se paga solo»).
 Probado y descartado: fotos de Miami ilustradas a mano (se veían pobres al lado de los renders) y una mano sujetando el
 teléfono (tapaba la columna de botones y quedaba tosca).
+
+## Voz (bloqueada)
+Alex aprobó estilo y voces (Renata + Mayk). La conversación se hace en una sola toma con text-to-dialogue (eleven_v3),
+una línea de guion.txt por turno, alternando empresario / Verónica; luego `voz.mjs --toma` para alinear.
+ElevenLabs sin créditos: plan Starter, quedan 5 de 30.000; la toma completa pide unos 650. Se renuevan en unos 8 días
+(después de la entrega del jueves 17). mp3_44100_192 no está en Starter: usar 128.
