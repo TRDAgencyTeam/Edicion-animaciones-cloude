@@ -137,5 +137,536 @@
   "db": -16,
   "por": "la cámara gira hacia el otro lado",
   "semitonos": 2
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "En",
+   "mas": -0.2,
+   "vez": 2
+  },
+  "parte": "pico",
+  "db": -10,
+  "por": "latigazo con desenfoque del gancho al cuerpo",
+  "semitonos": -3
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "Colombia",
+   "mas": -0.05
+  },
+  "parte": "ataque",
+  "db": -17,
+  "por": "la bandera se despliega"
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "portafolio",
+   "mas": -0.05
+  },
+  "parte": "pico",
+  "db": -16,
+  "por": "la cámara sube a «portafolio conservador»",
+  "semitonos": 3
+ },
+ {
+  "sonido": "escribir",
+  "en": {
+   "palabra": "puedes",
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -16,
+  "por": "se dibuja la gráfica",
+  "dura": 0.9
+ },
+ {
+  "sonido": "impacto",
+  "en": {
+   "palabra": "nueve",
+   "mas": -0.1
+  },
+  "parte": "ataque",
+  "db": -8,
+  "por": "se estampa el 9%",
+  "dura": 1.0
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "anual",
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -13,
+  "por": "aparece «anual»"
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "Eso",
+   "mas": -0.12
+  },
+  "parte": "pico",
+  "db": -12,
+  "por": "latigazo al panel de los 45 millones"
+ },
+ {
+  "sonido": "teclas",
+  "en": {
+   "palabra": "cuarenta",
+   "mas": -0.05
+  },
+  "parte": "ataque",
+  "db": -15,
+  "por": "el contador sube hasta 45.000.000",
+  "dura": 0.8
+ },
+ {
+  "sonido": "monedas",
+  "en": {
+   "palabra": "millones",
+   "vez": 2,
+   "mas": 0.08
+  },
+  "parte": "ataque",
+  "db": -14,
+  "por": "la cifra llega a 45 millones",
+  "dura": 0.8
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "al",
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -13,
+  "por": "aparece «al año»",
+  "semitonos": 2
+ },
+ {
+  "sonido": "brillos",
+  "en": {
+   "palabra": "Suena",
+   "mas": -0.05
+  },
+  "parte": "ataque",
+  "db": -15,
+  "por": "se estampa el check verde «Suena bien»",
+  "dura": 0.9
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "Pero",
+   "mas": -0.03
+  },
+  "parte": "pico",
+  "db": -16,
+  "por": "la cámara se aleja"
+ },
+ {
+  "sonido": "impacto",
+  "en": {
+   "palabra": "inflación",
+   "mas": -0.08
+  },
+  "parte": "ataque",
+  "db": -10,
+  "por": "se estampa «– inflación» y el rojo se come la barra",
+  "dura": 0.9,
+  "semitonos": -3
+ },
+ {
+  "sonido": "monedas",
+  "en": {
+   "palabra": "moneda",
+   "mas": -0.06
+  },
+  "parte": "ataque",
+  "db": -14,
+  "por": "la moneda COP gira",
+  "dura": 0.9
+ },
+ {
+  "sonido": "garabato",
+  "en": {
+   "palabra": "mueve",
+   "mas": -0.3
+  },
+  "parte": "ataque",
+  "db": -15,
+  "por": "la línea en zigzag se dibuja",
+  "dura": 0.4
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "ese",
+   "mas": -0.08
+  },
+  "parte": "pico",
+  "db": -15,
+  "por": "la cámara vuelve al número"
+ },
+ {
+  "sonido": "garabato",
+  "en": {
+   "palabra": "igual",
+   "mas": -0.06
+  },
+  "parte": "ataque",
+  "db": -10,
+  "por": "se tacha el 45.000.000 con una X roja",
+  "dura": 0.4
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "Ahora",
+   "mas": -0.1
+  },
+  "parte": "pico",
+  "db": -12,
+  "por": "latigazo al panel del patrimonio",
+  "semitonos": 2
+ },
+ {
+  "sonido": "papel",
+  "en": {
+   "palabra": "parte",
+   "mas": -0.06
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "se corta una parte de la barra",
+  "dura": 0.5
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "dólares",
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -11,
+  "por": "la parte se vuelve verde, en dólares"
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "no",
+   "mas": -0.05,
+   "vez": 2
+  },
+  "parte": "pico",
+  "db": -16,
+  "por": "la cámara baja a «¿mejor inversión?»"
+ },
+ {
+  "sonido": "garabato",
+  "en": {
+   "palabra": "inversión",
+   "mas": -0.03
+  },
+  "parte": "ataque",
+  "db": -11,
+  "por": "se tacha «¿mejor inversión?»",
+  "dura": 0.35
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "estabilidad",
+   "mas": -0.12
+  },
+  "parte": "pico",
+  "db": -13,
+  "por": "latigazo a la tarjeta «estabilidad»"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "estabilidad",
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "sube la tarjeta"
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "opciones",
+   "mas": -0.08
+  },
+  "parte": "pico",
+  "db": -14,
+  "por": "latigazo a «opciones»"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "opciones",
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "sube la tarjeta",
+  "semitonos": 2
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "continuidad",
+   "mas": -0.08
+  },
+  "parte": "pico",
+  "db": -14,
+  "por": "latigazo a «continuidad»",
+  "semitonos": 2
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "continuidad",
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "sube la tarjeta",
+  "semitonos": 4
+ },
+ {
+  "sonido": "brillos",
+  "en": {
+   "palabra": "familia",
+   "mas": -0.1
+  },
+  "parte": "ataque",
+  "db": -15,
+  "por": "aparece la familia bajo el techo",
+  "dura": 1.0
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "Eso",
+   "vez": 2,
+   "mas": -0.12
+  },
+  "parte": "pico",
+  "db": -12,
+  "por": "latigazo al sello"
+ },
+ {
+  "sonido": "impacto",
+  "en": {
+   "palabra": "herencia",
+   "vez": 2,
+   "mas": -0.1
+  },
+  "parte": "ataque",
+  "db": -7,
+  "por": "se estampa «herencia bien pensada»",
+  "dura": 1.2
+ },
+ {
+  "sonido": "garabato",
+  "en": {
+   "palabra": "improvisada",
+   "mas": 0.08
+  },
+  "parte": "ataque",
+  "db": -11,
+  "por": "se tacha «improvisada»",
+  "dura": 0.35
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "Este",
+   "mas": -0.12
+  },
+  "parte": "pico",
+  "db": -11,
+  "por": "latigazo a la entrada del evento",
+  "semitonos": -2
+ },
+ {
+  "sonido": "impacto",
+  "en": {
+   "palabra": "veintinueve",
+   "mas": -0.07
+  },
+  "parte": "ataque",
+  "db": -11,
+  "por": "se estampa el 29",
+  "dura": 0.7,
+  "semitonos": 3
+ },
+ {
+  "sonido": "impacto",
+  "en": {
+   "palabra": "treinta",
+   "mas": -0.07
+  },
+  "parte": "ataque",
+  "db": -11,
+  "por": "se estampa el 30",
+  "dura": 0.7,
+  "semitonos": 5
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "Bogotá",
+   "mas": -0.04
+  },
+  "parte": "ataque",
+  "db": -11,
+  "por": "cae el pin en Bogotá"
+ },
+ {
+  "sonido": "escribir",
+  "en": {
+   "palabra": "Hotel",
+   "mas": -0.03
+  },
+  "parte": "ataque",
+  "db": -15,
+  "por": "se escribe «Hotel La Fontana»",
+  "dura": 0.5
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "vamos",
+   "mas": -0.12
+  },
+  "parte": "pico",
+  "db": -12,
+  "por": "latigazo a la mesa"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "bancos",
+   "mas": -0.06
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "aparece el banco"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "expertos",
+   "mas": -0.06
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "aparecen los expertos",
+  "semitonos": 3
+ },
+ {
+  "sonido": "teclas",
+  "en": {
+   "palabra": "escenarios",
+   "mas": -0.05
+  },
+  "parte": "ataque",
+  "db": -15,
+  "por": "se encienden las pantallas de escenarios",
+  "dura": 0.9
+ },
+ {
+  "sonido": "impacto",
+  "en": {
+   "palabra": "reales",
+   "mas": -0.07
+  },
+  "parte": "ataque",
+  "db": -11,
+  "por": "se estampa «números reales»",
+  "dura": 0.8
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "y",
+   "vez": 6,
+   "mas": -0.1
+  },
+  "parte": "pico",
+  "db": -12,
+  "por": "latigazo a la línea del tiempo"
+ },
+ {
+  "sonido": "subida",
+  "en": {
+   "palabra": "plazo",
+   "mas": 0.2
+  },
+  "parte": "final",
+  "db": -15,
+  "por": "la línea del tiempo se alarga y las barras crecen",
+  "dura": 1.0
+ },
+ {
+  "sonido": "brillos",
+  "en": {
+   "palabra": "invertir",
+   "mas": -0.06
+  },
+  "parte": "ataque",
+  "db": -14,
+  "por": "aparece «invertir» con la flecha",
+  "dura": 0.9
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "Si",
+   "mas": -0.12,
+   "vez": 2
+  },
+  "parte": "pico",
+  "db": -12,
+  "por": "latigazo al cierre"
+ },
+ {
+  "sonido": "impacto",
+  "en": {
+   "palabra": "regístrate",
+   "mas": -0.07
+  },
+  "parte": "ataque",
+  "db": -8,
+  "por": "se estampa el botón «Regístrate»",
+  "dura": 1.0
+ },
+ {
+  "sonido": "tecla",
+  "en": {
+   "palabra": "tocando",
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -8,
+  "por": "el dedo pulsa el botón"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "botón",
+   "mas": -0.06
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "aparece la flecha que apunta abajo"
  }
 ]

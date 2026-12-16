@@ -6,3 +6,8 @@
 - subida.mp3: «Riser» de Rizzard, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Rizzard/sounds/561207
 - pop.mp3: «Pop 2» de greenvwbeetle, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/greenvwbeetle/sounds/244654
 - brillos.mp3: «Various Shimmer Sounds.wav» de Nicistarful, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Nicistarful/sounds/351959
+- tecla.mp3: «calculatorClick.wav» de MAbdurrahman, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/MAbdurrahman/sounds/425187
+- teclas.mp3: «buttons_calculator.wav» de CapsLok, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/CapsLok/sounds/181257
+- garabato.mp3: «Pen scribbling sfx.mp3» de Rinus_Marais, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Rinus_Marais/sounds/655452
+- escribir.mp3: «Writing On Paper.wav» de rivernile7, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/rivernile7/sounds/234016
+- papel.mp3: «Paper Rustle and Plop on Wooden Table» de djlprojects, licencia by 3.0 (hay que nombrarlo al publicar), https://freesound.org/people/djlprojects/sounds/432917

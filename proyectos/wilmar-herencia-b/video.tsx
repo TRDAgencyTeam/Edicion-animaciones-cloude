@@ -4,6 +4,7 @@
 import React from "react";
 import { AbsoluteFill, Easing, interpolate } from "remotion";
 import { useVoz } from "@motor";
+import { Cuerpo, useCorte } from "../wilmar-herencia-cuerpo/cuerpo";
 
 const LETRA = "Figtree";
 const NARANJA = "#FF9F0A";
@@ -40,7 +41,7 @@ const rnd = (i: number) => {
   return x - Math.floor(x);
 };
 
-export default function Video() {
+function Gancho() {
   const { f, cue } = useVoz();
   const pulsa = cue("casi") - 3;
   const q = cue("quinientos");
@@ -231,6 +232,29 @@ export default function Video() {
       {/* viñeta, y sombra abajo para que el subtítulo se lea sobre el teclado */}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 120% 90% at 50% 45%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.6) 100%)" }} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.78) 72%, rgba(0,0,0,0.85) 100%)" }} />
+    </AbsoluteFill>
+  );
+}
+
+// el vídeo entero: el gancho y, justo antes de «En Colombia», un latigazo con desenfoque que entra en el cuerpo
+export default function Video() {
+  const { f } = useVoz();
+  const corte = useCorte();
+  const T = 9;
+  const sale = interpolate(f, [corte - T, corte], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.in(Easing.cubic) });
+  const entra = interpolate(f, [corte, corte + T + 4], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  return (
+    <AbsoluteFill style={{ background: "#080706" }}>
+      {f < corte && (
+        <AbsoluteFill style={{ transform: `scale(${1 + 0.9 * sale}) rotate(${-10 * sale}deg)`, filter: `blur(${sale * 34}px)`, opacity: 1 - 0.3 * sale }}>
+          <Gancho />
+        </AbsoluteFill>
+      )}
+      {f >= corte && (
+        <AbsoluteFill style={{ transform: `scale(${1 - 0.35 * entra}) rotate(${12 * entra}deg)`, filter: entra > 0.01 ? `blur(${entra * 34}px)` : undefined }}>
+          <Cuerpo />
+        </AbsoluteFill>
+      )}
     </AbsoluteFill>
   );
 }

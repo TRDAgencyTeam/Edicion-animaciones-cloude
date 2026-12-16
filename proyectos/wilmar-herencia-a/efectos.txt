@@ -11,3 +11,52 @@
   3.82 s  brillos       saltan las chispas doradas
   4.61 s  whoosh        la cámara gira hacia el otro lado
   4.81 s  pop           aparece la etiqueta de pesos
+  5.32 s  whoosh        latigazo con desenfoque del gancho al cuerpo
+  5.65 s  swipe         la bandera se despliega
+  6.43 s  swipe         la cámara sube a «portafolio conservador»
+  7.88 s  escribir      se dibuja la gráfica
+  8.91 s  impacto       se estampa el 9%
+  9.77 s  pop           aparece «anual»
+ 10.44 s  whoosh        latigazo al panel de los 45 millones
+ 10.99 s  teclas        el contador sube hasta 45.000.000
+ 11.71 s  monedas       la cifra llega a 45 millones
+ 12.13 s  pop           aparece «al año»
+ 12.96 s  brillos       se estampa el check verde «Suena bien»
+ 13.87 s  swipe         la cámara se aleja
+ 14.87 s  impacto       se estampa «– inflación» y el rojo se come la barra
+ 16.88 s  monedas       la moneda COP gira
+ 17.07 s  garabato      la línea en zigzag se dibuja
+ 17.97 s  swipe         la cámara vuelve al número
+ 19.18 s  garabato      se tacha el 45.000.000 con una X roja
+ 19.78 s  whoosh        latigazo al panel del patrimonio
+ 21.38 s  papel         se corta una parte de la barra
+ 22.64 s  pop           la parte se vuelve verde, en dólares
+ 23.31 s  swipe         la cámara baja a «¿mejor inversión?»
+ 24.65 s  garabato      se tacha «¿mejor inversión?»
+ 25.88 s  whoosh        latigazo a la tarjeta «estabilidad»
+ 26.10 s  pop           sube la tarjeta
+ 26.86 s  swipe         latigazo a «opciones»
+ 27.01 s  pop           sube la tarjeta
+ 27.50 s  swipe         latigazo a «continuidad»
+ 27.64 s  pop           sube la tarjeta
+ 28.80 s  brillos       aparece la familia bajo el techo
+ 29.81 s  whoosh        latigazo al sello
+ 30.25 s  impacto       se estampa «herencia bien pensada»
+ 31.89 s  garabato      se tacha «improvisada»
+ 32.72 s  whoosh        latigazo a la entrada del evento
+ 33.01 s  impacto       se estampa el 29
+ 33.63 s  impacto       se estampa el 30
+ 34.68 s  pop           cae el pin en Bogotá
+ 35.51 s  escribir      se escribe «Hotel La Fontana»
+ 36.75 s  whoosh        latigazo a la mesa
+ 37.77 s  pop           aparece el banco
+ 38.51 s  pop           aparecen los expertos
+ 39.56 s  teclas        se encienden las pantallas de escenarios
+ 40.54 s  impacto       se estampa «números reales»
+ 41.17 s  whoosh        latigazo a la línea del tiempo
+ 43.04 s  subida        la línea del tiempo se alarga y las barras crecen
+ 44.88 s  brillos       aparece «invertir» con la flecha
+ 45.73 s  whoosh        latigazo al cierre
+ 47.87 s  impacto       se estampa el botón «Regístrate»
+ 48.39 s  tecla         el dedo pulsa el botón
+ 48.88 s  pop           aparece la flecha que apunta abajo

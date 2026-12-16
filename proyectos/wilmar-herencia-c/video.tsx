@@ -3,6 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Easing, interpolate, staticFile, delayRender, continueRender } from "remotion";
 import { useVoz } from "@motor";
+import { Cuerpo, useCorte } from "../wilmar-herencia-cuerpo/cuerpo";
 
 const MANO = "Caveat";
 if (typeof document !== "undefined" && !(window as any).__caveat) {
@@ -35,7 +36,7 @@ function camara(f: number, tomas: Toma[]) {
 }
 const golpe = (f: number, en: number) => (f < en ? 0 : Math.exp(-(f - en) / 7) * Math.cos((f - en) / 2.2));
 
-export default function Video() {
+function Gancho() {
   const { f, cue } = useVoz();
   // la firma se está acabando en el primer fotograma; la pluma se levanta y se va
   const firma = interpolate(f, [0, 26], [0.35, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.quad) });
@@ -124,6 +125,29 @@ export default function Video() {
       </div>
       <AbsoluteFill style={{ background: "#FFF1D0", opacity: interpolate(f, [q, q + 3, q + 14], [0, 0.3, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 120% 90% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.65) 100%)" }} />
+    </AbsoluteFill>
+  );
+}
+
+// el vídeo entero: el gancho y, justo antes de «En Colombia», un latigazo con desenfoque que entra en el cuerpo
+export default function Video() {
+  const { f } = useVoz();
+  const corte = useCorte();
+  const T = 9;
+  const sale = interpolate(f, [corte - T, corte], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.in(Easing.cubic) });
+  const entra = interpolate(f, [corte, corte + T + 4], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  return (
+    <AbsoluteFill style={{ background: "#080706" }}>
+      {f < corte && (
+        <AbsoluteFill style={{ transform: `scale(${1 + 0.9 * sale}) rotate(${-10 * sale}deg)`, filter: `blur(${sale * 34}px)`, opacity: 1 - 0.3 * sale }}>
+          <Gancho />
+        </AbsoluteFill>
+      )}
+      {f >= corte && (
+        <AbsoluteFill style={{ transform: `scale(${1 - 0.35 * entra}) rotate(${12 * entra}deg)`, filter: entra > 0.01 ? `blur(${entra * 34}px)` : undefined }}>
+          <Cuerpo />
+        </AbsoluteFill>
+      )}
     </AbsoluteFill>
   );
 }

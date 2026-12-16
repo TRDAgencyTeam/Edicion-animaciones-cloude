@@ -2,6 +2,7 @@
 import React from "react";
 import { AbsoluteFill, Easing, interpolate } from "remotion";
 import { useVoz } from "@motor";
+import { Cuerpo, useCorte } from "../wilmar-herencia-cuerpo/cuerpo";
 
 const ORO = "#F2C14E";
 const W = 220, D = 110, H = 60; // un fajo: largo, ancho, alto
@@ -124,7 +125,7 @@ const Vuela: React.FC<{ x: number; y: number; rx: number; ry: number; rz: number
   </div>
 );
 
-export default function Video() {
+function Gancho() {
   const { f, fps, cue } = useVoz();
 
   // 50 fajos: 5 × 2 por piso, 5 pisos
@@ -290,6 +291,29 @@ export default function Video() {
         </div>
         <div style={{ fontSize: 46, fontWeight: 800, letterSpacing: 6, color: "#fff", opacity: pesos, transform: `scale(${0.6 + 0.4 * pesos + 0.15 * Math.max(0, golpe(f, cue("pesos") + 4, 1))})` }}>EN PESOS</div>
       </div>
+    </AbsoluteFill>
+  );
+}
+
+// el vídeo entero: el gancho y, justo antes de «En Colombia», un latigazo con desenfoque que entra en el cuerpo
+export default function Video() {
+  const { f } = useVoz();
+  const corte = useCorte();
+  const T = 9;
+  const sale = interpolate(f, [corte - T, corte], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.in(Easing.cubic) });
+  const entra = interpolate(f, [corte, corte + T + 4], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  return (
+    <AbsoluteFill style={{ background: "#080706" }}>
+      {f < corte && (
+        <AbsoluteFill style={{ transform: `scale(${1 + 0.9 * sale}) rotate(${-10 * sale}deg)`, filter: `blur(${sale * 34}px)`, opacity: 1 - 0.3 * sale }}>
+          <Gancho />
+        </AbsoluteFill>
+      )}
+      {f >= corte && (
+        <AbsoluteFill style={{ transform: `scale(${1 - 0.35 * entra}) rotate(${12 * entra}deg)`, filter: entra > 0.01 ? `blur(${entra * 34}px)` : undefined }}>
+          <Cuerpo />
+        </AbsoluteFill>
+      )}
     </AbsoluteFill>
   );
 }
