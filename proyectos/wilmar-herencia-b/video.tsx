@@ -86,7 +86,7 @@ function Gancho() {
   const pesos = interpolate(f, [cue("pesos") - 4, cue("pesos") + 8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.back(2.2)) });
 
   return (
-    <AbsoluteFill style={{ background: "#050505", overflow: "hidden", perspective: 2400 }}>
+    <AbsoluteFill style={{ background: "#050505", perspective: 2400 }}>
       <AbsoluteFill style={{ background: `radial-gradient(ellipse 80% 50% at 50% 45%, rgba(255,159,10,${0.1 + 0.25 * oro}) 0%, rgba(0,0,0,0) 70%)` }} />
       <div
         style={{
@@ -230,7 +230,6 @@ function Gancho() {
       })}
       <AbsoluteFill style={{ background: "#FFE7B0", opacity: interpolate(f, [q, q + 3, q + 14], [0, 0.28, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }} />
       {/* viñeta, y sombra abajo para que el subtítulo se lea sobre el teclado */}
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse 120% 90% at 50% 45%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.6) 100%)" }} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.78) 72%, rgba(0,0,0,0.85) 100%)" }} />
     </AbsoluteFill>
   );
@@ -246,7 +245,7 @@ export default function Video() {
   return (
     <AbsoluteFill style={{ background: "#080706" }}>
       {/* la escena se encoge hacia abajo para dejarle sitio arriba al título */}
-      <AbsoluteFill style={{ transformOrigin: "540px 1520px", transform: "scale(0.8)" }}>
+      <AbsoluteFill style={{ transformOrigin: "540px 1520px", transform: "scale(0.8)", clipPath: "inset(0 -20% -20% -20%)" }}>
       {f < corte && (
         <AbsoluteFill style={{ transform: `scale(${1 + 0.9 * sale}) rotate(${-10 * sale}deg)`, filter: `blur(${sale * 34}px)`, opacity: 1 - 0.3 * sale }}>
           <Gancho />
@@ -258,6 +257,7 @@ export default function Video() {
         </AbsoluteFill>
       )}
       </AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 120% 90% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.7) 100%)" }} />
       <Titulo />
     </AbsoluteFill>
   );

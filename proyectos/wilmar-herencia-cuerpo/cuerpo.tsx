@@ -160,7 +160,7 @@ export const Cuerpo: React.FC = () => {
   const z = cam.z * (1 + golpes.reduce((s, g) => s + 0.07 * Math.max(0, golpe(f, g)), 0));
 
   return (
-    <AbsoluteFill style={{ background: "#080706", overflow: "hidden" }}>
+    <AbsoluteFill style={{ background: "#080706" }}>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 45% at 50% 45%, rgba(255,214,150,0.16) 0%, rgba(0,0,0,0) 70%)" }} />
       {/* polvo dorado que flota en el aire */}
       {Array.from({ length: 30 }).map((_, i) => {
@@ -197,7 +197,6 @@ export const Cuerpo: React.FC = () => {
       {/* destellos en los golpes */}
       <AbsoluteFill style={{ background: "#FFF1D0", opacity: golpes.reduce((s, g) => s + interpolate(f, [g, g + 3, g + 12], [0, 0.22, 0], cl), 0) }} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.6) 68%, rgba(0,0,0,0.6) 78%, rgba(0,0,0,0) 84%)" }} />
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse 120% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.7) 100%)" }} />
     </AbsoluteFill>
   );
 };

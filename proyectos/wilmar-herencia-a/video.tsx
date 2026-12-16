@@ -182,7 +182,7 @@ function Gancho() {
   const entraCifra = interpolate(f, [0, 14], [0.6, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.back(2)) });
 
   return (
-    <AbsoluteFill style={{ background: "#07070a", overflow: "hidden" }}>
+    <AbsoluteFill style={{ background: "#07070a" }}>
       <AbsoluteFill style={{ background: `radial-gradient(ellipse 75% 45% at 50% 55%, rgba(242,193,78,${0.18 + 0.3 * brillo}) 0%, rgba(0,0,0,0) 70%)` }} />
       <div
         style={{
@@ -270,7 +270,6 @@ function Gancho() {
 
       {/* destello */}
       <AbsoluteFill style={{ background: "#FFE7B0", opacity: interpolate(f, [q, q + 3, q + 14], [0, 0.35, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }} />
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse 110% 80% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.75) 100%)" }} />
 
       {/* la cifra, dentro de la zona segura (de y 260 hacia abajo) */}
       <div style={{ position: "absolute", top: 300, width: "100%", textAlign: "center", fontFamily: "Figtree", transform: `scale(${entraCifra})` }}>
@@ -305,7 +304,7 @@ export default function Video() {
   return (
     <AbsoluteFill style={{ background: "#080706" }}>
       {/* la escena se encoge hacia abajo para dejarle sitio arriba al título */}
-      <AbsoluteFill style={{ transformOrigin: "540px 1520px", transform: "scale(0.8)" }}>
+      <AbsoluteFill style={{ transformOrigin: "540px 1520px", transform: "scale(0.8)", clipPath: "inset(0 -20% -20% -20%)" }}>
       {f < corte && (
         <AbsoluteFill style={{ transform: `scale(${1 + 0.9 * sale}) rotate(${-10 * sale}deg)`, filter: `blur(${sale * 34}px)`, opacity: 1 - 0.3 * sale }}>
           <Gancho />
@@ -317,6 +316,7 @@ export default function Video() {
         </AbsoluteFill>
       )}
       </AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 120% 90% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.7) 100%)" }} />
       <Titulo />
     </AbsoluteFill>
   );
