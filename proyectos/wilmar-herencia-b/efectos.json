@@ -1,0 +1,68 @@
+[
+ {
+  "sonido": "tecla",
+  "en": 0.033,
+  "parte": "ataque",
+  "db": -16,
+  "semitonos": 0,
+  "dura": 0.12,
+  "por": "se teclea el 1.º cero de 500.000.000"
+ },
+ {
+  "sonido": "tecla",
+  "en": 0.1,
+  "parte": "ataque",
+  "db": -16,
+  "semitonos": 1,
+  "dura": 0.12,
+  "por": "se teclea el 2.º cero de 500.000.000"
+ },
+ {
+  "sonido": "tecla",
+  "en": 0.167,
+  "parte": "ataque",
+  "db": -16,
+  "semitonos": -1,
+  "dura": 0.12,
+  "por": "se teclea el 3.º cero de 500.000.000"
+ },
+ {
+  "sonido": "tecla",
+  "en": 0.233,
+  "parte": "ataque",
+  "db": -16,
+  "semitonos": 2,
+  "dura": 0.12,
+  "por": "se teclea el 4.º cero de 500.000.000"
+ },
+ {
+  "sonido": "tecla",
+  "en": 0.3,
+  "parte": "ataque",
+  "db": -16,
+  "semitonos": 0,
+  "dura": 0.12,
+  "por": "se teclea el 5.º cero de 500.000.000"
+ },
+ {
+  "sonido": "tecla",
+  "en": 0.367,
+  "parte": "ataque",
+  "db": -16,
+  "semitonos": 1,
+  "dura": 0.12,
+  "por": "se teclea el 6.º cero de 500.000.000"
+ },
+ {
+  "sonido": "tecla",
+  "en": {
+   "palabra": "casi",
+   "mas": -0.1
+  },
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": -3,
+  "dura": 0.2,
+  "por": "el dedo pulsa «×»: la cuenta que casi nadie hace empieza"
+ }
+]

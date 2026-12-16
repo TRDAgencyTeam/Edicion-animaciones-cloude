@@ -1,0 +1,2 @@
+- fajo.mp3: «Drop Stack of Paper-whoomp.wav» de DAVESTALKER, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/DAVESTALKER/sounds/416416
+- monedas.mp3: «Coins» de Mateusz_Chenc, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Mateusz_Chenc/sounds/512216

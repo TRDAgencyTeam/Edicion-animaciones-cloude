@@ -1,0 +1,4 @@
+  0.00 s  escribir      la pluma acaba de firmar «Papá» en el cheque
+  1.68 s  garabato      el bolígrafo rojo rodea la cifra
+  2.05 s  escribir      se escribe «¿de verdad?» al lado
+  5.07 s  garabato      se subraya «quinientos millones de pesos»

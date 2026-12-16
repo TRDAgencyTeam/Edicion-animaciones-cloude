@@ -1,0 +1,6 @@
+[
+  { "sonido": "escribir", "en": 0.0, "parte": "ataque", "db": -14, "dura": 0.42, "por": "la pluma acaba de firmar «Papá» en el cheque" },
+  { "sonido": "garabato", "en": { "palabra": "casi", "mas": -0.05 }, "parte": "ataque", "db": -12, "dura": 0.38, "por": "el bolígrafo rojo rodea la cifra" },
+  { "sonido": "escribir", "en": { "palabra": "casi", "mas": 0.32 }, "parte": "ataque", "db": -15, "semitonos": 2, "dura": 0.36, "por": "se escribe «¿de verdad?» al lado" },
+  { "sonido": "garabato", "en": { "palabra": "pesos", "mas": -0.16 }, "parte": "ataque", "db": -14, "semitonos": -2, "dura": 0.3, "por": "se subraya «quinientos millones de pesos»" }
+]

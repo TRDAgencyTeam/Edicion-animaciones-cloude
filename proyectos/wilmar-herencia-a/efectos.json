@@ -1,0 +1,6 @@
+[
+  { "sonido": "fajo", "en": 0.22, "parte": "ataque", "db": -12, "semitonos": 1, "dura": 0.4, "por": "aterriza la primera tanda de fajos sobre la pila" },
+  { "sonido": "fajo", "en": 1.1, "parte": "ataque", "db": -12, "semitonos": -1, "dura": 0.4, "por": "aterriza la segunda tanda" },
+  { "sonido": "fajo", "en": { "palabra": "casi", "mas": 0.22 }, "parte": "ataque", "db": -11, "semitonos": 2, "dura": 0.4, "por": "aterriza la tercera tanda" },
+  { "sonido": "fajo", "en": { "palabra": "quinientos", "mas": -0.02 }, "parte": "ataque", "db": -6, "semitonos": -4, "dura": 0.7, "por": "cae la última tanda, la grande, y la cifra se clava en 500.000.000" }
+]

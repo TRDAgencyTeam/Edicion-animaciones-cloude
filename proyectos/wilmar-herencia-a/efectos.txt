@@ -1,0 +1,4 @@
+  0.21 s  fajo          aterriza la primera tanda de fajos sobre la pila
+  1.09 s  fajo          aterriza la segunda tanda
+  1.95 s  fajo          aterriza la tercera tanda
+  4.13 s  fajo          cae la última tanda, la grande, y la cifra se clava en 500.000.000

@@ -1,0 +1,3 @@
+- garabato.mp3: «Pen scribbling sfx.mp3» de Rinus_Marais, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Rinus_Marais/sounds/655452
+- escribir.mp3: «Writing On Paper.wav» de rivernile7, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/rivernile7/sounds/234016
+- papel.mp3: «Paper Rustle and Plop on Wooden Table» de djlprojects, licencia by 3.0 (hay que nombrarlo al publicar), https://freesound.org/people/djlprojects/sounds/432917

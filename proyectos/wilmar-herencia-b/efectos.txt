@@ -1,0 +1,7 @@
+  0.02 s  tecla         se teclea el 1.º cero de 500.000.000
+  0.09 s  tecla         se teclea el 2.º cero de 500.000.000
+  0.16 s  tecla         se teclea el 3.º cero de 500.000.000
+  0.22 s  tecla         se teclea el 4.º cero de 500.000.000
+  0.29 s  tecla         se teclea el 5.º cero de 500.000.000
+  0.36 s  tecla         se teclea el 6.º cero de 500.000.000
+  1.63 s  tecla         el dedo pulsa «×»: la cuenta que casi nadie hace empieza

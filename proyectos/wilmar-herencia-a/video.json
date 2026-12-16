@@ -1,0 +1,11 @@
+{
+  "titulo": "Wilmar · Herencia 500 millones · gancho a (fajos), voz de Sofía",
+  "voz": {
+    "toma": "vo_sofia.mp3 (locución subida por Alex), alineada con whisper"
+  },
+  "subtitulo": {
+    "arriba": 1220,
+    "borde": true
+  },
+  "duracion": 6.3
+}

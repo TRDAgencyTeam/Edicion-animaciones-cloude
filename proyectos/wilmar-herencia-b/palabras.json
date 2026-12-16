@@ -1,0 +1,715 @@
+{
+ "duracion": 54.518,
+ "palabras": [
+  {
+   "texto": "Cuando",
+   "inicio": 0.0,
+   "fin": 0.32
+  },
+  {
+   "texto": "hablamos",
+   "inicio": 0.32,
+   "fin": 0.74
+  },
+  {
+   "texto": "de",
+   "inicio": 0.74,
+   "fin": 0.92
+  },
+  {
+   "texto": "herencia,",
+   "inicio": 0.92,
+   "fin": 1.46
+  },
+  {
+   "texto": "casi",
+   "inicio": 1.74,
+   "fin": 1.88
+  },
+  {
+   "texto": "nadie",
+   "inicio": 1.88,
+   "fin": 2.16
+  },
+  {
+   "texto": "piensa",
+   "inicio": 2.16,
+   "fin": 2.52
+  },
+  {
+   "texto": "en",
+   "inicio": 2.52,
+   "fin": 2.74
+  },
+  {
+   "texto": "esto…",
+   "inicio": 2.74,
+   "fin": 3.14
+  },
+  {
+   "texto": "Supongamos",
+   "inicio": 3.58,
+   "fin": 4.16
+  },
+  {
+   "texto": "quinientos",
+   "inicio": 4.16,
+   "fin": 4.52
+  },
+  {
+   "texto": "millones",
+   "inicio": 4.52,
+   "fin": 4.98
+  },
+  {
+   "texto": "de",
+   "inicio": 4.98,
+   "fin": 5.24
+  },
+  {
+   "texto": "pesos.",
+   "inicio": 5.24,
+   "fin": 5.66
+  },
+  {
+   "texto": "En",
+   "inicio": 6.18,
+   "fin": 6.28
+  },
+  {
+   "texto": "Colombia,",
+   "inicio": 6.28,
+   "fin": 6.74
+  },
+  {
+   "texto": "con",
+   "inicio": 6.9,
+   "fin": 7.02
+  },
+  {
+   "texto": "un",
+   "inicio": 7.02,
+   "fin": 7.22
+  },
+  {
+   "texto": "portafolio",
+   "inicio": 7.22,
+   "fin": 7.76
+  },
+  {
+   "texto": "conservador,",
+   "inicio": 7.76,
+   "fin": 8.42
+  },
+  {
+   "texto": "puedes",
+   "inicio": 8.68,
+   "fin": 8.78
+  },
+  {
+   "texto": "estar",
+   "inicio": 8.78,
+   "fin": 9.08
+  },
+  {
+   "texto": "alrededor",
+   "inicio": 9.08,
+   "fin": 9.66
+  },
+  {
+   "texto": "del",
+   "inicio": 9.66,
+   "fin": 9.92
+  },
+  {
+   "texto": "nueve",
+   "inicio": 9.92,
+   "fin": 10.24
+  },
+  {
+   "texto": "por",
+   "inicio": 10.24,
+   "fin": 10.5
+  },
+  {
+   "texto": "ciento",
+   "inicio": 10.5,
+   "fin": 10.76
+  },
+  {
+   "texto": "anual.",
+   "inicio": 10.76,
+   "fin": 11.22
+  },
+  {
+   "texto": "Eso",
+   "inicio": 11.74,
+   "fin": 11.98
+  },
+  {
+   "texto": "son",
+   "inicio": 11.98,
+   "fin": 12.16
+  },
+  {
+   "texto": "cuarenta",
+   "inicio": 12.16,
+   "fin": 12.373
+  },
+  {
+   "texto": "y",
+   "inicio": 12.373,
+   "fin": 12.587
+  },
+  {
+   "texto": "cinco",
+   "inicio": 12.587,
+   "fin": 12.8
+  },
+  {
+   "texto": "millones",
+   "inicio": 12.8,
+   "fin": 13.36
+  },
+  {
+   "texto": "al",
+   "inicio": 13.36,
+   "fin": 13.66
+  },
+  {
+   "texto": "año.",
+   "inicio": 13.66,
+   "fin": 13.96
+  },
+  {
+   "texto": "Suena",
+   "inicio": 14.32,
+   "fin": 14.6
+  },
+  {
+   "texto": "bien.",
+   "inicio": 14.6,
+   "fin": 14.98
+  },
+  {
+   "texto": "Pero",
+   "inicio": 15.38,
+   "fin": 15.58
+  },
+  {
+   "texto": "cuando",
+   "inicio": 15.58,
+   "fin": 15.88
+  },
+  {
+   "texto": "descuentas",
+   "inicio": 15.88,
+   "fin": 16.46
+  },
+  {
+   "texto": "inflación",
+   "inicio": 16.46,
+   "fin": 17.06
+  },
+  {
+   "texto": "y",
+   "inicio": 17.06,
+   "fin": 17.38
+  },
+  {
+   "texto": "piensas",
+   "inicio": 17.38,
+   "fin": 17.8
+  },
+  {
+   "texto": "en",
+   "inicio": 17.8,
+   "fin": 17.94
+  },
+  {
+   "texto": "qué",
+   "inicio": 17.94,
+   "fin": 18.04
+  },
+  {
+   "texto": "pasa",
+   "inicio": 18.04,
+   "fin": 18.28
+  },
+  {
+   "texto": "si",
+   "inicio": 18.28,
+   "fin": 18.42
+  },
+  {
+   "texto": "la",
+   "inicio": 18.42,
+   "fin": 18.64
+  },
+  {
+   "texto": "moneda",
+   "inicio": 18.64,
+   "fin": 18.86
+  },
+  {
+   "texto": "se",
+   "inicio": 18.86,
+   "fin": 19.12
+  },
+  {
+   "texto": "mueve,",
+   "inicio": 19.12,
+   "fin": 19.7
+  },
+  {
+   "texto": "ese",
+   "inicio": 19.94,
+   "fin": 20.1
+  },
+  {
+   "texto": "número",
+   "inicio": 20.1,
+   "fin": 20.48
+  },
+  {
+   "texto": "ya",
+   "inicio": 20.48,
+   "fin": 20.78
+  },
+  {
+   "texto": "no",
+   "inicio": 20.78,
+   "fin": 20.92
+  },
+  {
+   "texto": "se",
+   "inicio": 20.92,
+   "fin": 21.04
+  },
+  {
+   "texto": "ve",
+   "inicio": 21.04,
+   "fin": 21.18
+  },
+  {
+   "texto": "igual.",
+   "inicio": 21.18,
+   "fin": 21.52
+  },
+  {
+   "texto": "Ahora,",
+   "inicio": 21.98,
+   "fin": 22.36
+  },
+  {
+   "texto": "cuando",
+   "inicio": 22.46,
+   "fin": 22.7
+  },
+  {
+   "texto": "estructuras",
+   "inicio": 22.7,
+   "fin": 23.28
+  },
+  {
+   "texto": "una",
+   "inicio": 23.28,
+   "fin": 23.6
+  },
+  {
+   "texto": "parte",
+   "inicio": 23.6,
+   "fin": 23.84
+  },
+  {
+   "texto": "del",
+   "inicio": 23.84,
+   "fin": 24.06
+  },
+  {
+   "texto": "patrimonio",
+   "inicio": 24.06,
+   "fin": 24.68
+  },
+  {
+   "texto": "en",
+   "inicio": 24.68,
+   "fin": 24.92
+  },
+  {
+   "texto": "dólares,",
+   "inicio": 24.92,
+   "fin": 25.32
+  },
+  {
+   "texto": "no",
+   "inicio": 25.78,
+   "fin": 25.96
+  },
+  {
+   "texto": "estás",
+   "inicio": 25.96,
+   "fin": 26.12
+  },
+  {
+   "texto": "buscando",
+   "inicio": 26.12,
+   "fin": 26.62
+  },
+  {
+   "texto": "una",
+   "inicio": 26.62,
+   "fin": 26.94
+  },
+  {
+   "texto": "mejor",
+   "inicio": 26.94,
+   "fin": 27.16
+  },
+  {
+   "texto": "inversión,",
+   "inicio": 27.16,
+   "fin": 27.9
+  },
+  {
+   "texto": "estás",
+   "inicio": 27.9,
+   "fin": 28.3
+  },
+  {
+   "texto": "buscando",
+   "inicio": 28.3,
+   "fin": 28.72
+  },
+  {
+   "texto": "estabilidad,",
+   "inicio": 28.72,
+   "fin": 29.46
+  },
+  {
+   "texto": "opciones",
+   "inicio": 29.72,
+   "fin": 30.02
+  },
+  {
+   "texto": "y",
+   "inicio": 30.02,
+   "fin": 30.42
+  },
+  {
+   "texto": "continuidad",
+   "inicio": 30.42,
+   "fin": 30.88
+  },
+  {
+   "texto": "para",
+   "inicio": 30.88,
+   "fin": 31.1
+  },
+  {
+   "texto": "el",
+   "inicio": 31.1,
+   "fin": 31.26
+  },
+  {
+   "texto": "futuro",
+   "inicio": 31.26,
+   "fin": 31.52
+  },
+  {
+   "texto": "de",
+   "inicio": 31.52,
+   "fin": 31.74
+  },
+  {
+   "texto": "tu",
+   "inicio": 31.74,
+   "fin": 31.8
+  },
+  {
+   "texto": "familia.",
+   "inicio": 31.8,
+   "fin": 32.3
+  },
+  {
+   "texto": "Eso",
+   "inicio": 33.04,
+   "fin": 33.2
+  },
+  {
+   "texto": "es",
+   "inicio": 33.2,
+   "fin": 33.4
+  },
+  {
+   "texto": "herencia",
+   "inicio": 33.4,
+   "fin": 33.76
+  },
+  {
+   "texto": "bien",
+   "inicio": 33.76,
+   "fin": 34.0
+  },
+  {
+   "texto": "pensada.",
+   "inicio": 34.0,
+   "fin": 34.58
+  },
+  {
+   "texto": "No",
+   "inicio": 34.84,
+   "fin": 35.0
+  },
+  {
+   "texto": "improvisada.",
+   "inicio": 35.0,
+   "fin": 35.76
+  },
+  {
+   "texto": "Este",
+   "inicio": 36.26,
+   "fin": 36.4
+  },
+  {
+   "texto": "veintinueve",
+   "inicio": 36.4,
+   "fin": 36.94
+  },
+  {
+   "texto": "y",
+   "inicio": 36.94,
+   "fin": 37.08
+  },
+  {
+   "texto": "treinta",
+   "inicio": 37.08,
+   "fin": 37.46
+  },
+  {
+   "texto": "de",
+   "inicio": 37.46,
+   "fin": 37.66
+  },
+  {
+   "texto": "enero",
+   "inicio": 37.66,
+   "fin": 37.94
+  },
+  {
+   "texto": "en",
+   "inicio": 37.94,
+   "fin": 38.2
+  },
+  {
+   "texto": "Bogotá,",
+   "inicio": 38.2,
+   "fin": 38.74
+  },
+  {
+   "texto": "en",
+   "inicio": 38.92,
+   "fin": 38.96
+  },
+  {
+   "texto": "el",
+   "inicio": 38.96,
+   "fin": 39.1
+  },
+  {
+   "texto": "Hotel",
+   "inicio": 39.1,
+   "fin": 39.26
+  },
+  {
+   "texto": "La",
+   "inicio": 39.26,
+   "fin": 39.46
+  },
+  {
+   "texto": "Fontana,",
+   "inicio": 39.46,
+   "fin": 40.32
+  },
+  {
+   "texto": "vamos",
+   "inicio": 40.68,
+   "fin": 40.74
+  },
+  {
+   "texto": "a",
+   "inicio": 40.74,
+   "fin": 40.98
+  },
+  {
+   "texto": "sentarnos",
+   "inicio": 40.98,
+   "fin": 41.34
+  },
+  {
+   "texto": "con",
+   "inicio": 41.34,
+   "fin": 41.62
+  },
+  {
+   "texto": "bancos",
+   "inicio": 41.62,
+   "fin": 42.1
+  },
+  {
+   "texto": "y",
+   "inicio": 42.1,
+   "fin": 42.44
+  },
+  {
+   "texto": "expertos",
+   "inicio": 42.44,
+   "fin": 42.8
+  },
+  {
+   "texto": "a",
+   "inicio": 42.8,
+   "fin": 43.0
+  },
+  {
+   "texto": "analizar",
+   "inicio": 43.0,
+   "fin": 43.34
+  },
+  {
+   "texto": "estos",
+   "inicio": 43.34,
+   "fin": 43.58
+  },
+  {
+   "texto": "escenarios",
+   "inicio": 43.58,
+   "fin": 44.12
+  },
+  {
+   "texto": "con",
+   "inicio": 44.12,
+   "fin": 44.34
+  },
+  {
+   "texto": "números",
+   "inicio": 44.34,
+   "fin": 44.68
+  },
+  {
+   "texto": "reales",
+   "inicio": 44.68,
+   "fin": 45.52
+  },
+  {
+   "texto": "y",
+   "inicio": 45.52,
+   "fin": 45.82
+  },
+  {
+   "texto": "ver",
+   "inicio": 45.82,
+   "fin": 46.16
+  },
+  {
+   "texto": "cómo",
+   "inicio": 46.16,
+   "fin": 46.46
+  },
+  {
+   "texto": "estructurar",
+   "inicio": 46.46,
+   "fin": 47.02
+  },
+  {
+   "texto": "patrimonio",
+   "inicio": 47.02,
+   "fin": 47.8
+  },
+  {
+   "texto": "a",
+   "inicio": 47.8,
+   "fin": 47.96
+  },
+  {
+   "texto": "largo",
+   "inicio": 47.96,
+   "fin": 48.22
+  },
+  {
+   "texto": "plazo",
+   "inicio": 48.22,
+   "fin": 48.66
+  },
+  {
+   "texto": "para",
+   "inicio": 48.66,
+   "fin": 48.94
+  },
+  {
+   "texto": "que",
+   "inicio": 48.94,
+   "fin": 49.08
+  },
+  {
+   "texto": "puedas",
+   "inicio": 49.08,
+   "fin": 49.44
+  },
+  {
+   "texto": "invertir.",
+   "inicio": 49.44,
+   "fin": 50.16
+  },
+  {
+   "texto": "Si",
+   "inicio": 50.56,
+   "fin": 50.74
+  },
+  {
+   "texto": "esto",
+   "inicio": 50.74,
+   "fin": 50.92
+  },
+  {
+   "texto": "te",
+   "inicio": 50.92,
+   "fin": 51.1
+  },
+  {
+   "texto": "hizo",
+   "inicio": 51.1,
+   "fin": 51.28
+  },
+  {
+   "texto": "pensar",
+   "inicio": 51.28,
+   "fin": 51.62
+  },
+  {
+   "texto": "distinto,",
+   "inicio": 51.62,
+   "fin": 52.4
+  },
+  {
+   "texto": "regístrate",
+   "inicio": 52.74,
+   "fin": 53.24
+  },
+  {
+   "texto": "tocando",
+   "inicio": 53.24,
+   "fin": 53.64
+  },
+  {
+   "texto": "el",
+   "inicio": 53.64,
+   "fin": 53.84
+  },
+  {
+   "texto": "botón.",
+   "inicio": 53.84,
+   "fin": 54.18
+  }
+ ]
+}

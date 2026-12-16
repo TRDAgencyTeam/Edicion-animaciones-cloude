@@ -1,0 +1,2 @@
+- tecla.mp3: «calculatorClick.wav» de MAbdurrahman, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/MAbdurrahman/sounds/425187
+- teclas.mp3: «buttons_calculator.wav» de CapsLok, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/CapsLok/sounds/181257
