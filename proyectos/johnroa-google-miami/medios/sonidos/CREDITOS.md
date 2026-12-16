@@ -1,0 +1,9 @@
+- impacto.mp3: «Deep Cinematic Impact» de MeijstroAudio, licencia by 4.0 (hay que nombrarlo al publicar), https://freesound.org/people/MeijstroAudio/sounds/377303
+- whoosh.mp3: «Suspense Whoosh/Transition» de tyops, licencia by 4.0 (hay que nombrarlo al publicar), https://freesound.org/people/tyops/sounds/275143
+- pop.mp3: «Bubble Pop - High Pitched Short» de elmasmalo1, licencia by 3.0 (hay que nombrarlo al publicar), https://freesound.org/people/elmasmalo1/sounds/377020
+- riser.mp3: «Riser» de Rizzard, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Rizzard/sounds/561207
+- obturador.mp3: «Camera Shutter» de roachpowder, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/roachpowder/sounds/170229
+- caja.mp3: «cash register beep sound.wav» de videofueralle, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/videofueralle/sounds/455397
+- musica_hiphop2.mp3: «Hip-Hop 2» de Deff Syndicate, licencia by 3.0 (hay que nombrarlo al publicar), https://www.jamendo.com/track/163760
+- musica_hiphop1.mp3: «Hip-Hop 1» de Deff Syndicate, licencia by 3.0 (hay que nombrarlo al publicar), https://www.jamendo.com/track/164177
+- musica_trap.mp3: «Line-Trap [Instrumental]» de Returning We Hear the Larks, licencia by-sa 2.0 (hay que nombrarlo al publicar), https://www.jamendo.com/track/925447

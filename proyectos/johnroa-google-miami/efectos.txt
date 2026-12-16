@@ -1,0 +1,25 @@
+  0.00 s  impacto       golpe de entrada: aparece la portada
+  3.33 s  pop           late el rótulo «compraron en Miami»
+  3.45 s  whoosh        entra el dron de Brickell
+  4.83 s  impacto       cae el ×4
+  7.44 s  pop           sale COINCIDENCIA detrás de John
+  8.47 s  impacto       SEÑAL en rojo
+  8.89 s  pop           sube la foto de Larry Page
+  9.47 s  pop           sube la foto de Sergey Brin
+ 12.23 s  obturador     golpea el rótulo $ CIENTOS DE MILLONES
+ 13.44 s  pop           cae el pin de Coconut Grove
+ 14.41 s  pop           cae el pin de Miami Beach
+ 16.04 s  pop           cae la primera planta de oficinas
+ 17.25 s  impacto       caen las otras tres plantas: ×4
+ 21.27 s  whoosh        entra el mapa de Palantir
+ 22.80 s  pop           la sede llega a Miami
+ 25.11 s  riser         la torre de Citadel sube hasta arriba
+ 32.89 s  impacto       la flecha llega arriba
+ 34.02 s  whoosh        entra el mapa de California
+ 37.10 s  obturador     sello «impuesto a los ricos: en debate»
+ 38.42 s  whoosh        la cámara vuela de California a Florida
+ 40.21 s  impacto       0 % (el golpe más grande del mapa)
+ 43.70 s  pop           aparece el escudo
+ 50.48 s  impacto       DECISIÓN, fondo rojo, la música se corta
+ 50.99 s  impacto       FINANCIERA: el momento más grande del vídeo
+ 51.61 s  pop           sale el bocadillo Comenta BRICKELL

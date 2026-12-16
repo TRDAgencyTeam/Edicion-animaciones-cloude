@@ -7,3 +7,6 @@ proyectos/*/medios/*.mp3
 proyectos/*/medios/stock_raw/
 salida/*.mp4
 proyectos/*/voz.cruda.mp3
+proyectos/*/medios/*.webm
+proyectos/*/medios/sonidos/*.mp3
+proyectos/*/medios/sonidos/*.wav

@@ -1,975 +1,975 @@
 {
- "duracion": 69.694694,
+ "duracion": 57.26363636363628,
  "palabras": [
   {
    "texto": "Señores,",
-   "inicio": 0.12,
-   "fin": 0.42
+   "inicio": 0.045,
+   "fin": 0.318
   },
   {
    "texto": "los",
-   "inicio": 0.48,
-   "fin": 0.56
+   "inicio": 0.373,
+   "fin": 0.445
   },
   {
    "texto": "fundadores",
-   "inicio": 0.62,
-   "fin": 1.02
+   "inicio": 0.5,
+   "fin": 0.864
   },
   {
    "texto": "de",
-   "inicio": 1.06,
-   "fin": 1.16
+   "inicio": 0.9,
+   "fin": 0.973
   },
   {
    "texto": "Google",
-   "inicio": 1.2,
-   "fin": 1.48
+   "inicio": 1.027,
+   "fin": 1.282
   },
   {
    "texto": "acaban",
-   "inicio": 1.62,
-   "fin": 2.08
+   "inicio": 1.409,
+   "fin": 1.827
   },
   {
    "texto": "de",
-   "inicio": 2.16,
-   "fin": 2.26
+   "inicio": 1.9,
+   "fin": 1.991
   },
   {
    "texto": "comprar",
-   "inicio": 2.4,
-   "fin": 3.04
+   "inicio": 2.118,
+   "fin": 2.7
   },
   {
    "texto": "propiedades",
-   "inicio": 3.14,
-   "fin": 3.6
+   "inicio": 2.791,
+   "fin": 3.209
   },
   {
    "texto": "en",
-   "inicio": 3.64,
-   "fin": 3.7
+   "inicio": 3.245,
+   "fin": 3.3
   },
   {
    "texto": "Miami",
-   "inicio": 3.74,
-   "fin": 4.12
+   "inicio": 3.336,
+   "fin": 3.682
   },
   {
    "texto": "y,",
-   "inicio": 4.44,
-   "fin": 4.46
+   "inicio": 3.791,
+   "fin": 3.809
   },
   {
    "texto": "al",
-   "inicio": 4.52,
-   "fin": 4.6
+   "inicio": 3.864,
+   "fin": 3.918
   },
   {
    "texto": "mismo",
-   "inicio": 4.62,
-   "fin": 4.86
+   "inicio": 3.955,
+   "fin": 4.173
   },
   {
    "texto": "tiempo,",
-   "inicio": 4.92,
-   "fin": 5.18
+   "inicio": 4.209,
+   "fin": 4.464
   },
   {
    "texto": "Google",
-   "inicio": 5.3,
-   "fin": 5.56
+   "inicio": 4.555,
+   "fin": 4.791
   },
   {
    "texto": "cuadruplicó",
-   "inicio": 5.6,
-   "fin": 6.14
+   "inicio": 4.845,
+   "fin": 5.336
   },
   {
    "texto": "sus",
-   "inicio": 6.18,
-   "fin": 6.28
+   "inicio": 5.373,
+   "fin": 5.464
   },
   {
    "texto": "oficinas",
-   "inicio": 6.34,
-   "fin": 6.78
+   "inicio": 5.518,
+   "fin": 5.918
   },
   {
    "texto": "en",
-   "inicio": 6.82,
-   "fin": 6.9
+   "inicio": 5.955,
+   "fin": 6.027
   },
   {
    "texto": "Brickell.",
-   "inicio": 6.94,
-   "fin": 7.26
+   "inicio": 6.045,
+   "fin": 6.355
   },
   {
    "texto": "Y",
-   "inicio": 7.44,
-   "fin": 7.48
+   "inicio": 6.464,
+   "fin": 6.5
   },
   {
    "texto": "es",
-   "inicio": 7.54,
-   "fin": 7.62
+   "inicio": 6.555,
+   "fin": 6.627
   },
   {
    "texto": "que",
-   "inicio": 7.66,
-   "fin": 7.82
+   "inicio": 6.682,
+   "fin": 6.809
   },
   {
    "texto": "esto",
-   "inicio": 8.8,
-   "fin": 8.96
+   "inicio": 6.918,
+   "fin": 7.064
   },
   {
    "texto": "no",
-   "inicio": 9,
-   "fin": 9.04
+   "inicio": 7.1,
+   "fin": 7.155
   },
   {
    "texto": "es",
-   "inicio": 9.08,
-   "fin": 9.14
+   "inicio": 7.173,
+   "fin": 7.227
   },
   {
    "texto": "una",
-   "inicio": 9.18,
-   "fin": 9.34
+   "inicio": 7.264,
+   "fin": 7.391
   },
   {
    "texto": "coincidencia,",
-   "inicio": 9.4,
-   "fin": 9.98
+   "inicio": 7.445,
+   "fin": 7.991
   },
   {
    "texto": "esto",
-   "inicio": 10.02,
-   "fin": 10.14
+   "inicio": 8.027,
+   "fin": 8.136
   },
   {
    "texto": "es",
-   "inicio": 10.16,
-   "fin": 10.24
+   "inicio": 8.155,
+   "fin": 8.227
   },
   {
    "texto": "una",
-   "inicio": 10.32,
-   "fin": 10.46
+   "inicio": 8.282,
+   "fin": 8.409
   },
   {
    "texto": "señal.",
-   "inicio": 10.52,
-   "fin": 10.86
+   "inicio": 8.482,
+   "fin": 8.791
   },
   {
    "texto": "Larry",
-   "inicio": 10.98,
-   "fin": 11.18
+   "inicio": 8.9,
+   "fin": 9.082
   },
   {
    "texto": "Page",
-   "inicio": 11.26,
-   "fin": 11.48
+   "inicio": 9.155,
+   "fin": 9.355
   },
   {
    "texto": "y",
-   "inicio": 11.52,
-   "fin": 11.58
+   "inicio": 9.391,
+   "fin": 9.427
   },
   {
    "texto": "Sergey",
-   "inicio": 11.64,
-   "fin": 11.94
+   "inicio": 9.482,
+   "fin": 9.773
   },
   {
    "texto": "Brin",
-   "inicio": 12,
-   "fin": 12.26
+   "inicio": 9.827,
+   "fin": 10.064
   },
   {
    "texto": "compraron",
-   "inicio": 12.46,
-   "fin": 12.92
+   "inicio": 10.245,
+   "fin": 10.664
   },
   {
    "texto": "residencias",
-   "inicio": 13.02,
-   "fin": 13.84
+   "inicio": 10.736,
+   "fin": 11.482
   },
   {
    "texto": "por",
-   "inicio": 14.14,
-   "fin": 14.26
+   "inicio": 11.591,
+   "fin": 11.7
   },
   {
    "texto": "cientos",
-   "inicio": 14.32,
-   "fin": 14.58
+   "inicio": 11.736,
+   "fin": 11.991
   },
   {
    "texto": "de",
-   "inicio": 14.64,
-   "fin": 14.74
+   "inicio": 12.1,
+   "fin": 12.173
   },
   {
    "texto": "millones",
-   "inicio": 14.8,
-   "fin": 15.16
+   "inicio": 12.245,
+   "fin": 12.573
   },
   {
    "texto": "de",
-   "inicio": 15.2,
-   "fin": 15.28
+   "inicio": 12.609,
+   "fin": 12.682
   },
   {
    "texto": "dólares",
-   "inicio": 15.32,
-   "fin": 15.74
+   "inicio": 12.718,
+   "fin": 13.1
   },
   {
    "texto": "entre",
-   "inicio": 15.82,
-   "fin": 16.079
+   "inicio": 13.155,
+   "fin": 13.409
   },
   {
    "texto": "Coconut",
-   "inicio": 16.14,
-   "fin": 16.5
+   "inicio": 13.445,
+   "fin": 13.791
   },
   {
    "texto": "Grove",
-   "inicio": 16.56,
-   "fin": 16.78
+   "inicio": 13.827,
+   "fin": 14.027
   },
   {
    "texto": "y",
-   "inicio": 16.84,
-   "fin": 16.88
+   "inicio": 14.082,
+   "fin": 14.136
   },
   {
    "texto": "Miami",
-   "inicio": 16.94,
-   "fin": 17.26
+   "inicio": 14.191,
+   "fin": 14.464
   },
   {
    "texto": "Beach.",
-   "inicio": 17.32,
-   "fin": 17.58
+   "inicio": 14.518,
+   "fin": 14.755
   },
   {
    "texto": "Y",
-   "inicio": 17.74,
-   "fin": 17.78
+   "inicio": 14.864,
+   "fin": 14.918
   },
   {
    "texto": "justo",
-   "inicio": 17.86,
-   "fin": 18.18
+   "inicio": 14.991,
+   "fin": 15.282
   },
   {
    "texto": "después,",
-   "inicio": 18.24,
-   "fin": 18.76
+   "inicio": 15.318,
+   "fin": 15.809
   },
   {
    "texto": "la",
-   "inicio": 21.12,
-   "fin": 21.22
+   "inicio": 15.918,
+   "fin": 15.973
   },
   {
    "texto": "compañía",
-   "inicio": 21.28,
-   "fin": 21.96
+   "inicio": 16.045,
+   "fin": 16.627
   },
   {
    "texto": "amplió",
-   "inicio": 22.06,
-   "fin": 22.38
+   "inicio": 16.755,
+   "fin": 17.082
   },
   {
    "texto": "a",
-   "inicio": 22.44,
-   "fin": 22.54
+   "inicio": 17.118,
+   "fin": 17.173
   },
   {
    "texto": "cuatro",
-   "inicio": 22.6,
-   "fin": 22.96
+   "inicio": 17.264,
+   "fin": 17.555
   },
   {
    "texto": "veces",
-   "inicio": 23.02,
-   "fin": 23.28
+   "inicio": 17.627,
+   "fin": 17.864
   },
   {
    "texto": "su",
-   "inicio": 23.32,
-   "fin": 23.38
+   "inicio": 17.9,
+   "fin": 17.973
   },
   {
    "texto": "espacio",
-   "inicio": 23.42,
-   "fin": 23.86
+   "inicio": 18.009,
+   "fin": 18.409
   },
   {
    "texto": "aquí",
-   "inicio": 23.92,
-   "fin": 24.1
+   "inicio": 18.464,
+   "fin": 18.627
   },
   {
    "texto": "mismo,",
-   "inicio": 24.18,
-   "fin": 24.44
+   "inicio": 18.682,
+   "fin": 18.936
   },
   {
    "texto": "en",
-   "inicio": 24.7,
-   "fin": 24.76
+   "inicio": 19.045,
+   "fin": 19.1
   },
   {
    "texto": "el",
-   "inicio": 24.82,
-   "fin": 24.92
+   "inicio": 19.136,
+   "fin": 19.227
   },
   {
    "texto": "centro",
-   "inicio": 24.98,
-   "fin": 25.28
+   "inicio": 19.282,
+   "fin": 19.555
   },
   {
    "texto": "financiero.",
-   "inicio": 25.34,
-   "fin": 25.9
+   "inicio": 19.627,
+   "fin": 20.118
   },
   {
    "texto": "Y",
-   "inicio": 26.04,
-   "fin": 26.08
+   "inicio": 20.227,
+   "fin": 20.264
   },
   {
    "texto": "esto",
-   "inicio": 26.12,
-   "fin": 26.28
+   "inicio": 20.3,
+   "fin": 20.427
   },
   {
    "texto": "ya",
-   "inicio": 26.32,
-   "fin": 26.38
+   "inicio": 20.464,
+   "fin": 20.536
   },
   {
    "texto": "lo",
-   "inicio": 26.42,
-   "fin": 26.46
+   "inicio": 20.573,
+   "fin": 20.609
   },
   {
    "texto": "hemos",
-   "inicio": 26.48,
-   "fin": 26.68
+   "inicio": 20.627,
+   "fin": 20.809
   },
   {
    "texto": "visto",
-   "inicio": 26.74,
-   "fin": 26.9
+   "inicio": 20.845,
+   "fin": 21.009
   },
   {
    "texto": "anteriormente.",
-   "inicio": 26.94,
-   "fin": 27.54
+   "inicio": 21.045,
+   "fin": 21.591
   },
   {
    "texto": "Palantir",
-   "inicio": 27.66,
-   "fin": 28.16
+   "inicio": 21.7,
+   "fin": 22.136
   },
   {
    "texto": "mudó",
-   "inicio": 28.22,
-   "fin": 28.4
+   "inicio": 22.245,
+   "fin": 22.391
   },
   {
    "texto": "su",
-   "inicio": 28.44,
-   "fin": 28.52
+   "inicio": 22.426,
+   "fin": 22.5
   },
   {
    "texto": "sede",
-   "inicio": 28.58,
-   "fin": 28.74
+   "inicio": 22.554,
+   "fin": 22.7
   },
   {
    "texto": "a",
-   "inicio": 28.78,
-   "fin": 28.8
+   "inicio": 22.736,
+   "fin": 22.773
   },
   {
    "texto": "Miami",
-   "inicio": 28.86,
-   "fin": 29.54
+   "inicio": 22.809,
+   "fin": 23.209
   },
   {
    "texto": "completamente.",
-   "inicio": 29.6,
-   "fin": 30.4
+   "inicio": 23.318,
+   "fin": 24.027
   },
   {
    "texto": "Ken",
-   "inicio": 30.56,
-   "fin": 30.68
+   "inicio": 24.136,
+   "fin": 24.264
   },
   {
    "texto": "Griffin",
-   "inicio": 30.72,
-   "fin": 31.14
+   "inicio": 24.3,
+   "fin": 24.664
   },
   {
    "texto": "está",
-   "inicio": 31.22,
-   "fin": 31.42
+   "inicio": 24.736,
+   "fin": 24.936
   },
   {
    "texto": "construyendo",
-   "inicio": 31.48,
-   "fin": 32.02
+   "inicio": 24.973,
+   "fin": 25.482
   },
   {
    "texto": "su",
-   "inicio": 32.1,
-   "fin": 32.259
+   "inicio": 25.536,
+   "fin": 25.627
   },
   {
    "texto": "torre",
-   "inicio": 32.299,
-   "fin": 32.54
+   "inicio": 25.718,
+   "fin": 25.955
   },
   {
    "texto": "global",
-   "inicio": 32.58,
-   "fin": 33
+   "inicio": 25.991,
+   "fin": 26.373
   },
   {
    "texto": "en",
-   "inicio": 33.06,
-   "fin": 33.16
+   "inicio": 26.409,
+   "fin": 26.518
   },
   {
    "texto": "Brickell.",
-   "inicio": 33.22,
-   "fin": 33.56
+   "inicio": 26.555,
+   "fin": 26.882
   },
   {
    "texto": "Quiere",
-   "inicio": 33.78,
-   "fin": 33.94
+   "inicio": 26.991,
+   "fin": 27.136
   },
   {
    "texto": "decir",
-   "inicio": 33.96,
-   "fin": 34.18
+   "inicio": 27.155,
+   "fin": 27.355
   },
   {
    "texto": "que",
-   "inicio": 34.2,
-   "fin": 34.34
+   "inicio": 27.373,
+   "fin": 27.5
   },
   {
    "texto": "cuando",
-   "inicio": 34.4,
-   "fin": 34.78
+   "inicio": 27.555,
+   "fin": 27.882
   },
   {
    "texto": "este",
-   "inicio": 34.86,
-   "fin": 35.08
+   "inicio": 27.973,
+   "fin": 28.173
   },
   {
    "texto": "nivel",
-   "inicio": 35.14,
-   "fin": 35.34
+   "inicio": 28.227,
+   "fin": 28.427
   },
   {
    "texto": "de",
-   "inicio": 35.38,
-   "fin": 35.46
+   "inicio": 28.445,
+   "fin": 28.5
   },
   {
    "texto": "capital",
-   "inicio": 35.5,
-   "fin": 36.06
+   "inicio": 28.555,
+   "fin": 29.064
   },
   {
    "texto": "aterriza",
-   "inicio": 36.16,
-   "fin": 36.68
+   "inicio": 29.155,
+   "fin": 29.627
   },
   {
    "texto": "en",
-   "inicio": 36.72,
-   "fin": 36.8
+   "inicio": 29.664,
+   "fin": 29.736
   },
   {
    "texto": "una",
-   "inicio": 36.86,
-   "fin": 37.02
+   "inicio": 29.791,
+   "fin": 29.918
   },
   {
    "texto": "ciudad,",
-   "inicio": 37.08,
-   "fin": 37.42
+   "inicio": 29.973,
+   "fin": 30.3
   },
   {
    "texto": "el",
-   "inicio": 37.52,
-   "fin": 37.6
+   "inicio": 30.391,
+   "fin": 30.445
   },
   {
    "texto": "mercado",
-   "inicio": 37.64,
-   "fin": 37.92
+   "inicio": 30.5,
+   "fin": 30.755
   },
   {
    "texto": "inmobiliario",
-   "inicio": 37.96,
-   "fin": 38.5
+   "inicio": 30.773,
+   "fin": 31.282
   },
   {
    "texto": "siempre",
-   "inicio": 38.56,
-   "fin": 38.86
+   "inicio": 31.336,
+   "fin": 31.591
   },
   {
    "texto": "reacciona",
-   "inicio": 38.92,
-   "fin": 39.72
+   "inicio": 31.664,
+   "fin": 32.173
   },
   {
    "texto": "y",
-   "inicio": 39.8,
-   "fin": 39.84
+   "inicio": 32.282,
+   "fin": 32.336
   },
   {
    "texto": "es",
-   "inicio": 39.92,
-   "fin": 40.02
+   "inicio": 32.373,
+   "fin": 32.5
   },
   {
    "texto": "hacia",
-   "inicio": 40.06,
-   "fin": 40.26
+   "inicio": 32.518,
+   "fin": 32.718
   },
   {
    "texto": "lo",
-   "inicio": 40.3,
-   "fin": 40.38
+   "inicio": 32.736,
+   "fin": 32.827
   },
   {
    "texto": "alto.",
-   "inicio": 40.46,
-   "fin": 40.72
+   "inicio": 32.9,
+   "fin": 33.136
   },
   {
    "texto": "¿Por",
-   "inicio": 40.74,
-   "fin": 42
+   "inicio": 33.245,
+   "fin": 33.382
   },
   {
    "texto": "qué",
-   "inicio": 42.02,
-   "fin": 42.14
+   "inicio": 33.4,
+   "fin": 33.509
   },
   {
    "texto": "todos",
-   "inicio": 42.2,
-   "fin": 42.42
+   "inicio": 33.545,
+   "fin": 33.764
   },
   {
    "texto": "miran",
-   "inicio": 42.46,
-   "fin": 42.66
+   "inicio": 33.8,
+   "fin": 33.982
   },
   {
    "texto": "hacia",
-   "inicio": 42.7,
-   "fin": 42.84
+   "inicio": 34.018,
+   "fin": 34.145
   },
   {
    "texto": "acá?",
-   "inicio": 42.88,
-   "fin": 43.06
+   "inicio": 34.164,
+   "fin": 34.345
   },
   {
    "texto": "Mientras",
-   "inicio": 43.22,
-   "fin": 43.54
+   "inicio": 34.455,
+   "fin": 34.764
   },
   {
    "texto": "estados",
-   "inicio": 43.62,
-   "fin": 44.04
+   "inicio": 34.818,
+   "fin": 35.2
   },
   {
    "texto": "como",
-   "inicio": 44.1,
-   "fin": 44.3
+   "inicio": 35.255,
+   "fin": 35.455
   },
   {
    "texto": "California",
-   "inicio": 44.36,
-   "fin": 44.98
+   "inicio": 35.491,
+   "fin": 36.036
   },
   {
    "texto": "se",
-   "inicio": 45.06,
-   "fin": 45.16
+   "inicio": 36.145,
+   "fin": 36.236
   },
   {
    "texto": "debaten",
-   "inicio": 45.2,
-   "fin": 45.72
+   "inicio": 36.273,
+   "fin": 36.764
   },
   {
    "texto": "entre",
-   "inicio": 45.82,
-   "fin": 46.08
+   "inicio": 36.818,
+   "fin": 37.073
   },
   {
    "texto": "impuestos",
-   "inicio": 46.12,
-   "fin": 46.66
+   "inicio": 37.109,
+   "fin": 37.618
   },
   {
    "texto": "a",
-   "inicio": 47.14,
-   "fin": 47.18
+   "inicio": 37.727,
+   "fin": 37.764
   },
   {
    "texto": "los",
-   "inicio": 47.22,
-   "fin": 47.32
+   "inicio": 37.8,
+   "fin": 37.891
   },
   {
    "texto": "patrimonios",
-   "inicio": 47.38,
-   "fin": 48.02
+   "inicio": 37.945,
+   "fin": 38.473
   },
   {
    "texto": "altos,",
-   "inicio": 48.16,
-   "fin": 48.48
+   "inicio": 38.655,
+   "fin": 38.964
   },
   {
    "texto": "Florida,",
-   "inicio": 48.6,
-   "fin": 49.04
+   "inicio": 39.073,
+   "fin": 39.509
   },
   {
    "texto": "vas",
-   "inicio": 49.16,
-   "fin": 49.26
+   "inicio": 39.618,
+   "fin": 39.727
   },
   {
    "texto": "a",
-   "inicio": 49.3,
-   "fin": 49.34
+   "inicio": 39.745,
+   "fin": 39.782
   },
   {
    "texto": "tener",
-   "inicio": 49.4,
-   "fin": 49.96
+   "inicio": 39.836,
+   "fin": 40.109
   },
   {
    "texto": "cero",
-   "inicio": 50.04,
-   "fin": 50.26
+   "inicio": 40.218,
+   "fin": 40.418
   },
   {
    "texto": "impuesto",
-   "inicio": 50.3,
-   "fin": 50.64
+   "inicio": 40.455,
+   "fin": 40.782
   },
   {
    "texto": "estatal",
-   "inicio": 50.68,
-   "fin": 51.24
+   "inicio": 40.818,
+   "fin": 41.309
   },
   {
    "texto": "sobre",
-   "inicio": 51.28,
-   "fin": 51.48
+   "inicio": 41.364,
+   "fin": 41.545
   },
   {
    "texto": "la",
-   "inicio": 51.52,
-   "fin": 51.6
+   "inicio": 41.582,
+   "fin": 41.636
   },
   {
    "texto": "renta",
-   "inicio": 51.68,
-   "fin": 52.42
+   "inicio": 41.727,
+   "fin": 42.018
   },
   {
    "texto": "y",
-   "inicio": 52.54,
-   "fin": 52.64
+   "inicio": 42.127,
+   "fin": 42.182
   },
   {
    "texto": "un",
-   "inicio": 52.76,
-   "fin": 52.86
+   "inicio": 42.309,
+   "fin": 42.418
   },
   {
    "texto": "entorno",
-   "inicio": 52.94,
-   "fin": 53.52
+   "inicio": 42.473,
+   "fin": 43.0
   },
   {
    "texto": "diseñado",
-   "inicio": 53.56,
-   "fin": 54.04
+   "inicio": 43.055,
+   "fin": 43.473
   },
   {
    "texto": "para",
-   "inicio": 54.08,
-   "fin": 54.26
+   "inicio": 43.527,
+   "fin": 43.655
   },
   {
    "texto": "proteger",
-   "inicio": 54.3,
-   "fin": 54.64
+   "inicio": 43.709,
+   "fin": 44.036
   },
   {
    "texto": "el",
-   "inicio": 54.68,
-   "fin": 54.74
+   "inicio": 44.054,
+   "fin": 44.109
   },
   {
    "texto": "capital.",
-   "inicio": 54.78,
-   "fin": 55.24
+   "inicio": 44.164,
+   "fin": 44.582
   },
   {
    "texto": "Así",
-   "inicio": 55.42,
-   "fin": 55.56
+   "inicio": 44.691,
+   "fin": 44.835
   },
   {
    "texto": "que",
-   "inicio": 55.58,
-   "fin": 55.72
+   "inicio": 44.873,
+   "fin": 44.963
   },
   {
    "texto": "cuando",
-   "inicio": 55.76,
-   "fin": 56.12
+   "inicio": 45.018,
+   "fin": 45.291
   },
   {
    "texto": "mentes",
-   "inicio": 56.2,
-   "fin": 56.52
+   "inicio": 45.418,
+   "fin": 45.727
   },
   {
    "texto": "así",
-   "inicio": 56.6,
-   "fin": 56.9
+   "inicio": 45.782,
+   "fin": 46.0
   },
   {
    "texto": "eligen",
-   "inicio": 57.02,
-   "fin": 57.48
+   "inicio": 46.109,
+   "fin": 46.545
   },
   {
    "texto": "Miami",
-   "inicio": 57.54,
-   "fin": 57.9
+   "inicio": 46.6,
+   "fin": 46.909
   },
   {
    "texto": "para",
-   "inicio": 57.94,
-   "fin": 58.12
+   "inicio": 46.964,
+   "fin": 47.127
   },
   {
    "texto": "vivir",
-   "inicio": 58.16,
-   "fin": 58.32
+   "inicio": 47.145,
+   "fin": 47.309
   },
   {
    "texto": "y",
-   "inicio": 58.36,
-   "fin": 58.4
+   "inicio": 47.327,
+   "fin": 47.364
   },
   {
    "texto": "para",
-   "inicio": 58.44,
-   "fin": 58.54
+   "inicio": 47.418,
+   "fin": 47.527
   },
   {
    "texto": "operar,",
-   "inicio": 58.58,
-   "fin": 58.92
+   "inicio": 47.545,
+   "fin": 47.873
   },
   {
    "texto": "no",
-   "inicio": 59.1,
-   "fin": 59.2
+   "inicio": 47.982,
+   "fin": 48.073
   },
   {
    "texto": "es",
-   "inicio": 59.26,
-   "fin": 59.36
+   "inicio": 48.127,
+   "fin": 48.218
   },
   {
    "texto": "una",
-   "inicio": 59.44,
-   "fin": 59.58
+   "inicio": 48.291,
+   "fin": 48.418
   },
   {
    "texto": "decisión",
-   "inicio": 59.62,
-   "fin": 60.3
+   "inicio": 48.455,
+   "fin": 49.073
   },
   {
    "texto": "de",
-   "inicio": 60.38,
-   "fin": 60.46
+   "inicio": 49.145,
+   "fin": 49.218
   },
   {
    "texto": "estilo",
-   "inicio": 60.52,
-   "fin": 60.84
+   "inicio": 49.255,
+   "fin": 49.564
   },
   {
    "texto": "de",
-   "inicio": 60.88,
-   "fin": 60.96
+   "inicio": 49.6,
+   "fin": 49.673
   },
   {
    "texto": "vida,",
-   "inicio": 61.02,
-   "fin": 61.24
+   "inicio": 49.709,
+   "fin": 49.945
   },
   {
    "texto": "es",
-   "inicio": 61.44,
-   "fin": 61.52
+   "inicio": 50.091,
+   "fin": 50.2
   },
   {
    "texto": "una",
-   "inicio": 61.6,
-   "fin": 61.78
+   "inicio": 50.255,
+   "fin": 50.4
   },
   {
    "texto": "decisión",
-   "inicio": 61.86,
-   "fin": 62.36
+   "inicio": 50.491,
+   "fin": 50.945
   },
   {
    "texto": "financiera.",
-   "inicio": 62.42,
-   "fin": 62.96
+   "inicio": 51.0,
+   "fin": 51.509
   },
   {
    "texto": "Comenta",
-   "inicio": 63.08,
-   "fin": 63.4
+   "inicio": 51.618,
+   "fin": 51.873
   },
   {
    "texto": "la",
-   "inicio": 63.44,
-   "fin": 63.52
+   "inicio": 51.927,
+   "fin": 51.982
   },
   {
    "texto": "palabra",
-   "inicio": 63.56,
-   "fin": 63.88
+   "inicio": 52.036,
+   "fin": 52.327
   },
   {
    "texto": "Brickell",
-   "inicio": 63.94,
-   "fin": 64.4
+   "inicio": 52.364,
+   "fin": 52.727
   },
   {
    "texto": "y",
-   "inicio": 64.459,
-   "fin": 64.54
+   "inicio": 52.836,
+   "fin": 52.891
   },
   {
    "texto": "te",
-   "inicio": 64.62,
-   "fin": 64.78
+   "inicio": 52.982,
+   "fin": 53.127
   },
   {
    "texto": "muestro",
-   "inicio": 64.84,
-   "fin": 65.26
+   "inicio": 53.2,
+   "fin": 53.545
   },
   {
    "texto": "dónde",
-   "inicio": 65.319,
-   "fin": 65.62
+   "inicio": 53.636,
+   "fin": 53.891
   },
   {
    "texto": "están",
-   "inicio": 65.68,
-   "fin": 65.96
+   "inicio": 53.945,
+   "fin": 54.218
   },
   {
    "texto": "las",
-   "inicio": 65.98,
-   "fin": 66.08
+   "inicio": 54.236,
+   "fin": 54.327
   },
   {
    "texto": "oportunidades",
-   "inicio": 66.14,
-   "fin": 66.98
+   "inicio": 54.364,
+   "fin": 55.145
   },
   {
    "texto": "antes",
-   "inicio": 67.42,
-   "fin": 67.68
+   "inicio": 55.255,
+   "fin": 55.491
   },
   {
    "texto": "de",
-   "inicio": 67.72,
-   "fin": 67.82
+   "inicio": 55.509,
+   "fin": 55.6
   },
   {
    "texto": "que",
-   "inicio": 67.88,
-   "fin": 68.02
+   "inicio": 55.673,
+   "fin": 55.8
   },
   {
    "texto": "sea",
-   "inicio": 68.1,
-   "fin": 68.24
+   "inicio": 55.855,
+   "fin": 56.0
   },
   {
    "texto": "evidente",
-   "inicio": 68.3,
-   "fin": 68.7
+   "inicio": 56.036,
+   "fin": 56.4
   },
   {
    "texto": "para",
-   "inicio": 68.74,
-   "fin": 68.94
+   "inicio": 56.455,
+   "fin": 56.6
   },
   {
    "texto": "todo",
-   "inicio": 69,
-   "fin": 69.14
+   "inicio": 56.673,
+   "fin": 56.818
   },
   {
    "texto": "el",
-   "inicio": 69.18,
-   "fin": 69.26
+   "inicio": 56.855,
+   "fin": 56.909
   },
   {
    "texto": "mundo.",
-   "inicio": 69.32,
-   "fin": 69.6
+   "inicio": 56.964,
+   "fin": 57.2
   }
  ]
 }

@@ -20,3 +20,28 @@ Tarea ClickUp: https://app.clickup.com/t/1dfjxwv9x2w · guion: Google Doc, pesta
 - Gráficos en código: título del gancho, fichas, pines, ×1→×4 de oficinas, Palantir/Citadel/Google, línea del mercado,
   California vs Florida (0 %), «Decisión financiera > Lifestyle», CTA «Comenta BRICKELL».
 - Sin efectos de sonido ni música todavía.
+
+## v2 (feedback de Alex)
+
+- Corte nuevo a 1.10x sin silencios (57,3 s). Silencios largos quitados en «y justo después / la compañía» y «¿por qué todos miran hacia acá?».
+- Portada (fotograma 0): Brickell + GOOGLE gigante + recortes de Page y Brin + John recortado. Es la portada de IG.
+- Gráficos siempre detrás de John: recorte con MediaPipe (selfie_multiclass), `medios/john_recorte.webm` con alfa.
+- Palantir: mapa de EE. UU. con vuelo Denver → Miami (sede global, anunciado feb. 2026, Aventura).
+- Citadel: torre de 54 plantas que crece, contador a 314 m, 1201 Brickell Bay Dr, Foster + Partners.
+- California/Florida: mapa animado, CA roja «hasta 13,3 %», billetes volando a FL, «0 %» gigante.
+- «Es una decisión financiera»: fondo rojo, zoom, la música se corta y entra el golpe.
+- Música y SFX añadidos. Márgenes de IG respetados (contenido entre y 285 y 1440; x < 950 abajo).
+- Retoques tras revisar fotogramas: COINCIDENCIA y YA LO HEMOS VISTO más pequeños (se salían); DENVER→MIAMI subido bajo el título (chocaba con el subtítulo).
+
+## Créditos que hay que poner en la descripción
+
+- Foto de Larry Page: «Larry Page in the European Parliament, 17.06.2009», Wikimedia Commons, CC BY 2.0.
+- Foto de Sergey Brin: «Sergey Brin Ted 2010», Wikimedia Commons, CC BY 2.0.
+- Música: «Hip-Hop 1», Deff Syndicate (Jamendo), CC BY 3.0.
+- SFX: whoosh de tyops (CC BY 4.0) y pop de elmasmalo1 (CC BY 3.0), de Freesound. El resto está en `medios/sonidos/CREDITOS.md`.
+- Vídeo de archivo: Freepik (premium).
+
+## Lo que falló
+
+- Los créditos de ElevenLabs se acabaron, así que la transcripción por palabras salió de la v1, recalculada con los cortes y el 1.1x.
+- Freepik solo tenía 6 créditos: no alcanzaba para música con IA, así que la música es de Jamendo.
