@@ -763,3 +763,39 @@ const Boton: React.FC<Props> = ({ f, P }) => {
     </Panel>
   );
 };
+
+// ── el título fijo de arriba: una caja blanca por renglón, letra negra gruesa en mayúsculas ─────────────────────────
+const RENGLONES = ["LA CUENTA QUE CASI NADIE", "HACE CON UNA HERENCIA", "DE 500 MILLONES"];
+export const ALTO_TITULO = 245; // de y 272 a ~ y 515: lo que el vídeo deja libre arriba
+export const Titulo: React.FC = () => {
+  const { f } = useVoz();
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top: 272, display: "flex", flexDirection: "column", alignItems: "center", gap: 8 }}>
+      {RENGLONES.map((r, i) => {
+        const p = interpolate(f, [i * 3, i * 3 + 8], [0, 1], { ...cl, easing: Easing.out(Easing.back(2)) });
+        return (
+          <div
+            key={i}
+            style={{
+              background: "#fff",
+              color: "#0a0a0a",
+              fontFamily: LETRA,
+              fontWeight: 800,
+              fontSize: 54,
+              lineHeight: 1,
+              letterSpacing: -0.5,
+              padding: "10px 22px 12px",
+              borderRadius: 14,
+              boxShadow: "0 8px 24px rgba(0,0,0,0.45)",
+              transform: `scale(${i === 0 && f === 0 ? 1 : 0.6 + 0.4 * p})`,
+              opacity: i === 0 && f === 0 ? 1 : p,
+              whiteSpace: "nowrap",
+            }}
+          >
+            {r}
+          </div>
+        );
+      })}
+    </div>
+  );
+};

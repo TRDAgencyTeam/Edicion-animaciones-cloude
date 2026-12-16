@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, Easing, interpolate, staticFile, delayRender, continueRender } from "remotion";
 import { useVoz } from "@motor";
-import { Cuerpo, useCorte } from "../wilmar-herencia-cuerpo/cuerpo";
+import { Cuerpo, Titulo, useCorte } from "../wilmar-herencia-cuerpo/cuerpo";
 
 const MANO = "Caveat";
 if (typeof document !== "undefined" && !(window as any).__caveat) {
@@ -138,6 +138,8 @@ export default function Video() {
   const entra = interpolate(f, [corte, corte + T + 4], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
   return (
     <AbsoluteFill style={{ background: "#080706" }}>
+      {/* la escena se encoge hacia abajo para dejarle sitio arriba al título */}
+      <AbsoluteFill style={{ transformOrigin: "540px 1520px", transform: "scale(0.8)" }}>
       {f < corte && (
         <AbsoluteFill style={{ transform: `scale(${1 + 0.9 * sale}) rotate(${-10 * sale}deg)`, filter: `blur(${sale * 34}px)`, opacity: 1 - 0.3 * sale }}>
           <Gancho />
@@ -148,6 +150,8 @@ export default function Video() {
           <Cuerpo />
         </AbsoluteFill>
       )}
+      </AbsoluteFill>
+      <Titulo />
     </AbsoluteFill>
   );
 }

@@ -11,3 +11,6 @@
 - Primera prueba: los textos se cortaban por el zoom (45.000.000 a 1.4, «portafolio conservador» a 1.6) y el
   subtítulo blanco no se leía sobre la entrada color crema. Arreglado: zoom máximo ~1.25 en textos largos y una
   franja oscura suave detrás del subtítulo.
+- Alex pidió el título fijo «La cuenta que casi nadie hace con una herencia de 500 millones» en cajas blancas con
+  letra negra (como su referencia). Va arriba en y 272–515 todo el vídeo (`Titulo` en cuerpo.tsx); la escena entera
+  se encoge al 80 % hacia abajo (origen 540, 1520) para dejarle sitio sin tapar lo importante.
