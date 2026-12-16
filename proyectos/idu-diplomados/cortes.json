@@ -1,0 +1,386 @@
+[
+{
+"t": 0.0,
+"fuente": "V3",
+"momento": 1,
+"desde": 0.92
+},
+{
+"t": 4.9,
+"fuente": "A",
+"momento": 1,
+"desde": 0.3
+},
+{
+"t": 10.1667,
+"fuente": "V3",
+"momento": 1,
+"desde": 6.56
+},
+{
+"t": 15.2667,
+"fuente": "V3",
+"momento": 1,
+"desde": 12.19
+},
+{
+"t": 18.4333,
+"fuente": "V3",
+"momento": 2,
+"desde": 22.58
+},
+{
+"t": 20.9667,
+"fuente": "V3",
+"momento": 2,
+"desde": 25.49
+},
+{
+"t": 22.6333,
+"fuente": "V3",
+"momento": 2,
+"desde": 28.86
+},
+{
+"t": 26.9,
+"fuente": "V3",
+"momento": 2,
+"desde": 33.46
+},
+{
+"t": 30.6667,
+"fuente": "V3",
+"momento": 2,
+"desde": 37.73
+},
+{
+"t": 31.8,
+"fuente": "V3",
+"momento": 2,
+"desde": 39.79
+},
+{
+"t": 32.6667,
+"fuente": "V3",
+"momento": 2,
+"desde": 40.88
+},
+{
+"t": 34.1,
+"fuente": "V3",
+"momento": 2,
+"desde": 42.46
+},
+{
+"t": 35.0333,
+"fuente": "V3",
+"momento": 2,
+"desde": 43.48
+},
+{
+"t": 36.1667,
+"fuente": "V3",
+"momento": 2,
+"desde": 45.1
+},
+{
+"t": 36.4,
+"fuente": "V3",
+"momento": 2,
+"desde": 45.67
+},
+{
+"t": 37.3333,
+"fuente": "V3",
+"momento": 2,
+"desde": 46.84
+},
+{
+"t": 39.0667,
+"fuente": "V3",
+"momento": 2,
+"desde": 48.75
+},
+{
+"t": 40.6667,
+"fuente": "V3",
+"momento": 2,
+"desde": 51.59
+},
+{
+"t": 41.8667,
+"fuente": "V3",
+"momento": 2,
+"desde": 53.11
+},
+{
+"t": 43.9333,
+"fuente": "V4",
+"momento": 3,
+"desde": 0.93
+},
+{
+"t": 47.8,
+"fuente": "V4",
+"momento": 3,
+"desde": 5.38
+},
+{
+"t": 49.1333,
+"fuente": "V4",
+"momento": 3,
+"desde": 7.48
+},
+{
+"t": 51.3,
+"fuente": "V4",
+"momento": 3,
+"desde": 10.19
+},
+{
+"t": 53.4333,
+"fuente": "V4",
+"momento": 3,
+"desde": 12.66
+},
+{
+"t": 55.6667,
+"fuente": "V4",
+"momento": 3,
+"desde": 15.42
+},
+{
+"t": 56.9667,
+"fuente": "V4",
+"momento": 3,
+"desde": 18.24
+},
+{
+"t": 61.2,
+"fuente": "V4",
+"momento": 3,
+"desde": 22.98
+},
+{
+"t": 63.3333,
+"fuente": "V4",
+"momento": 3,
+"desde": 25.55
+},
+{
+"t": 70.1667,
+"fuente": "V4",
+"momento": 3,
+"desde": 32.47
+},
+{
+"t": 71.3,
+"fuente": "V4",
+"momento": 3,
+"desde": 33.71
+},
+{
+"t": 74.8,
+"fuente": "V4",
+"momento": 3,
+"desde": 37.53
+},
+{
+"t": 79.2667,
+"fuente": "V4",
+"momento": 3,
+"desde": 42.48
+},
+{
+"t": 80.9333,
+"fuente": "V4",
+"momento": 3,
+"desde": 44.46
+},
+{
+"t": 85.9333,
+"fuente": "V4",
+"momento": 3,
+"desde": 49.96
+},
+{
+"t": 91.3,
+"fuente": "V4",
+"momento": 3,
+"desde": 56.98
+},
+{
+"t": 94.1333,
+"fuente": "V4",
+"momento": 3,
+"desde": 60.43
+},
+{
+"t": 94.7,
+"fuente": "V4",
+"momento": 3,
+"desde": 61.61
+},
+{
+"t": 97.5667,
+"fuente": "V4",
+"momento": 3,
+"desde": 64.87
+},
+{
+"t": 101.0667,
+"fuente": "V4",
+"momento": 3,
+"desde": 68.98
+},
+{
+"t": 102.9,
+"fuente": "V1",
+"momento": 4,
+"desde": 0.35
+},
+{
+"t": 108.8333,
+"fuente": "V1",
+"momento": 4,
+"desde": 7.08
+},
+{
+"t": 111.7667,
+"fuente": "V1",
+"momento": 4,
+"desde": 10.47
+},
+{
+"t": 116.4,
+"fuente": "V1",
+"momento": 4,
+"desde": 15.52
+},
+{
+"t": 118.7333,
+"fuente": "V1",
+"momento": 4,
+"desde": 18.29
+},
+{
+"t": 120.2667,
+"fuente": "V1",
+"momento": 4,
+"desde": 20.29
+},
+{
+"t": 124.6333,
+"fuente": "V1",
+"momento": 4,
+"desde": 25.27
+},
+{
+"t": 126.3,
+"fuente": "V2",
+"momento": 5,
+"desde": 0.84
+},
+{
+"t": 129.1667,
+"fuente": "V2",
+"momento": 5,
+"desde": 4.43
+},
+{
+"t": 132.3667,
+"fuente": "V2",
+"momento": 5,
+"desde": 8.47
+},
+{
+"t": 134.5,
+"fuente": "V2",
+"momento": 5,
+"desde": 10.82
+},
+{
+"t": 139.2667,
+"fuente": "V2",
+"momento": 5,
+"desde": 16.14
+},
+{
+"t": 140.1667,
+"fuente": "V2",
+"momento": 5,
+"desde": 17.66
+},
+{
+"t": 144.0667,
+"fuente": "V2",
+"momento": 5,
+"desde": 22.03
+},
+{
+"t": 147.8,
+"fuente": "V3",
+"momento": 5,
+"desde": 73.33
+},
+{
+"t": 148.1333,
+"fuente": "V3",
+"momento": 5,
+"desde": 73.74
+},
+{
+"t": 152.6,
+"fuente": "V3",
+"momento": 5,
+"desde": 78.31
+},
+{
+"t": 153.8667,
+"fuente": "V3",
+"momento": 5,
+"desde": 79.95
+},
+{
+"t": 155.5,
+"fuente": "V3",
+"momento": 5,
+"desde": 82.15
+},
+{
+"t": 156.3,
+"fuente": "V3",
+"momento": 5,
+"desde": 83.11
+},
+{
+"t": 156.8333,
+"fuente": "V3",
+"momento": 5,
+"desde": 83.74
+},
+{
+"t": 159.6,
+"fuente": "V3",
+"momento": 5,
+"desde": 86.67
+},
+{
+"t": 160.9333,
+"fuente": "V3",
+"momento": 5,
+"desde": 88.47
+},
+{
+"t": 161.2667,
+"fuente": "V3",
+"momento": 5,
+"desde": 88.96
+},
+{
+"t": 165.1,
+"fuente": "V3",
+"momento": 5,
+"desde": 93.12
+}
+]

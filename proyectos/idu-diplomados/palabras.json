@@ -1,0 +1,2420 @@
+{
+"duracion": 167.933,
+"palabras": [
+{
+"texto": "Hola,",
+"inicio": 0.04,
+"fin": 0.46
+},
+{
+"texto": "buenos",
+"inicio": 0.79,
+"fin": 0.97
+},
+{
+"texto": "días,",
+"inicio": 0.97,
+"fin": 1.328
+},
+{
+"texto": "soy",
+"inicio": 1.36,
+"fin": 1.51
+},
+{
+"texto": "Sebastián",
+"inicio": 1.51,
+"fin": 1.87
+},
+{
+"texto": "Morales,",
+"inicio": 1.873,
+"fin": 2.38
+},
+{
+"texto": "BIM",
+"inicio": 2.38,
+"fin": 2.6
+},
+{
+"texto": "manager",
+"inicio": 2.616,
+"fin": 3.25
+},
+{
+"texto": "del",
+"inicio": 3.25,
+"fin": 3.488
+},
+{
+"texto": "Instituto",
+"inicio": 3.488,
+"fin": 3.94
+},
+{
+"texto": "de",
+"inicio": 3.94,
+"fin": 3.998
+},
+{
+"texto": "Desarrollo",
+"inicio": 3.998,
+"fin": 4.36
+},
+{
+"texto": "Urbano,",
+"inicio": 4.36,
+"fin": 4.72
+},
+{
+"texto": "Hola,",
+"inicio": 4.93,
+"fin": 5.32
+},
+{
+"texto": "soy",
+"inicio": 5.32,
+"fin": 5.5
+},
+{
+"texto": "Astrid",
+"inicio": 5.502,
+"fin": 5.86
+},
+{
+"texto": "González,",
+"inicio": 5.86,
+"fin": 6.46
+},
+{
+"texto": "soy",
+"inicio": 6.46,
+"fin": 6.52
+},
+{
+"texto": "la",
+"inicio": 6.524,
+"fin": 6.61
+},
+{
+"texto": "persona",
+"inicio": 6.61,
+"fin": 6.91
+},
+{
+"texto": "que",
+"inicio": 6.912,
+"fin": 7.03
+},
+{
+"texto": "maneja",
+"inicio": 7.03,
+"fin": 7.27
+},
+{
+"texto": "el",
+"inicio": 7.27,
+"fin": 7.33
+},
+{
+"texto": "área",
+"inicio": 7.33,
+"fin": 7.529
+},
+{
+"texto": "de",
+"inicio": 7.529,
+"fin": 7.579
+},
+{
+"texto": "capacitación",
+"inicio": 7.55,
+"fin": 8.2
+},
+{
+"texto": "aquí",
+"inicio": 8.2,
+"fin": 8.31
+},
+{
+"texto": "en",
+"inicio": 8.31,
+"fin": 8.42
+},
+{
+"texto": "el",
+"inicio": 8.42,
+"fin": 8.53
+},
+{
+"texto": "Instituto",
+"inicio": 8.53,
+"fin": 9.1
+},
+{
+"texto": "de",
+"inicio": 9.1,
+"fin": 9.159
+},
+{
+"texto": "Desarrollo",
+"inicio": 9.159,
+"fin": 9.58
+},
+{
+"texto": "Urbano.",
+"inicio": 9.58,
+"fin": 10.09
+},
+{
+"texto": "Hoy",
+"inicio": 10.167,
+"fin": 10.507
+},
+{
+"texto": "estamos",
+"inicio": 10.657,
+"fin": 11.047
+},
+{
+"texto": "aquí",
+"inicio": 11.047,
+"fin": 11.437
+},
+{
+"texto": "en",
+"inicio": 11.497,
+"fin": 11.617
+},
+{
+"texto": "la",
+"inicio": 11.617,
+"fin": 11.677
+},
+{
+"texto": "entrega",
+"inicio": 11.677,
+"fin": 12.217
+},
+{
+"texto": "de",
+"inicio": 12.277,
+"fin": 12.607
+},
+{
+"texto": "certificados",
+"inicio": 12.667,
+"fin": 13.417
+},
+{
+"texto": "y",
+"inicio": 13.417,
+"fin": 13.537
+},
+{
+"texto": "diplomas",
+"inicio": 13.537,
+"fin": 14.077
+},
+{
+"texto": "de",
+"inicio": 14.077,
+"fin": 14.377
+},
+{
+"texto": "el",
+"inicio": 14.497,
+"fin": 14.617
+},
+{
+"texto": "Diplomado",
+"inicio": 14.617,
+"fin": 15.267
+},
+{
+"texto": "de",
+"inicio": 15.287,
+"fin": 15.407
+},
+{
+"texto": "Metodología",
+"inicio": 15.407,
+"fin": 16.037
+},
+{
+"texto": "BIM",
+"inicio": 16.037,
+"fin": 16.397
+},
+{
+"texto": "y",
+"inicio": 16.577,
+"fin": 16.697
+},
+{
+"texto": "de",
+"inicio": 16.697,
+"fin": 16.879
+},
+{
+"texto": "BIM",
+"inicio": 16.879,
+"fin": 17.061
+},
+{
+"texto": "con",
+"inicio": 17.061,
+"fin": 17.237
+},
+{
+"texto": "Inteligencia",
+"inicio": 17.237,
+"fin": 17.747
+},
+{
+"texto": "Artificial,",
+"inicio": 17.747,
+"fin": 18.377
+},
+{
+"texto": "Estos",
+"inicio": 18.713,
+"fin": 19.043
+},
+{
+"texto": "aprendizajes",
+"inicio": 19.043,
+"fin": 19.703
+},
+{
+"texto": "para",
+"inicio": 19.704,
+"fin": 19.943
+},
+{
+"texto": "nuestros",
+"inicio": 19.943,
+"fin": 20.363
+},
+{
+"texto": "funcionarios",
+"inicio": 20.363,
+"fin": 20.967
+},
+{
+"texto": "sirven",
+"inicio": 21.757,
+"fin": 22.147
+},
+{
+"texto": "mucho",
+"inicio": 22.147,
+"fin": 22.567
+},
+{
+"texto": "para",
+"inicio": 22.633,
+"fin": 23.113
+},
+{
+"texto": "la",
+"inicio": 23.233,
+"fin": 23.353
+},
+{
+"texto": "transformación",
+"inicio": 23.353,
+"fin": 23.953
+},
+{
+"texto": "digital",
+"inicio": 23.953,
+"fin": 24.283
+},
+{
+"texto": "que",
+"inicio": 24.283,
+"fin": 24.373
+},
+{
+"texto": "está",
+"inicio": 24.373,
+"fin": 24.523
+},
+{
+"texto": "viviendo",
+"inicio": 24.523,
+"fin": 24.793
+},
+{
+"texto": "el",
+"inicio": 24.793,
+"fin": 24.853
+},
+{
+"texto": "país,",
+"inicio": 24.853,
+"fin": 25.243
+},
+{
+"texto": "hoy",
+"inicio": 25.363,
+"fin": 25.543
+},
+{
+"texto": "en",
+"inicio": 25.543,
+"fin": 25.633
+},
+{
+"texto": "día",
+"inicio": 25.633,
+"fin": 25.903
+},
+{
+"texto": "la",
+"inicio": 25.933,
+"fin": 26.023
+},
+{
+"texto": "metodología",
+"inicio": 26.023,
+"fin": 26.593
+},
+{
+"texto": "BIM",
+"inicio": 26.593,
+"fin": 26.883
+},
+{
+"texto": "es",
+"inicio": 26.92,
+"fin": 27.07
+},
+{
+"texto": "pionera",
+"inicio": 27.07,
+"fin": 27.55
+},
+{
+"texto": "en",
+"inicio": 27.67,
+"fin": 27.82
+},
+{
+"texto": "los",
+"inicio": 27.82,
+"fin": 28.03
+},
+{
+"texto": "proyectos,",
+"inicio": 28.03,
+"fin": 28.66
+},
+{
+"texto": "en",
+"inicio": 28.66,
+"fin": 28.805
+},
+{
+"texto": "nuestro",
+"inicio": 28.805,
+"fin": 29.17
+},
+{
+"texto": "caso",
+"inicio": 29.17,
+"fin": 29.5
+},
+{
+"texto": "de",
+"inicio": 29.59,
+"fin": 29.77
+},
+{
+"texto": "infraestructura",
+"inicio": 29.77,
+"fin": 30.667
+},
+{
+"texto": "y",
+"inicio": 31.097,
+"fin": 31.217
+},
+{
+"texto": "por",
+"inicio": 31.217,
+"fin": 31.397
+},
+{
+"texto": "lo",
+"inicio": 31.397,
+"fin": 31.487
+},
+{
+"texto": "cual",
+"inicio": 31.487,
+"fin": 31.757
+},
+{
+"texto": "con",
+"inicio": 31.8,
+"fin": 32.0
+},
+{
+"texto": "el",
+"inicio": 32.0,
+"fin": 32.12
+},
+{
+"texto": "mandato",
+"inicio": 32.12,
+"fin": 32.66
+},
+{
+"texto": "todos",
+"inicio": 33.23,
+"fin": 33.667
+},
+{
+"texto": "tenemos",
+"inicio": 33.667,
+"fin": 34.027
+},
+{
+"texto": "subirnos",
+"inicio": 34.1,
+"fin": 34.51
+},
+{
+"texto": "a",
+"inicio": 34.51,
+"fin": 34.56
+},
+{
+"texto": "ese",
+"inicio": 34.54,
+"fin": 34.72
+},
+{
+"texto": "bus",
+"inicio": 34.72,
+"fin": 34.91
+},
+{
+"texto": "que",
+"inicio": 34.91,
+"fin": 35.02
+},
+{
+"texto": "es",
+"inicio": 35.033,
+"fin": 35.203
+},
+{
+"texto": "la",
+"inicio": 35.203,
+"fin": 35.323
+},
+{
+"texto": "metodología",
+"inicio": 35.323,
+"fin": 35.893
+},
+{
+"texto": "BIM",
+"inicio": 35.893,
+"fin": 36.133
+},
+{
+"texto": "y",
+"inicio": 36.217,
+"fin": 36.337
+},
+{
+"texto": "con",
+"inicio": 36.42,
+"fin": 36.6
+},
+{
+"texto": "estos",
+"inicio": 36.6,
+"fin": 37.2
+},
+{
+"texto": "cursos,",
+"inicio": 37.773,
+"fin": 38.221
+},
+{
+"texto": "estos",
+"inicio": 38.221,
+"fin": 38.283
+},
+{
+"texto": "diplomados,",
+"inicio": 38.283,
+"fin": 39.033
+},
+{
+"texto": "nuestros",
+"inicio": 39.127,
+"fin": 39.427
+},
+{
+"texto": "funcionarios",
+"inicio": 39.427,
+"fin": 39.967
+},
+{
+"texto": "van",
+"inicio": 39.967,
+"fin": 40.147
+},
+{
+"texto": "a",
+"inicio": 40.147,
+"fin": 40.197
+},
+{
+"texto": "poder,",
+"inicio": 40.177,
+"fin": 40.667
+},
+{
+"texto": "subir",
+"inicio": 40.667,
+"fin": 40.947
+},
+{
+"texto": "ese",
+"inicio": 40.947,
+"fin": 41.067
+},
+{
+"texto": "primer",
+"inicio": 41.067,
+"fin": 41.337
+},
+{
+"texto": "peldaño",
+"inicio": 41.337,
+"fin": 41.867
+},
+{
+"texto": "para",
+"inicio": 41.867,
+"fin": 42.247
+},
+{
+"texto": "empezar",
+"inicio": 42.337,
+"fin": 42.967
+},
+{
+"texto": "a",
+"inicio": 43.117,
+"fin": 43.417
+},
+{
+"texto": "avanzar",
+"inicio": 43.447,
+"fin": 43.897
+},
+{
+"texto": "Habilidades",
+"inicio": 44.028,
+"fin": 44.863
+},
+{
+"texto": "que",
+"inicio": 45.013,
+"fin": 45.133
+},
+{
+"texto": "nuestros",
+"inicio": 45.133,
+"fin": 45.463
+},
+{
+"texto": "funcionarios",
+"inicio": 45.463,
+"fin": 45.973
+},
+{
+"texto": "adquirieron",
+"inicio": 45.978,
+"fin": 46.483
+},
+{
+"texto": "con",
+"inicio": 46.483,
+"fin": 46.633
+},
+{
+"texto": "estos",
+"inicio": 46.634,
+"fin": 47.05
+},
+{
+"texto": "dos",
+"inicio": 47.059,
+"fin": 47.351
+},
+{
+"texto": "cursos.",
+"inicio": 47.353,
+"fin": 47.8
+},
+{
+"texto": "Primero,",
+"inicio": 48.48,
+"fin": 48.96
+},
+{
+"texto": "tenemos",
+"inicio": 49.153,
+"fin": 49.393
+},
+{
+"texto": "que",
+"inicio": 49.393,
+"fin": 49.633
+},
+{
+"texto": "entender",
+"inicio": 49.723,
+"fin": 50.293
+},
+{
+"texto": "la",
+"inicio": 50.293,
+"fin": 50.413
+},
+{
+"texto": "metodología",
+"inicio": 50.413,
+"fin": 51.013
+},
+{
+"texto": "BIM,",
+"inicio": 51.013,
+"fin": 51.3
+},
+{
+"texto": "cómo",
+"inicio": 51.3,
+"fin": 51.67
+},
+{
+"texto": "valga",
+"inicio": 51.82,
+"fin": 52.03
+},
+{
+"texto": "la",
+"inicio": 52.03,
+"fin": 52.12
+},
+{
+"texto": "redundancia",
+"inicio": 52.12,
+"fin": 52.6
+},
+{
+"texto": "una",
+"inicio": 52.6,
+"fin": 52.72
+},
+{
+"texto": "metodología",
+"inicio": 52.72,
+"fin": 53.433
+},
+{
+"texto": "que",
+"inicio": 53.433,
+"fin": 53.523
+},
+{
+"texto": "vuelve",
+"inicio": 53.523,
+"fin": 53.853
+},
+{
+"texto": "mucho",
+"inicio": 53.859,
+"fin": 54.153
+},
+{
+"texto": "más",
+"inicio": 54.183,
+"fin": 54.453
+},
+{
+"texto": "eficientes",
+"inicio": 54.453,
+"fin": 55.023
+},
+{
+"texto": "los",
+"inicio": 55.023,
+"fin": 55.203
+},
+{
+"texto": "procesos",
+"inicio": 55.203,
+"fin": 55.663
+},
+{
+"texto": "en",
+"inicio": 55.697,
+"fin": 55.937
+},
+{
+"texto": "la",
+"inicio": 55.997,
+"fin": 56.117
+},
+{
+"texto": "centralización,",
+"inicio": 56.124,
+"fin": 56.957
+},
+{
+"texto": "cómo",
+"inicio": 56.967,
+"fin": 57.297
+},
+{
+"texto": "va",
+"inicio": 57.297,
+"fin": 57.507
+},
+{
+"texto": "el",
+"inicio": 57.537,
+"fin": 57.657
+},
+{
+"texto": "flujo",
+"inicio": 57.657,
+"fin": 57.927
+},
+{
+"texto": "de",
+"inicio": 57.927,
+"fin": 57.987
+},
+{
+"texto": "trabajo",
+"inicio": 57.987,
+"fin": 58.377
+},
+{
+"texto": "y",
+"inicio": 58.377,
+"fin": 58.427
+},
+{
+"texto": "la",
+"inicio": 58.407,
+"fin": 58.497
+},
+{
+"texto": "centralización",
+"inicio": 58.504,
+"fin": 59.097
+},
+{
+"texto": "de",
+"inicio": 59.097,
+"fin": 59.217
+},
+{
+"texto": "la",
+"inicio": 59.218,
+"fin": 59.307
+},
+{
+"texto": "información",
+"inicio": 59.307,
+"fin": 59.649
+},
+{
+"texto": "en",
+"inicio": 59.649,
+"fin": 59.735
+},
+{
+"texto": "el",
+"inicio": 59.742,
+"fin": 59.854
+},
+{
+"texto": "CDE,",
+"inicio": 59.854,
+"fin": 60.126
+},
+{
+"texto": "que",
+"inicio": 60.507,
+"fin": 60.627
+},
+{
+"texto": "no",
+"inicio": 60.627,
+"fin": 60.717
+},
+{
+"texto": "importa",
+"inicio": 60.717,
+"fin": 61.197
+},
+{
+"texto": "no",
+"inicio": 61.29,
+"fin": 61.47
+},
+{
+"texto": "son",
+"inicio": 61.47,
+"fin": 61.8
+},
+{
+"texto": "arquitectos",
+"inicio": 61.8,
+"fin": 62.369
+},
+{
+"texto": "y",
+"inicio": 62.37,
+"fin": 62.43
+},
+{
+"texto": "no",
+"inicio": 62.431,
+"fin": 62.58
+},
+{
+"texto": "son",
+"inicio": 62.58,
+"fin": 62.699
+},
+{
+"texto": "ingenieros,",
+"inicio": 62.699,
+"fin": 63.27
+},
+{
+"texto": "nosotros",
+"inicio": 63.333,
+"fin": 63.824
+},
+{
+"texto": "como",
+"inicio": 63.824,
+"fin": 64.334
+},
+{
+"texto": "entidad",
+"inicio": 64.334,
+"fin": 64.753
+},
+{
+"texto": "vamos",
+"inicio": 64.753,
+"fin": 65.203
+},
+{
+"texto": "a",
+"inicio": 65.353,
+"fin": 65.473
+},
+{
+"texto": "manejar",
+"inicio": 65.473,
+"fin": 65.983
+},
+{
+"texto": "todos",
+"inicio": 65.983,
+"fin": 66.248
+},
+{
+"texto": "nuestros",
+"inicio": 66.283,
+"fin": 66.493
+},
+{
+"texto": "proyectos",
+"inicio": 66.493,
+"fin": 66.943
+},
+{
+"texto": "centralizados",
+"inicio": 66.943,
+"fin": 67.813
+},
+{
+"texto": "en",
+"inicio": 68.203,
+"fin": 68.353
+},
+{
+"texto": "un",
+"inicio": 68.353,
+"fin": 68.473
+},
+{
+"texto": "centro",
+"inicio": 68.473,
+"fin": 68.713
+},
+{
+"texto": "común",
+"inicio": 68.713,
+"fin": 68.923
+},
+{
+"texto": "de",
+"inicio": 68.923,
+"fin": 69.043
+},
+{
+"texto": "datos.",
+"inicio": 69.043,
+"fin": 69.403
+},
+{
+"texto": "Entonces,",
+"inicio": 69.493,
+"fin": 70.003
+},
+{
+"texto": "es",
+"inicio": 70.187,
+"fin": 70.337
+},
+{
+"texto": "importante",
+"inicio": 70.337,
+"fin": 70.907
+},
+{
+"texto": "que",
+"inicio": 70.907,
+"fin": 71.006
+},
+{
+"texto": "esas",
+"inicio": 71.468,
+"fin": 71.755
+},
+{
+"texto": "habilidades",
+"inicio": 72.27,
+"fin": 72.84
+},
+{
+"texto": "ya",
+"inicio": 72.84,
+"fin": 72.93
+},
+{
+"texto": "adquiridas",
+"inicio": 72.93,
+"fin": 73.5
+},
+{
+"texto": "a",
+"inicio": 73.5,
+"fin": 73.56
+},
+{
+"texto": "través",
+"inicio": 73.56,
+"fin": 73.89
+},
+{
+"texto": "de",
+"inicio": 73.89,
+"fin": 74.01
+},
+{
+"texto": "estos",
+"inicio": 74.01,
+"fin": 74.25
+},
+{
+"texto": "diplomados,",
+"inicio": 74.25,
+"fin": 74.58
+},
+{
+"texto": "pues",
+"inicio": 74.58,
+"fin": 74.8
+},
+{
+"texto": "se",
+"inicio": 74.92,
+"fin": 75.25
+},
+{
+"texto": "empiecen",
+"inicio": 75.25,
+"fin": 75.64
+},
+{
+"texto": "a",
+"inicio": 75.64,
+"fin": 75.726
+},
+{
+"texto": "aplicar",
+"inicio": 75.73,
+"fin": 76.24
+},
+{
+"texto": "en",
+"inicio": 76.51,
+"fin": 76.63
+},
+{
+"texto": "la",
+"inicio": 76.63,
+"fin": 76.75
+},
+{
+"texto": "gestión",
+"inicio": 76.75,
+"fin": 77.17
+},
+{
+"texto": "de",
+"inicio": 77.17,
+"fin": 77.253
+},
+{
+"texto": "información",
+"inicio": 77.283,
+"fin": 77.71
+},
+{
+"texto": "dentro",
+"inicio": 77.71,
+"fin": 77.957
+},
+{
+"texto": "de",
+"inicio": 77.957,
+"fin": 78.045
+},
+{
+"texto": "esos",
+"inicio": 78.109,
+"fin": 78.313
+},
+{
+"texto": "centros",
+"inicio": 78.313,
+"fin": 78.61
+},
+{
+"texto": "comunes",
+"inicio": 78.61,
+"fin": 78.85
+},
+{
+"texto": "de",
+"inicio": 78.85,
+"fin": 79.0
+},
+{
+"texto": "datos.",
+"inicio": 79.0,
+"fin": 79.267
+},
+{
+"texto": "También,",
+"inicio": 79.267,
+"fin": 79.747
+},
+{
+"texto": "habilidades",
+"inicio": 80.017,
+"fin": 80.677
+},
+{
+"texto": "que",
+"inicio": 80.677,
+"fin": 80.917
+},
+{
+"texto": "a",
+"inicio": 81.005,
+"fin": 81.055
+},
+{
+"texto": "través",
+"inicio": 81.053,
+"fin": 81.323
+},
+{
+"texto": "del",
+"inicio": 81.323,
+"fin": 81.563
+},
+{
+"texto": "otro",
+"inicio": 82.133,
+"fin": 82.313
+},
+{
+"texto": "curso",
+"inicio": 82.313,
+"fin": 82.583
+},
+{
+"texto": "que",
+"inicio": 82.583,
+"fin": 82.663
+},
+{
+"texto": "fue",
+"inicio": 82.663,
+"fin": 82.743
+},
+{
+"texto": "el",
+"inicio": 82.743,
+"fin": 82.823
+},
+{
+"texto": "de",
+"inicio": 82.823,
+"fin": 82.883
+},
+{
+"texto": "Inteligencia",
+"inicio": 82.883,
+"fin": 83.393
+},
+{
+"texto": "Artificial,",
+"inicio": 83.393,
+"fin": 83.993
+},
+{
+"texto": "obviamente",
+"inicio": 84.113,
+"fin": 84.533
+},
+{
+"texto": "conectado",
+"inicio": 84.533,
+"fin": 84.98
+},
+{
+"texto": "con",
+"inicio": 84.983,
+"fin": 85.098
+},
+{
+"texto": "la",
+"inicio": 85.098,
+"fin": 85.163
+},
+{
+"texto": "metodología",
+"inicio": 85.163,
+"fin": 85.703
+},
+{
+"texto": "BIM,",
+"inicio": 85.703,
+"fin": 85.933
+},
+{
+"texto": "entendemos",
+"inicio": 85.983,
+"fin": 86.583
+},
+{
+"texto": "que",
+"inicio": 86.583,
+"fin": 86.823
+},
+{
+"texto": "también",
+"inicio": 86.883,
+"fin": 87.183
+},
+{
+"texto": "la",
+"inicio": 87.213,
+"fin": 87.303
+},
+{
+"texto": "transformación",
+"inicio": 87.303,
+"fin": 87.903
+},
+{
+"texto": "digital",
+"inicio": 87.903,
+"fin": 88.323
+},
+{
+"texto": "que",
+"inicio": 88.323,
+"fin": 88.593
+},
+{
+"texto": "ha",
+"inicio": 88.623,
+"fin": 88.743
+},
+{
+"texto": "vivido",
+"inicio": 88.743,
+"fin": 89.043
+},
+{
+"texto": "el",
+"inicio": 89.043,
+"fin": 89.103
+},
+{
+"texto": "mundo,",
+"inicio": 89.103,
+"fin": 89.523
+},
+{
+"texto": "que",
+"inicio": 89.523,
+"fin": 89.746
+},
+{
+"texto": "no",
+"inicio": 89.746,
+"fin": 89.968
+},
+{
+"texto": "es",
+"inicio": 89.968,
+"fin": 90.052
+},
+{
+"texto": "solo",
+"inicio": 90.052,
+"fin": 90.243
+},
+{
+"texto": "el",
+"inicio": 90.243,
+"fin": 90.303
+},
+{
+"texto": "país",
+"inicio": 90.303,
+"fin": 90.632
+},
+{
+"texto": "sino",
+"inicio": 90.633,
+"fin": 90.772
+},
+{
+"texto": "el",
+"inicio": 90.772,
+"fin": 90.834
+},
+{
+"texto": "mundo,",
+"inicio": 90.834,
+"fin": 91.233
+},
+{
+"texto": "a",
+"inicio": 91.35,
+"fin": 91.44
+},
+{
+"texto": "través",
+"inicio": 91.44,
+"fin": 91.68
+},
+{
+"texto": "de",
+"inicio": 91.68,
+"fin": 91.74
+},
+{
+"texto": "la",
+"inicio": 91.74,
+"fin": 91.8
+},
+{
+"texto": "Inteligencia",
+"inicio": 91.8,
+"fin": 92.25
+},
+{
+"texto": "Artificial",
+"inicio": 92.25,
+"fin": 92.73
+},
+{
+"texto": "se",
+"inicio": 92.73,
+"fin": 92.82
+},
+{
+"texto": "han",
+"inicio": 92.82,
+"fin": 92.88
+},
+{
+"texto": "mejorado",
+"inicio": 92.88,
+"fin": 93.3
+},
+{
+"texto": "muchos",
+"inicio": 93.3,
+"fin": 93.538
+},
+{
+"texto": "procesos,",
+"inicio": 93.54,
+"fin": 93.96
+},
+{
+"texto": "que",
+"inicio": 93.96,
+"fin": 94.084
+},
+{
+"texto": "no",
+"inicio": 94.153,
+"fin": 94.333
+},
+{
+"texto": "es",
+"inicio": 94.333,
+"fin": 94.513
+},
+{
+"texto": "confiar",
+"inicio": 94.71,
+"fin": 95.07
+},
+{
+"texto": "totalmente",
+"inicio": 95.07,
+"fin": 95.55
+},
+{
+"texto": "en",
+"inicio": 95.55,
+"fin": 95.61
+},
+{
+"texto": "ella,",
+"inicio": 95.61,
+"fin": 95.79
+},
+{
+"texto": "pero",
+"inicio": 95.79,
+"fin": 96.0
+},
+{
+"texto": "sí",
+"inicio": 96.0,
+"fin": 96.177
+},
+{
+"texto": "usarla",
+"inicio": 96.191,
+"fin": 96.6
+},
+{
+"texto": "como",
+"inicio": 96.6,
+"fin": 96.81
+},
+{
+"texto": "herramienta",
+"inicio": 96.81,
+"fin": 97.14
+},
+{
+"texto": "y",
+"inicio": 97.14,
+"fin": 97.2
+},
+{
+"texto": "apoyo",
+"inicio": 97.2,
+"fin": 97.567
+},
+{
+"texto": "para",
+"inicio": 97.567,
+"fin": 98.007
+},
+{
+"texto": "gestionar",
+"inicio": 98.127,
+"fin": 98.757
+},
+{
+"texto": "eficientemente",
+"inicio": 99.177,
+"fin": 99.987
+},
+{
+"texto": "todos",
+"inicio": 99.987,
+"fin": 100.257
+},
+{
+"texto": "nuestros",
+"inicio": 100.257,
+"fin": 100.587
+},
+{
+"texto": "procesos",
+"inicio": 100.587,
+"fin": 101.067
+},
+{
+"texto": "unidos",
+"inicio": 101.087,
+"fin": 101.477
+},
+{
+"texto": "y",
+"inicio": 101.477,
+"fin": 101.527
+},
+{
+"texto": "articulados",
+"inicio": 101.507,
+"fin": 102.017
+},
+{
+"texto": "con",
+"inicio": 102.047,
+"fin": 102.1
+},
+{
+"texto": "la",
+"inicio": 102.1,
+"fin": 102.167
+},
+{
+"texto": "metodología",
+"inicio": 102.167,
+"fin": 102.677
+},
+{
+"texto": "BIM.",
+"inicio": 102.677,
+"fin": 102.887
+},
+{
+"texto": "En",
+"inicio": 102.9,
+"fin": 102.95
+},
+{
+"texto": "cuanto",
+"inicio": 102.94,
+"fin": 103.21
+},
+{
+"texto": "al",
+"inicio": 103.21,
+"fin": 103.27
+},
+{
+"texto": "proceso,",
+"inicio": 103.27,
+"fin": 103.96
+},
+{
+"texto": "estuvimos",
+"inicio": 104.8,
+"fin": 105.19
+},
+{
+"texto": "en",
+"inicio": 105.19,
+"fin": 105.28
+},
+{
+"texto": "el",
+"inicio": 105.28,
+"fin": 105.37
+},
+{
+"texto": "instituto",
+"inicio": 105.37,
+"fin": 105.76
+},
+{
+"texto": "muy",
+"inicio": 105.76,
+"fin": 105.88
+},
+{
+"texto": "contentos",
+"inicio": 105.88,
+"fin": 106.33
+},
+{
+"texto": "con",
+"inicio": 106.33,
+"fin": 106.48
+},
+{
+"texto": "todo",
+"inicio": 106.48,
+"fin": 106.596
+},
+{
+"texto": "el",
+"inicio": 106.596,
+"fin": 106.654
+},
+{
+"texto": "acompañamiento",
+"inicio": 106.657,
+"fin": 107.29
+},
+{
+"texto": "que",
+"inicio": 107.29,
+"fin": 107.38
+},
+{
+"texto": "recibimos",
+"inicio": 107.38,
+"fin": 107.8
+},
+{
+"texto": "por",
+"inicio": 107.8,
+"fin": 107.98
+},
+{
+"texto": "parte",
+"inicio": 107.98,
+"fin": 108.34
+},
+{
+"texto": "de",
+"inicio": 108.34,
+"fin": 108.46
+},
+{
+"texto": "Ascend,",
+"inicio": 108.46,
+"fin": 108.82
+},
+{
+"texto": "Sara",
+"inicio": 109.133,
+"fin": 109.463
+},
+{
+"texto": "principalmente",
+"inicio": 109.463,
+"fin": 110.213
+},
+{
+"texto": "que",
+"inicio": 110.213,
+"fin": 110.303
+},
+{
+"texto": "era",
+"inicio": 110.303,
+"fin": 110.423
+},
+{
+"texto": "nuestro",
+"inicio": 110.424,
+"fin": 110.753
+},
+{
+"texto": "primer",
+"inicio": 110.753,
+"fin": 111.053
+},
+{
+"texto": "contacto",
+"inicio": 111.053,
+"fin": 111.743
+},
+{
+"texto": "para",
+"inicio": 111.767,
+"fin": 111.947
+},
+{
+"texto": "poder",
+"inicio": 111.947,
+"fin": 112.217
+},
+{
+"texto": "atender",
+"inicio": 112.217,
+"fin": 112.937
+},
+{
+"texto": "todas",
+"inicio": 112.937,
+"fin": 113.297
+},
+{
+"texto": "las",
+"inicio": 113.297,
+"fin": 113.597
+},
+{
+"texto": "inquietudes,",
+"inicio": 113.597,
+"fin": 114.434
+},
+{
+"texto": "las",
+"inicio": 114.436,
+"fin": 114.556
+},
+{
+"texto": "necesidades",
+"inicio": 114.556,
+"fin": 115.127
+},
+{
+"texto": "de",
+"inicio": 115.127,
+"fin": 115.217
+},
+{
+"texto": "nuestros",
+"inicio": 115.217,
+"fin": 115.547
+},
+{
+"texto": "funcionarios,",
+"inicio": 115.547,
+"fin": 116.4
+},
+{
+"texto": "poder",
+"inicio": 116.4,
+"fin": 116.72
+},
+{
+"texto": "responder",
+"inicio": 116.72,
+"fin": 117.2
+},
+{
+"texto": "en",
+"inicio": 117.2,
+"fin": 117.29
+},
+{
+"texto": "el",
+"inicio": 117.29,
+"fin": 117.38
+},
+{
+"texto": "menor",
+"inicio": 117.38,
+"fin": 117.65
+},
+{
+"texto": "tiempo",
+"inicio": 117.65,
+"fin": 117.95
+},
+{
+"texto": "posible",
+"inicio": 117.95,
+"fin": 118.73
+},
+{
+"texto": "lo",
+"inicio": 119.223,
+"fin": 119.343
+},
+{
+"texto": "que",
+"inicio": 119.343,
+"fin": 119.493
+},
+{
+"texto": "necesitaran",
+"inicio": 119.493,
+"fin": 120.267
+},
+{
+"texto": "para",
+"inicio": 120.267,
+"fin": 120.497
+},
+{
+"texto": "poder",
+"inicio": 120.497,
+"fin": 120.827
+},
+{
+"texto": "avanzar",
+"inicio": 120.827,
+"fin": 121.337
+},
+{
+"texto": "en",
+"inicio": 121.337,
+"fin": 121.457
+},
+{
+"texto": "los",
+"inicio": 121.457,
+"fin": 121.607
+},
+{
+"texto": "cursos,",
+"inicio": 121.607,
+"fin": 122.177
+},
+{
+"texto": "en",
+"inicio": 122.179,
+"fin": 122.297
+},
+{
+"texto": "las",
+"inicio": 122.297,
+"fin": 122.447
+},
+{
+"texto": "plataformas,",
+"inicio": 122.447,
+"fin": 123.287
+},
+{
+"texto": "en",
+"inicio": 123.287,
+"fin": 123.377
+},
+{
+"texto": "el",
+"inicio": 123.377,
+"fin": 123.467
+},
+{
+"texto": "desarrollo",
+"inicio": 123.467,
+"fin": 123.977
+},
+{
+"texto": "como",
+"inicio": 123.977,
+"fin": 124.187
+},
+{
+"texto": "tal",
+"inicio": 124.187,
+"fin": 124.427
+},
+{
+"texto": "de",
+"inicio": 124.427,
+"fin": 124.633
+},
+{
+"texto": "los",
+"inicio": 124.773,
+"fin": 124.893
+},
+{
+"texto": "cursos",
+"inicio": 124.893,
+"fin": 125.193
+},
+{
+"texto": "que",
+"inicio": 125.193,
+"fin": 125.313
+},
+{
+"texto": "realizamos",
+"inicio": 125.313,
+"fin": 125.823
+},
+{
+"texto": "en",
+"inicio": 125.823,
+"fin": 125.883
+},
+{
+"texto": "la",
+"inicio": 125.883,
+"fin": 125.973
+},
+{
+"texto": "entidad.",
+"inicio": 125.973,
+"fin": 126.3
+},
+{
+"texto": "Y",
+"inicio": 126.393,
+"fin": 126.489
+},
+{
+"texto": "hoy",
+"inicio": 126.489,
+"fin": 126.6
+},
+{
+"texto": "estamos",
+"inicio": 126.602,
+"fin": 126.99
+},
+{
+"texto": "aquí,",
+"inicio": 126.99,
+"fin": 127.53
+},
+{
+"texto": "en",
+"inicio": 127.65,
+"fin": 127.77
+},
+{
+"texto": "nuestro",
+"inicio": 127.77,
+"fin": 128.16
+},
+{
+"texto": "día",
+"inicio": 128.16,
+"fin": 128.4
+},
+{
+"texto": "de",
+"inicio": 128.401,
+"fin": 128.49
+},
+{
+"texto": "clausura,",
+"inicio": 128.49,
+"fin": 129.15
+},
+{
+"texto": "donde",
+"inicio": 129.207,
+"fin": 129.387
+},
+{
+"texto": "logramos",
+"inicio": 129.387,
+"fin": 130.197
+},
+{
+"texto": "la",
+"inicio": 130.677,
+"fin": 130.797
+},
+{
+"texto": "participación",
+"inicio": 130.797,
+"fin": 131.487
+},
+{
+"texto": "de",
+"inicio": 131.487,
+"fin": 131.547
+},
+{
+"texto": "los",
+"inicio": 131.547,
+"fin": 131.697
+},
+{
+"texto": "funcionarios",
+"inicio": 131.697,
+"fin": 132.367
+},
+{
+"texto": "que",
+"inicio": 132.387,
+"fin": 132.446
+},
+{
+"texto": "asistieron",
+"inicio": 132.446,
+"fin": 132.927
+},
+{
+"texto": "a",
+"inicio": 132.927,
+"fin": 133.017
+},
+{
+"texto": "cada",
+"inicio": 133.017,
+"fin": 133.287
+},
+{
+"texto": "uno",
+"inicio": 133.287,
+"fin": 133.467
+},
+{
+"texto": "de",
+"inicio": 133.467,
+"fin": 133.527
+},
+{
+"texto": "los",
+"inicio": 133.527,
+"fin": 133.707
+},
+{
+"texto": "cursos,",
+"inicio": 133.707,
+"fin": 134.457
+},
+{
+"texto": "recibieron",
+"inicio": 134.57,
+"fin": 135.11
+},
+{
+"texto": "su",
+"inicio": 135.11,
+"fin": 135.26
+},
+{
+"texto": "diploma,",
+"inicio": 135.26,
+"fin": 135.86
+},
+{
+"texto": "estuvimos",
+"inicio": 135.86,
+"fin": 136.19
+},
+{
+"texto": "acompañados",
+"inicio": 136.19,
+"fin": 136.79
+},
+{
+"texto": "también",
+"inicio": 136.79,
+"fin": 137.121
+},
+{
+"texto": "de",
+"inicio": 137.121,
+"fin": 137.18
+},
+{
+"texto": "nuestro",
+"inicio": 137.184,
+"fin": 137.509
+},
+{
+"texto": "Subdirector",
+"inicio": 137.572,
+"fin": 138.02
+},
+{
+"texto": "Técnico",
+"inicio": 138.02,
+"fin": 138.38
+},
+{
+"texto": "de",
+"inicio": 138.38,
+"fin": 138.44
+},
+{
+"texto": "Recursos",
+"inicio": 138.44,
+"fin": 138.86
+},
+{
+"texto": "Humanos,",
+"inicio": 138.86,
+"fin": 139.26
+},
+{
+"texto": "Rodríguez,",
+"inicio": 139.477,
+"fin": 140.167
+},
+{
+"texto": "y",
+"inicio": 140.207,
+"fin": 140.327
+},
+{
+"texto": "de",
+"inicio": 140.327,
+"fin": 140.447
+},
+{
+"texto": "todo",
+"inicio": 140.447,
+"fin": 140.687
+},
+{
+"texto": "el",
+"inicio": 140.687,
+"fin": 140.747
+},
+{
+"texto": "equipo",
+"inicio": 140.747,
+"fin": 141.107
+},
+{
+"texto": "de",
+"inicio": 141.107,
+"fin": 141.257
+},
+{
+"texto": "Ascend",
+"inicio": 141.257,
+"fin": 141.737
+},
+{
+"texto": "que",
+"inicio": 142.007,
+"fin": 142.127
+},
+{
+"texto": "nos",
+"inicio": 142.127,
+"fin": 142.307
+},
+{
+"texto": "acompañó",
+"inicio": 142.307,
+"fin": 142.847
+},
+{
+"texto": "durante",
+"inicio": 142.847,
+"fin": 143.177
+},
+{
+"texto": "todo",
+"inicio": 143.177,
+"fin": 143.357
+},
+{
+"texto": "el",
+"inicio": 143.357,
+"fin": 143.447
+},
+{
+"texto": "proceso.",
+"inicio": 143.447,
+"fin": 143.957
+},
+{
+"texto": "Todo",
+"inicio": 144.717,
+"fin": 144.987
+},
+{
+"texto": "salió",
+"inicio": 144.987,
+"fin": 145.227
+},
+{
+"texto": "muy",
+"inicio": 145.227,
+"fin": 145.377
+},
+{
+"texto": "bien",
+"inicio": 145.377,
+"fin": 145.767
+},
+{
+"texto": "y",
+"inicio": 145.767,
+"fin": 146.157
+},
+{
+"texto": "la",
+"inicio": 146.187,
+"fin": 146.367
+},
+{
+"texto": "gente",
+"inicio": 146.367,
+"fin": 146.577
+},
+{
+"texto": "se",
+"inicio": 146.577,
+"fin": 146.697
+},
+{
+"texto": "fue",
+"inicio": 146.697,
+"fin": 146.847
+},
+{
+"texto": "muy",
+"inicio": 146.847,
+"fin": 147.087
+},
+{
+"texto": "contenta.",
+"inicio": 147.087,
+"fin": 147.657
+},
+{
+"texto": "También",
+"inicio": 147.82,
+"fin": 148.091
+},
+{
+"texto": "felicitar",
+"inicio": 148.163,
+"fin": 148.733
+},
+{
+"texto": "a",
+"inicio": 148.823,
+"fin": 148.913
+},
+{
+"texto": "todos",
+"inicio": 148.913,
+"fin": 149.363
+},
+{
+"texto": "estos",
+"inicio": 149.423,
+"fin": 149.753
+},
+{
+"texto": "funcionarios",
+"inicio": 149.753,
+"fin": 150.323
+},
+{
+"texto": "que",
+"inicio": 150.323,
+"fin": 150.473
+},
+{
+"texto": "lograron",
+"inicio": 150.473,
+"fin": 151.103
+},
+{
+"texto": "eficientemente",
+"inicio": 151.913,
+"fin": 152.544
+},
+{
+"texto": "culminar",
+"inicio": 152.62,
+"fin": 153.19
+},
+{
+"texto": "el",
+"inicio": 153.25,
+"fin": 153.37
+},
+{
+"texto": "curso",
+"inicio": 153.37,
+"fin": 153.79
+},
+{
+"texto": "con",
+"inicio": 153.867,
+"fin": 154.077
+},
+{
+"texto": "sus",
+"inicio": 154.077,
+"fin": 154.527
+},
+{
+"texto": "certificados",
+"inicio": 154.587,
+"fin": 155.487
+},
+{
+"texto": "y",
+"inicio": 155.52,
+"fin": 155.94
+},
+{
+"texto": "nosotros",
+"inicio": 156.32,
+"fin": 156.8
+},
+{
+"texto": "como",
+"inicio": 156.852,
+"fin": 156.973
+},
+{
+"texto": "entidad",
+"inicio": 156.975,
+"fin": 157.363
+},
+{
+"texto": "vamos",
+"inicio": 157.363,
+"fin": 157.633
+},
+{
+"texto": "a",
+"inicio": 157.633,
+"fin": 157.693
+},
+{
+"texto": "seguir",
+"inicio": 157.693,
+"fin": 158.143
+},
+{
+"texto": "impulsando",
+"inicio": 158.773,
+"fin": 159.553
+},
+{
+"texto": "al",
+"inicio": 160.2,
+"fin": 160.35
+},
+{
+"texto": "distrito",
+"inicio": 160.35,
+"fin": 160.92
+},
+{
+"texto": "y",
+"inicio": 160.963,
+"fin": 161.173
+},
+{
+"texto": "también",
+"inicio": 161.267,
+"fin": 161.767
+},
+{
+"texto": "de",
+"inicio": 161.887,
+"fin": 162.097
+},
+{
+"texto": "mano",
+"inicio": 162.097,
+"fin": 162.367
+},
+{
+"texto": "al",
+"inicio": 162.859,
+"fin": 163.013
+},
+{
+"texto": "país",
+"inicio": 163.073,
+"fin": 163.537
+},
+{
+"texto": "en",
+"inicio": 163.567,
+"fin": 163.627
+},
+{
+"texto": "esta",
+"inicio": 163.627,
+"fin": 163.837
+},
+{
+"texto": "metodología",
+"inicio": 163.837,
+"fin": 164.437
+},
+{
+"texto": "BIM",
+"inicio": 164.437,
+"fin": 164.707
+},
+{
+"texto": "que",
+"inicio": 164.767,
+"fin": 165.097
+},
+{
+"texto": "como",
+"inicio": 165.1,
+"fin": 165.34
+},
+{
+"texto": "dije",
+"inicio": 165.34,
+"fin": 165.636
+},
+{
+"texto": "día",
+"inicio": 165.636,
+"fin": 165.932
+},
+{
+"texto": "a",
+"inicio": 165.932,
+"fin": 166.227
+},
+{
+"texto": "día",
+"inicio": 166.227,
+"fin": 166.523
+},
+{
+"texto": "va",
+"inicio": 166.523,
+"fin": 166.654
+},
+{
+"texto": "evolucionando",
+"inicio": 166.96,
+"fin": 167.5
+},
+{
+"texto": "mucho",
+"inicio": 167.5,
+"fin": 167.71
+},
+{
+"texto": "más",
+"inicio": 167.71,
+"fin": 167.92
+}
+]
+}

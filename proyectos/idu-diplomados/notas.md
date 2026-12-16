@@ -1,0 +1,28 @@
+# Testimonios IDU: diplomados BIM y BIM + IA con Ascend
+
+## Lo que pidió el creador
+- Vertical, con el guion «Vídeos DICIEMBRE 26 - IDU» tal cual (tramos, orden y tiempos), con Astrid Intro y Video 1–4.
+- Colores del manual de Ascend (#7723AE, #F77E00, #009CEC, #091543); letra Ubuntu (no Montserrat).
+- Limpiar el audio; quitar muletillas y silencios («puede que quede más corto»).
+- Subtítulos de 3 o 4 palabras por línea, sin llegar a los bordes; logos de Ascend e IDU.
+- Cierre con el logo de Ascend. «Astrid González», con tilde.
+- Música de fondo de Magnific: pendiente (la cuenta tiene 6 créditos; una pista de 3 min cuesta 160 con Lyria 3 Pro).
+
+## Cómo está hecho
+- `fuentes/montar.py`: tramos del guion → cortes solo en silencios reales (energía) y en las muletillas («bueno»,
+  «pues», «ya», «digamos que», «eh», y la repetición «o le sirve mucho») → audio limpio (paso alto, reducción de
+  ruido, de-esser, compresión; -16 LUFS) → `medios/base.mp4` + `medios/voz.mp3` + `palabras.json` + `cortes.json`.
+- Texto: Whisper (medium, local). Tiempos de palabra: Vosk (es small), mucho más precisos; emparejados palabra a palabra.
+- `fuentes/subs.py` → `subtitulos.txt` (≤ 4 palabras, clave de marca con recuadro naranja).
+- `video.tsx`: encuadre alterno en cada corte (tapa el salto), logos arriba, rótulos de nombre, textos de apoyo del
+  guion, cortinilla con las franjas diagonales del manual entre momentos, cierre con el logo.
+
+## Lo que falló y por qué
+- Los MP4 traen el audio ~0,3 s más tarde que el vídeo: los primeros cortes caían 0,3 s antes (muletillas a medias,
+  palabras cortadas). Ahora se suma el start_time del audio al cortar.
+- Los tiempos de palabra de Whisper fallan ±0,2 s: cortar muletillas con ellos se comía palabras. Por eso Vosk.
+- Cortar en todo hueco de energía partía palabras con «s» suave («Recursos»): un hueco < 0,35 s dentro de una palabra
+  no se corta.
+- Los tramos del guion se ajustan a frase: el gancho corta tras «…Desarrollo Urbano» (no a mitad), el tramo 4 acaba
+  en «avanzar», el 5 empieza en «También felicitar» y se quita el «Gracias» de Astrid.
+- Queda un «pues ya» pegado en video_4 (≈ 1:14) que no se puede cortar sin comerse «se empiecen».

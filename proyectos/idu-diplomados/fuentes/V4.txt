@@ -1,0 +1,14 @@
+[0.00-6.66] Bueno, habilidades que nuestros funcionarios adquirieron con estos dos cursos. Primero,
+[7.50-12.32] pues tenemos que entender la metodología BIM, cómo valga la redundancia una metodología
+[12.32-19.30] que vuelve mucho más eficientes los procesos en la centralización, cómo va el flujo
+[19.30-24.12] de trabajo y la centralización de la información en el CE, que no importa si no son arquitectos
+[24.12-29.18] y no son ingenieros, ya nosotros como entidad vamos a manejar todos nuestros proyectos
+[29.84-35.24] centralizados en un centro común de datos. Entonces, es importante que esas habilidades
+[35.24-39.90] ya adquiridas a través de estos diplomados, pues ya se empiecen a aplicar en la gestión
+[39.90-44.86] de información dentro de esos centros comunes de datos. También, habilidades que a través
+[44.86-48.82] del otro curso que fue el de Inteligencia Artificial, obviamente conectado con la
+[48.82-52.86] metodología BIM, pues entendemos que también la transformación digital que ha
+[52.86-57.64] vivido el mundo, que no es solo el país sino el mundo, ya a través de la
+[57.64-62.02] Inteligencia Artificial se han mejorado muchos procesos, que pues no es compiar
+[62.02-65.88] totalmente en ella, pero sí usarla como herramienta y apoyo para gestionar
+[66.40-70.82] eficientemente todos nuestros procesos unidos y articulados con la metodología BIM.

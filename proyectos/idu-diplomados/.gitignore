@@ -1,0 +1,6 @@
+# los medios pesados no van al repositorio (se regeneran con fuentes/montar.py desde los vídeos originales)
+fuentes/*.mp4
+fuentes/*.mp3
+fuentes/_trozos/
+medios/base.mp4
+medios/voz.mp3

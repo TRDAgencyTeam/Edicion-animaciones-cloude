@@ -1,0 +1,10 @@
+{
+  "titulo": "Testimonios IDU: diplomados BIM y BIM + IA con Ascend",
+  "fps": 30,
+  "duracion": 171.23,
+  "adelanto": 0.05,
+  "subtitulo": false,
+  "voz": {
+    "nota": "sin voz generada: la voz son las entrevistas (medios/voz.mp3, montada por fuentes/montar.py)"
+  }
+}
