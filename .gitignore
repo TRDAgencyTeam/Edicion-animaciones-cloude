@@ -1,3 +1,9 @@
 node_modules/
 .env.local
 **/revision/
+proyectos/*/medios/*.mp4
+proyectos/*/medios/*.wav
+proyectos/*/medios/*.mp3
+proyectos/*/medios/stock_raw/
+salida/*.mp4
+proyectos/*/voz.cruda.mp3

@@ -44,7 +44,9 @@ const serveUrl = await bundle({
   }),
 });
 const inputProps = { datos: { ...p.datos, sinSubtitulos: flag("--sin-subtitulos"), zonas: flag("--zonas") } };
-const composition = await selectComposition({ serveUrl, id: "video", inputProps });
+// REMOTION_CHROME: otro Chrome (por ejemplo, uno que confíe en el certificado de un proxy); sin ella, el del motor
+const browserExecutable = process.env.REMOTION_CHROME || null;
+const composition = await selectComposition({ serveUrl, id: "video", inputProps, browserExecutable });
 const chromiumOptions = flag("--cpu") ? {} : { gl: "angle" };
 const scale = flag("--mitad") ? 0.5 : 1;
 const revision = path.join(p.dir, "revision");
@@ -57,7 +59,7 @@ if (opt("--fotos")) {
   for (const s of opt("--fotos").split(",").map(Number)) {
     const frame = Math.min(composition.durationInFrames - 1, Math.round(s * composition.fps));
     const output = path.join(out, `t_${s.toFixed(2).padStart(6, "0")}.png`);
-    await renderStill({ serveUrl, composition, inputProps, chromiumOptions, frame, output, scale });
+    await renderStill({ serveUrl, composition, inputProps, chromiumOptions, browserExecutable, frame, output, scale });
     hechas.push({ s, output });
     console.log(output);
   }
@@ -70,7 +72,7 @@ if (opt("--fotos")) {
     : undefined;
   const t0 = Date.now();
   await renderMedia({
-    serveUrl, composition, inputProps, chromiumOptions, scale, frameRange,
+    serveUrl, composition, inputProps, chromiumOptions, browserExecutable, scale, frameRange,
     outputLocation: crudo,
     codec: "h264", crf: 16, pixelFormat: "yuv420p", x264Preset: "slow",
     concurrency: Number(opt("--hilos") ?? 4),
