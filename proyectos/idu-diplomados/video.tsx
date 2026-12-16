@@ -73,13 +73,10 @@ const PlanoApoyo: React.FC<{ a: ApoyoPlano }> = ({ a }) => {
       </Sequence>
     );
   } else if (a.src.endsWith("foto3.jpg")) {
-    // la foto de grupo es apaisada: entera sobre la misma foto desenfocada, para que salgan todos
-    dentro = (
-      <AbsoluteFill>
-        <Img src={staticFile(a.src)} style={{ position: "absolute", height: H, left: "50%", transform: "translateX(-50%) scale(1.15)", filter: "blur(28px) brightness(0.55)" }} />
-        <Img src={staticFile(a.src)} style={{ position: "absolute", width: W, top: 520, transform: `scale(${1.0 + 0.05 * p})`, boxShadow: "0 20px 60px rgba(0,0,0,0.5)" }} />
-      </AbsoluteFill>
-    );
+    // la foto de grupo llena la pantalla y la recorre de lado a lado, para que salgan todos
+    const ancho = (H / 1501) * 2000;
+    const x = interpolate(Easing.inOut(Easing.sin)(p), [0, 1], a.sentido > 0 ? [0, W - ancho] : [W - ancho, 0]);
+    dentro = <Img src={staticFile(a.src)} style={{ position: "absolute", height: H, width: ancho, left: 0, transform: `translateX(${x}px)` }} />;
   } else {
     // vertical: llena la pantalla y se acerca despacio; apaisada: llena el alto y recorre de lado
     const apaisada = /foto[456]\.jpg$/.test(a.src);
@@ -186,16 +183,27 @@ const Linea: React.FC = () => {
   if (!b || f / fps >= FIN_VOZ - 0.1) return null;
   const ws = b.palabras.map((i) => palabras[i]);
   const letras = ws.reduce((n, w) => n + w.texto.length, 0) + ws.length - 1 + (ws.some((w) => w.clave) ? 1.2 : 0);
+  // las palabras clave seguidas («Inteligencia Artificial») van en un solo recuadro; el signo final queda fuera
+  const grupos: { texto: string; clave: boolean }[] = [];
+  ws.forEach((w, k) => {
+    const prev = grupos[grupos.length - 1];
+    if (w.clave && prev?.clave && !/[.,;:?!]$/.test(prev.texto)) prev.texto += " " + w.texto;
+    else grupos.push({ texto: w.texto, clave: !!w.clave });
+  });
+  for (let k = grupos.length - 1; k >= 0; k--) {
+    const m = grupos[k].clave ? grupos[k].texto.match(/^(.*?)([.,;:?!]+)$/) : null;
+    if (m) { grupos[k].texto = m[1]; grupos.splice(k + 1, 0, { texto: m[2], clave: false }); }
+  }
   const tam = Math.min(66, Math.floor(880 / (letras * 0.6)));  // que no llegue a los bordes
   const e = interpolate(f, [b.desde, b.desde + 4], [0, 1], { ...clamp, easing: suave });
   const sale = interpolate(f, [b.hasta - 3, b.hasta], [1, 0], clamp);
   return (
     <div style={{ position: "absolute", left: 0, right: 0, top: 1290, display: "flex", justifyContent: "center", fontFamily: UBUNTU, fontWeight: 700, fontSize: tam, lineHeight: `${tam * 1.3}px`, whiteSpace: "nowrap", opacity: e * sale, transform: `translateY(${(1 - e) * 14}px)` }}>
-      {ws.map((w, k) => (
-        <span key={k} style={{ marginLeft: k ? tam * 0.26 : 0, ...(w.clave
+      {grupos.map((g, k) => (
+        <span key={k} style={{ marginLeft: k && !/^[.,;:?!]+$/.test(g.texto) ? tam * 0.26 : k ? tam * 0.04 : 0, ...(g.clave
           ? { background: C.naranja, color: "#fff", padding: `0 ${tam * 0.2}px`, borderRadius: 6, boxShadow: "0 6px 18px rgba(0,0,0,0.3)" }
           : { color: "#fff", WebkitTextStroke: `7px ${C.noche}`, paintOrder: "stroke fill", textShadow: "0 4px 14px rgba(0,0,0,0.5)" }) }}>
-          {w.texto}
+          {g.texto}
         </span>
       ))}
     </div>

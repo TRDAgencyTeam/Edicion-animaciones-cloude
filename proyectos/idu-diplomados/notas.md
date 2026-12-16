@@ -38,3 +38,15 @@
 - Subtítulo propio en video.tsx: una línea de 3 palabras (2 o 4 solo al final de frase) que entra entera, sin cortar
   en «de», «el», «que»; la palabra clave en recuadro naranja. Tamaño ajustado para que no toque los bordes.
 - Fuera los logos de arriba; el logo de Ascend del cierre se queda.
+
+## Ronda 3 (pedido: cada apoyo una vez, puntuación, estabilizar, conceptos enteros, foto de grupo, más cara a Astrid)
+- Estabilizado con vidstab en dos pasadas (smoothing 45, zoom fijo óptimo por clip): entrevistas en fuentes/X.estable.mp4
+  (montar.py toma de ahí la imagen y el sonido del original) y los vídeos de apoyo en medios/apoyo/.
+- apoyos.py: cada plano de apoyo una sola vez (4 vídeos + 10 fotos), en la ventana que tapa más saltos; 36/55 tapados,
+  el resto con fundido. Cara obligada 4 s cuando cambia la persona (Astrid ya no se corta enseguida) y 2,5 s al abrir
+  un momento.
+- Puntuación: fuentes/puntuado.txt (texto revisado a mano, mismas palabras que la voz) → subs.py. El punto abre bloque
+  nuevo («…a avanzar.» / «Habilidades que…»).
+- Conceptos enteros resaltados y sin partir: Inteligencia Artificial, metodología BIM, transformación digital, flujo
+  de trabajo, centro común de datos…
+- Foto de grupo: llena la pantalla y se recorre de lado a lado.

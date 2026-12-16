@@ -191,7 +191,9 @@ for k, p in enumerate(plan):
     # el audio de cada archivo empieza ~0,3 s después que el vídeo: los tiempos de análisis son del audio
     off = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=start_time", "-of", "csv=p=0", os.path.join(AQUI, p["f"] + ".mp4")], capture_output=True, text=True).stdout.strip())
     af = f"atrim=0:{dur:.4f},{LIMPIA},afade=t=in:d=0.015,afade=t=out:st={dur-0.015:.4f}:d=0.015,apad=whole_dur={dur:.4f}"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{p['ini'] + off:.3f}", "-i", os.path.join(AQUI, p["f"] + ".mp4"), "-t", f"{dur:.4f}",
+    # la imagen sale de la versión estabilizada (X.estable.mp4, mismo reloj que el vídeo original); el sonido, del original
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{p['ini'] + off:.3f}", "-i", os.path.join(AQUI, p["f"] + ".estable.mp4"),
+                    "-ss", f"{p['ini'] + off:.3f}", "-i", os.path.join(AQUI, p["f"] + ".mp4"), "-map", "0:v", "-map", "1:a", "-t", f"{dur:.4f}",
                     "-vf", "scale=1080:1920:flags=lanczos,fps=30,setsar=1", "-af", af, "-ar", "48000", "-ac", "1",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", "-frames:v", str(frames), out.replace(".mp4", ".mov")], check=True)
     lista.append(out.replace(".mp4", ".mov"))
@@ -202,6 +204,8 @@ for k, p in enumerate(plan):
             txt = re.sub(r"[\w]+", ARREGLOS[normal(txt)], txt, count=1)
         if x.get("primera"):
             txt = txt[:1].upper() + txt[1:]
+            if pal_out and not re.search(r"[.?!]$", pal_out[-1]["texto"]):
+                pal_out[-1]["texto"] = re.sub(r"[,;:]?$", ".", pal_out[-1]["texto"], count=1)
         pal_out.append({"texto": txt, "inicio": round(t + max(0, x["start"] - p["ini"]), 3), "fin": round(t + min(dur, x["end"] - p["ini"]), 3)})
     t += dur
 
