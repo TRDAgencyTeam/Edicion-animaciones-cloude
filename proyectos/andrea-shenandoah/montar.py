@@ -5,7 +5,9 @@ B="/tmp/claude-0/s/821279764828/scratchpad/build"; os.makedirs(B,exist_ok=True)
 FONT="/home/user/Edicion-animaciones-cloude/motor/letra/Figtree-Bold.ttf"
 OUT=sys.argv[1]
 XF=0.6
-segs=[(3.0,12.9),(13.1,14.4),(24.0,35.0),(38.0,46.0),(133.0,141.0),(56.0,67.0)]
+# cortada a la música (inicio 2.72 s de la pista): fundidos centrados en 8.70, 9.28, 17.92, 24.88, 31.84, 38.66; final 43.30
+segs=[(3.0,12.0),(13.1,14.28),(24.0,33.24),(38.0,45.56),(133.0,140.56),(56.0,63.42),(68.0,72.94)]
+MUS=2.72
 # textos: (inicio, fin, texto, tamaño, y)
 TEXTOS_ANTES=[
  (0.3,6.4,"Casa modelo Shenandoah",72,1150),
@@ -44,7 +46,7 @@ for k,(s,e,t,sz,y) in enumerate(txt):
 fc.append(f"[{prev}]null[vout]")
 mi=gi+1 if txt else gi
 inputs+=["-i",f"{P}/medios/sonidos/background.mp3"]
-fc.append(f"[{mi}:a]atrim=0:{total},asetpts=PTS-STARTPTS,afade=t=in:d=1.2,afade=t=out:st={total-3}:d=3,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[aout]")
+fc.append(f"[{mi}:a]atrim={MUS}:{MUS+total},asetpts=PTS-STARTPTS,afade=t=in:d=0.15,afade=t=out:st={total-2.6}:d=2.6,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[aout]")
 cmd=["ffmpeg","-v","error","-y",*inputs,"-filter_complex",";".join(fc),"-map","[vout]","-map","[aout]","-c:v","libx264","-preset","medium","-crf","18","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart","-t",f"{total}",OUT]
 print("duración",total)
 subprocess.run(cmd,check=True)

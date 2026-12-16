@@ -11,3 +11,6 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - Música: «background music» de ZHRØ (freesound, CC BY 4.0): hay que nombrar al autor en el texto de la publicación. Magnific: solo 6 créditos, la música cuesta 80–960.
 - Montaje con ffmpeg (montar.py), no con Remotion: es vídeo real, sin animación.
 - Correcciones de Valentina: sin textos; dejar entero el plano de la puerta (antes se cortaba feo) y quitar el tramo de pared/consola (8–10 s). Ahora: fachada y puerta 3–12.9 · pasillo 13.1–14.4 · pasillo a comedor y sala 24–35 · cocina 38–46 · habitación 133–141 · patio 56–67. 46 s.
+- Corrección 3 de Valentina: quitar 9–10 s (puerta muy cerca) y que la música suene desde el principio y case con las transiciones.
+  La pista tiene ~2 s de silencio al inicio: ahora empieza en su segundo 2.72, y los fundidos caen en los arranques de frase y compases de la música (≈103 BPM, compás 2.32 s): 8.70, 9.28, 17.92, 24.88, 31.84, 38.66; final 43.30 en compás.
+  En el patio se quitó la columna y las plantas de cerca (64–67 s del material, con un salto que ya trae el original); el cierre es la casa vista desde el jardín (68–72.9).
