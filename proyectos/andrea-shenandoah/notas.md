@@ -14,3 +14,5 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - Corrección 3 de Valentina: quitar 9–10 s (puerta muy cerca) y que la música suene desde el principio y case con las transiciones.
   La pista tiene ~2 s de silencio al inicio: ahora empieza en su segundo 2.72, y los fundidos caen en los arranques de frase y compases de la música (≈103 BPM, compás 2.32 s): 8.70, 9.28, 17.92, 24.88, 31.84, 38.66; final 43.30 en compás.
   En el patio se quitó la columna y las plantas de cerca (64–67 s del material, con un salto que ya trae el original); el cierre es la casa vista desde el jardín (68–72.9).
+- Corrección 4 de Valentina: quitar 7–8 s (pasando la columna del porche) y pasar de la puerta directo al comedor, sin el pasillo.
+  Ahora: fachada 3–10 → salto corto (0,2 s) a la puerta 11–12 a 1/2,2 de velocidad (minterpolate) para sostenerla y que el fundido al comedor siga cayendo en 8,70 → comedor y sala 24–33.82. El resto, igual. 43,3 s.

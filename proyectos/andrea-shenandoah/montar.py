@@ -5,8 +5,10 @@ B="/tmp/claude-0/s/821279764828/scratchpad/build"; os.makedirs(B,exist_ok=True)
 FONT="/home/user/Edicion-animaciones-cloude/motor/letra/Figtree-Bold.ttf"
 OUT=sys.argv[1]
 XF=0.6
-# cortada a la música (inicio 2.72 s de la pista): fundidos centrados en 8.70, 9.28, 17.92, 24.88, 31.84, 38.66; final 43.30
-segs=[(3.0,12.0),(13.1,14.28),(24.0,33.24),(38.0,45.56),(133.0,140.56),(56.0,63.42),(68.0,72.94)]
+# cortada a la música (inicio 2.72 s de la pista): fundidos centrados en 6.90 (salto corto), 8.70, 17.92, 24.88, 31.84, 38.66; final 43.30
+# (inicio, fin, velocidad): la puerta va a 1/2.2 para sostenerla y que el fundido al comedor caiga en 8.70
+segs=[(3.0,10.0,1),(11.0,12.0,1/2.2),(24.0,33.82,1),(38.0,45.56,1),(133.0,140.56,1),(56.0,63.42,1),(68.0,72.94,1)]
+XFS=[0.2,0.6,0.6,0.6,0.6,0.6]
 MUS=2.72
 # textos: (inicio, fin, texto, tamaño, y)
 TEXTOS_ANTES=[
@@ -23,14 +25,16 @@ TEXTOS_ANTES=[
 ]
 txt=[]  # Valentina: sin textos
 inputs=[]; fc=[]
-for i,(a,b) in enumerate(segs):
+for i,(a,b,v) in enumerate(segs):
     inputs+=["-ss",str(a),"-t",str(b-a),"-i",SRC]
-    fc.append(f"[{i}:v]scale=1080:-2:flags=lanczos,crop=1080:1920,fps=30,setsar=1,format=yuv420p,settb=AVTB,setpts=PTS-STARTPTS[v{i}]")
-prev="v0"; off=0; dur=segs[0][1]-segs[0][0]
+    fc.append(f"[{i}:v]scale=1080:-2:flags=lanczos,crop=1080:1920,fps=30,setsar=1,format=yuv420p,settb=AVTB,setpts=PTS-STARTPTS"+(f",setpts=PTS/{v},minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1,settb=AVTB" if v!=1 else "")+f"[v{i}]")
+L=lambda g:(g[1]-g[0])/g[2]
+prev="v0"; off=0; dur=L(segs[0])
 for i in range(1,len(segs)):
-    off=dur-XF
-    fc.append(f"[{prev}][v{i}]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]")
-    prev=f"x{i}"; dur=off+(segs[i][1]-segs[i][0])
+    xf=XFS[i-1]; off=dur-xf
+    fc.append(f"[{prev}][v{i}]xfade=transition=fade:duration={xf}:offset={off:.3f}[x{i}]")
+    print('fundido centro',round(off+xf/2,2))
+    prev=f"x{i}"; dur=off+L(segs[i])
 total=dur
 # degradado para que se lea el texto
 gi=len(segs)
