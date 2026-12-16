@@ -1,6 +1,137 @@
 [
-  { "sonido": "escribir", "en": 0.0, "parte": "ataque", "db": -14, "dura": 0.42, "por": "la pluma acaba de firmar «Papá» en el cheque" },
-  { "sonido": "garabato", "en": { "palabra": "casi", "mas": -0.05 }, "parte": "ataque", "db": -12, "dura": 0.38, "por": "el bolígrafo rojo rodea la cifra" },
-  { "sonido": "escribir", "en": { "palabra": "casi", "mas": 0.32 }, "parte": "ataque", "db": -15, "semitonos": 2, "dura": 0.36, "por": "se escribe «¿de verdad?» al lado" },
-  { "sonido": "garabato", "en": { "palabra": "pesos", "mas": -0.16 }, "parte": "ataque", "db": -14, "semitonos": -2, "dura": 0.3, "por": "se subraya «quinientos millones de pesos»" }
+ {
+  "sonido": "escribir",
+  "en": 0.0,
+  "parte": "ataque",
+  "db": -11,
+  "por": "la pluma acaba de firmar «Papá»",
+  "dura": 0.42
+ },
+ {
+  "sonido": "whoosh",
+  "en": 0.5,
+  "parte": "pico",
+  "db": -13,
+  "por": "la cámara se aleja de la firma y se ve el cheque entero"
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "herencia",
+   "mas": 0.15
+  },
+  "parte": "pico",
+  "db": -16,
+  "por": "la cámara va a «HERENCIA · mis hijos»"
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "casi",
+   "mas": -0.08
+  },
+  "parte": "pico",
+  "db": -12,
+  "por": "latigazo de cámara a la cifra",
+  "semitonos": 2
+ },
+ {
+  "sonido": "garabato",
+  "en": {
+   "palabra": "casi",
+   "mas": -0.05
+  },
+  "parte": "ataque",
+  "db": -9,
+  "por": "el bolígrafo rojo rodea la cifra",
+  "dura": 0.38
+ },
+ {
+  "sonido": "escribir",
+  "en": {
+   "palabra": "casi",
+   "mas": 0.32
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "se escribe «¿de verdad?»",
+  "dura": 0.36,
+  "semitonos": 2
+ },
+ {
+  "sonido": "whoosh",
+  "en": {
+   "palabra": "supongamos",
+   "mas": 0.1
+  },
+  "parte": "pico",
+  "db": -14,
+  "por": "la cámara se aleja otra vez al cheque entero",
+  "semitonos": -2
+ },
+ {
+  "sonido": "swipe",
+  "en": {
+   "palabra": "pesos",
+   "mas": -0.05
+  },
+  "parte": "pico",
+  "db": -15,
+  "por": "la cámara baja a la suma escrita"
+ },
+ {
+  "sonido": "garabato",
+  "en": {
+   "palabra": "pesos",
+   "mas": -0.16
+  },
+  "parte": "ataque",
+  "db": -11,
+  "por": "se subraya «quinientos millones de pesos»",
+  "dura": 0.3,
+  "semitonos": -2
+ },
+ {
+  "sonido": "subida",
+  "en": {
+   "palabra": "quinientos",
+   "mas": 0
+  },
+  "parte": "final",
+  "db": -13,
+  "por": "la tensión sube hasta que la cifra llega a 500 millones",
+  "dura": 1.3
+ },
+ {
+  "sonido": "impacto",
+  "en": {
+   "palabra": "quinientos",
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -4,
+  "por": "golpe y destello: la cifra se clava en 500.000.000",
+  "dura": 1.6
+ },
+ {
+  "sonido": "brillos",
+  "en": {
+   "palabra": "quinientos",
+   "mas": 0.05
+  },
+  "parte": "ataque",
+  "db": -17,
+  "por": "saltan las chispas doradas",
+  "dura": 1.1
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "pesos",
+   "mas": 0.06
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "aparece la etiqueta de pesos"
+ }
 ]

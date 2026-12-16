@@ -1,4 +1,13 @@
-  0.00 s  escribir      la pluma acaba de firmar «Papá» en el cheque
-  1.68 s  garabato      el bolígrafo rojo rodea la cifra
-  2.05 s  escribir      se escribe «¿de verdad?» al lado
-  5.07 s  garabato      se subraya «quinientos millones de pesos»
+  0.00 s  escribir      la pluma acaba de firmar «Papá»
+  0.39 s  whoosh        la cámara se aleja de la firma y se ve el cheque entero
+  0.91 s  swipe         la cámara va a «HERENCIA · mis hijos»
+  1.40 s  whoosh        latigazo de cámara a la cifra
+  1.52 s  garabato      el bolígrafo rojo rodea la cifra
+  1.89 s  escribir      se escribe «¿de verdad?»
+  2.48 s  subida        la tensión sube hasta que la cifra llega a 500 millones
+  3.23 s  whoosh        la cámara se aleja otra vez al cheque entero
+  3.77 s  impacto       golpe y destello: la cifra se clava en 500.000.000
+  3.82 s  brillos       saltan las chispas doradas
+  4.59 s  garabato      se subraya «quinientos millones de pesos»
+  4.63 s  swipe         la cámara baja a la suma escrita
+  4.81 s  pop           aparece la etiqueta de pesos

@@ -24,6 +24,17 @@ const Campo: React.FC<{ etiqueta: string; x: number; y: number; w: number; child
   </div>
 );
 
+type Toma = { en: number; dura: number; x: number; y: number; z: number; r: number };
+function camara(f: number, tomas: Toma[]) {
+  let c = { ...tomas[0] };
+  for (const k of tomas.slice(1)) {
+    const p = interpolate(f, [k.en, k.en + k.dura], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.bezier(0.6, 0, 0.25, 1) });
+    c = { ...c, x: c.x + (k.x - c.x) * p, y: c.y + (k.y - c.y) * p, z: c.z + (k.z - c.z) * p, r: c.r + (k.r - c.r) * p };
+  }
+  return c;
+}
+const golpe = (f: number, en: number) => (f < en ? 0 : Math.exp(-(f - en) / 7) * Math.cos((f - en) / 2.2));
+
 export default function Video() {
   const { f, cue } = useVoz();
   // la firma se está acabando en el primer fotograma; la pluma se levanta y se va
@@ -33,13 +44,27 @@ export default function Video() {
   const duda = interpolate(f, [cue("casi") + 18, cue("casi") + 40], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const subraya = interpolate(f, [cue("pesos") - 10, cue("pesos") + 14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
   const circulo = interpolate(f, [cue("casi") - 4, cue("casi") + 16], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
-  const zoom = interpolate(f, [0, 240], [0.9, 0.86], { extrapolateRight: "clamp", easing: Easing.out(Easing.quad) }) * (1 + 0.28 * acerca);
+  void acerca;
+  // cámara sobre el cheque (coordenadas del cheque, 1180 × 560)
+  const cam = camara(f, [
+    { en: 0, dura: 1, x: 760, y: 470, z: 2.5, r: -12 },
+    { en: 18, dura: 26, x: 590, y: 280, z: 0.92, r: -4 },
+    { en: cue("herencia") - 4, dura: 26, x: 330, y: 170, z: 1.35, r: -6 },
+    { en: cue("casi") - 12, dura: 16, x: 940, y: 200, z: 1.75, r: -2 },
+    { en: cue("supongamos") - 6, dura: 20, x: 590, y: 280, z: 0.95, r: -4 },
+    { en: q - 4, dura: 14, x: 900, y: 200, z: 1.45, r: -3 },
+    { en: cue("pesos") - 14, dura: 22, x: 420, y: 330, z: 1.3, r: -5 },
+  ]);
+  const zoom = cam.z * (1 + 0.1 * Math.max(0, golpe(f, q)));
+  const tiltX = Math.sin(f / 40) * 6, tiltY = Math.cos(f / 55) * 7;
+  const brilloPapel = ((f % 150) / 150) * 2.4 - 0.7;
   const pluma = interpolate(f, [26, 46], [0, 380], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.in(Easing.cubic) });
 
   return (
     <AbsoluteFill style={{ background: "#080706", overflow: "hidden" }}>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 45% at 50% 50%, rgba(255,214,150,0.2) 0%, rgba(0,0,0,0) 70%)" }} />
-      <div style={{ position: "absolute", left: 540 - 110 * acerca, top: 800 + 30 * acerca, transform: `translate(-50%,-50%) scale(${zoom}) rotate(${-4 + 2 * acerca}deg)` }}>
+      <div style={{ position: "absolute", left: 0, top: 0, perspective: 2600, width: 1080, height: 1920 }}>
+      <div style={{ position: "absolute", left: 0, top: 0, transformOrigin: "0 0", transformStyle: "preserve-3d", transform: `translate(540px, 780px) scale(${zoom}) rotate(${cam.r}deg) rotateX(${tiltX}deg) rotateY(${tiltY}deg) translate(${-cam.x}px, ${-cam.y}px)` }}>
         <div
           style={{
             width: 1180,
@@ -88,12 +113,16 @@ export default function Video() {
             <path d="M60 352 C 260 360, 520 344, 760 350" pathLength={1} fill="none" stroke={ROJO} strokeWidth={7} strokeLinecap="round" strokeDasharray="1 1" strokeDashoffset={1 - subraya} />
           </svg>
         </div>
+        {/* reflejo de luz que barre el papel */}
+        <div style={{ position: "absolute", left: 0, top: 0, width: 1180, height: 560, borderRadius: 14, pointerEvents: "none", background: `linear-gradient(110deg, rgba(255,255,255,0) ${brilloPapel * 100 - 12}%, rgba(255,255,255,0.32) ${brilloPapel * 100}%, rgba(255,255,255,0) ${brilloPapel * 100 + 12}%)` }} />
         {/* la pluma que acaba de firmar */}
-        <div style={{ position: "absolute", left: 1010, top: 470 + pluma * 0.4, width: 40, height: 520, transform: `translate(${pluma}px, 0) rotate(-35deg)`, transformOrigin: "top" }}>
+        <div style={{ position: "absolute", left: 660 + firma * 175 - 20, top: 455 + Math.sin(f * 1.3) * (firma < 1 ? 14 : 0) + pluma * 0.4, width: 40, height: 520, opacity: 1 - pluma / 380, transform: `translate(${pluma}px, ${-pluma * 0.5}px) rotate(-35deg)`, transformOrigin: "top" }}>
           <div style={{ width: 0, height: 0, margin: "0 auto", borderLeft: "20px solid transparent", borderRight: "20px solid transparent", borderBottom: "60px solid #d6a640" }} />
           <div style={{ width: 40, height: 460, borderRadius: 14, background: "linear-gradient(90deg,#0b0b0e,#3a3a46 45%,#0b0b0e)", boxShadow: "20px 30px 40px rgba(0,0,0,0.6)" }} />
         </div>
       </div>
+      </div>
+      <AbsoluteFill style={{ background: "#FFF1D0", opacity: interpolate(f, [q, q + 3, q + 14], [0, 0.3, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 120% 90% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.65) 100%)" }} />
     </AbsoluteFill>
   );

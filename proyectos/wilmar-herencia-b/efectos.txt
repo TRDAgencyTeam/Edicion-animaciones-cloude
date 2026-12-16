@@ -1,7 +1,15 @@
-  0.02 s  tecla         se teclea el 1.º cero de 500.000.000
-  0.09 s  tecla         se teclea el 2.º cero de 500.000.000
-  0.16 s  tecla         se teclea el 3.º cero de 500.000.000
-  0.22 s  tecla         se teclea el 4.º cero de 500.000.000
-  0.29 s  tecla         se teclea el 5.º cero de 500.000.000
-  0.36 s  tecla         se teclea el 6.º cero de 500.000.000
-  1.63 s  tecla         el dedo pulsa «×»: la cuenta que casi nadie hace empieza
+  0.02 s  tecla         se teclea un cero de 500.000.000
+  0.09 s  tecla         se teclea un cero de 500.000.000
+  0.16 s  tecla         se teclea un cero de 500.000.000
+  0.22 s  tecla         se teclea un cero de 500.000.000
+  0.29 s  tecla         se teclea un cero de 500.000.000
+  0.36 s  tecla         se teclea un cero de 500.000.000
+  0.51 s  whoosh        la cámara se aleja de la cifra y aparece el teléfono
+  1.18 s  swipe         la cámara empuja hacia la tecla «×»
+  1.52 s  tecla         el dedo pulsa «×»
+  1.54 s  pop           sale la onda naranja de la tecla
+  2.48 s  subida        la tensión sube hasta que la cifra llega a 500 millones
+  2.49 s  whoosh        la cámara vuelve a la cifra
+  3.77 s  impacto       golpe y destello: la cifra se clava en 500.000.000
+  3.82 s  brillos       saltan las chispas doradas
+  4.81 s  pop           aparece la etiqueta de pesos

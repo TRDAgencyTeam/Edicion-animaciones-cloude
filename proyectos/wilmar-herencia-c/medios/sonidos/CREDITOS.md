@@ -1,3 +1,9 @@
 - garabato.mp3: «Pen scribbling sfx.mp3» de Rinus_Marais, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Rinus_Marais/sounds/655452
 - escribir.mp3: «Writing On Paper.wav» de rivernile7, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/rivernile7/sounds/234016
 - papel.mp3: «Paper Rustle and Plop on Wooden Table» de djlprojects, licencia by 3.0 (hay que nombrarlo al publicar), https://freesound.org/people/djlprojects/sounds/432917
+- whoosh.mp3: «Swosh swoosh whoosh air sound, free, high quality» de qubodup, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/qubodup/sounds/60026
+- swipe.mp3: «Swipe Whoosh» de qubodup, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/qubodup/sounds/60007
+- impacto.mp3: «Soft Cinematic Impact» de Rizzard, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Rizzard/sounds/560156
+- subida.mp3: «Riser» de Rizzard, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Rizzard/sounds/561207
+- pop.mp3: «Pop 2» de greenvwbeetle, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/greenvwbeetle/sounds/244654
+- brillos.mp3: «Various Shimmer Sounds.wav» de Nicistarful, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Nicistarful/sounds/351959

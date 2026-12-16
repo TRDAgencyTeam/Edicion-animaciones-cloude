@@ -1,2 +1,8 @@
 - fajo.mp3: «Drop Stack of Paper-whoomp.wav» de DAVESTALKER, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/DAVESTALKER/sounds/416416
 - monedas.mp3: «Coins» de Mateusz_Chenc, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Mateusz_Chenc/sounds/512216
+- whoosh.mp3: «Swosh swoosh whoosh air sound, free, high quality» de qubodup, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/qubodup/sounds/60026
+- swipe.mp3: «Swipe Whoosh» de qubodup, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/qubodup/sounds/60007
+- impacto.mp3: «Soft Cinematic Impact» de Rizzard, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Rizzard/sounds/560156
+- subida.mp3: «Riser» de Rizzard, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Rizzard/sounds/561207
+- pop.mp3: «Pop 2» de greenvwbeetle, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/greenvwbeetle/sounds/244654
+- brillos.mp3: «Various Shimmer Sounds.wav» de Nicistarful, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Nicistarful/sounds/351959

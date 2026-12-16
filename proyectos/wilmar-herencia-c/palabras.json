@@ -1,715 +1,715 @@
 {
- "duracion": 54.518,
+ "duracion": 49.562,
  "palabras": [
   {
    "texto": "Cuando",
    "inicio": 0.0,
-   "fin": 0.32
+   "fin": 0.291
   },
   {
    "texto": "hablamos",
-   "inicio": 0.32,
-   "fin": 0.74
+   "inicio": 0.291,
+   "fin": 0.673
   },
   {
    "texto": "de",
-   "inicio": 0.74,
-   "fin": 0.92
+   "inicio": 0.673,
+   "fin": 0.836
   },
   {
    "texto": "herencia,",
-   "inicio": 0.92,
-   "fin": 1.46
+   "inicio": 0.836,
+   "fin": 1.327
   },
   {
    "texto": "casi",
-   "inicio": 1.74,
-   "fin": 1.88
+   "inicio": 1.582,
+   "fin": 1.709
   },
   {
    "texto": "nadie",
-   "inicio": 1.88,
-   "fin": 2.16
+   "inicio": 1.709,
+   "fin": 1.964
   },
   {
    "texto": "piensa",
-   "inicio": 2.16,
-   "fin": 2.52
+   "inicio": 1.964,
+   "fin": 2.291
   },
   {
    "texto": "en",
-   "inicio": 2.52,
-   "fin": 2.74
+   "inicio": 2.291,
+   "fin": 2.491
   },
   {
    "texto": "esto…",
-   "inicio": 2.74,
-   "fin": 3.14
+   "inicio": 2.491,
+   "fin": 2.855
   },
   {
    "texto": "Supongamos",
-   "inicio": 3.58,
-   "fin": 4.16
+   "inicio": 3.255,
+   "fin": 3.782
   },
   {
    "texto": "quinientos",
-   "inicio": 4.16,
-   "fin": 4.52
+   "inicio": 3.782,
+   "fin": 4.109
   },
   {
    "texto": "millones",
-   "inicio": 4.52,
-   "fin": 4.98
+   "inicio": 4.109,
+   "fin": 4.527
   },
   {
    "texto": "de",
-   "inicio": 4.98,
-   "fin": 5.24
+   "inicio": 4.527,
+   "fin": 4.764
   },
   {
    "texto": "pesos.",
-   "inicio": 5.24,
-   "fin": 5.66
+   "inicio": 4.764,
+   "fin": 5.145
   },
   {
    "texto": "En",
-   "inicio": 6.18,
-   "fin": 6.28
+   "inicio": 5.618,
+   "fin": 5.709
   },
   {
    "texto": "Colombia,",
-   "inicio": 6.28,
-   "fin": 6.74
+   "inicio": 5.709,
+   "fin": 6.127
   },
   {
    "texto": "con",
-   "inicio": 6.9,
-   "fin": 7.02
+   "inicio": 6.273,
+   "fin": 6.382
   },
   {
    "texto": "un",
-   "inicio": 7.02,
-   "fin": 7.22
+   "inicio": 6.382,
+   "fin": 6.564
   },
   {
    "texto": "portafolio",
-   "inicio": 7.22,
-   "fin": 7.76
+   "inicio": 6.564,
+   "fin": 7.055
   },
   {
    "texto": "conservador,",
-   "inicio": 7.76,
-   "fin": 8.42
+   "inicio": 7.055,
+   "fin": 7.655
   },
   {
    "texto": "puedes",
-   "inicio": 8.68,
-   "fin": 8.78
+   "inicio": 7.891,
+   "fin": 7.982
   },
   {
    "texto": "estar",
-   "inicio": 8.78,
-   "fin": 9.08
+   "inicio": 7.982,
+   "fin": 8.255
   },
   {
    "texto": "alrededor",
-   "inicio": 9.08,
-   "fin": 9.66
+   "inicio": 8.255,
+   "fin": 8.782
   },
   {
    "texto": "del",
-   "inicio": 9.66,
-   "fin": 9.92
+   "inicio": 8.782,
+   "fin": 9.018
   },
   {
    "texto": "nueve",
-   "inicio": 9.92,
-   "fin": 10.24
+   "inicio": 9.018,
+   "fin": 9.309
   },
   {
    "texto": "por",
-   "inicio": 10.24,
-   "fin": 10.5
+   "inicio": 9.309,
+   "fin": 9.545
   },
   {
    "texto": "ciento",
-   "inicio": 10.5,
-   "fin": 10.76
+   "inicio": 9.545,
+   "fin": 9.782
   },
   {
    "texto": "anual.",
-   "inicio": 10.76,
-   "fin": 11.22
+   "inicio": 9.782,
+   "fin": 10.2
   },
   {
    "texto": "Eso",
-   "inicio": 11.74,
-   "fin": 11.98
+   "inicio": 10.673,
+   "fin": 10.891
   },
   {
    "texto": "son",
-   "inicio": 11.98,
-   "fin": 12.16
+   "inicio": 10.891,
+   "fin": 11.055
   },
   {
    "texto": "cuarenta",
-   "inicio": 12.16,
-   "fin": 12.373
+   "inicio": 11.055,
+   "fin": 11.248
   },
   {
    "texto": "y",
-   "inicio": 12.373,
-   "fin": 12.587
+   "inicio": 11.248,
+   "fin": 11.443
   },
   {
    "texto": "cinco",
-   "inicio": 12.587,
-   "fin": 12.8
+   "inicio": 11.443,
+   "fin": 11.636
   },
   {
    "texto": "millones",
-   "inicio": 12.8,
-   "fin": 13.36
+   "inicio": 11.636,
+   "fin": 12.145
   },
   {
    "texto": "al",
-   "inicio": 13.36,
-   "fin": 13.66
+   "inicio": 12.145,
+   "fin": 12.418
   },
   {
    "texto": "año.",
-   "inicio": 13.66,
-   "fin": 13.96
+   "inicio": 12.418,
+   "fin": 12.691
   },
   {
    "texto": "Suena",
-   "inicio": 14.32,
-   "fin": 14.6
+   "inicio": 13.018,
+   "fin": 13.273
   },
   {
    "texto": "bien.",
-   "inicio": 14.6,
-   "fin": 14.98
+   "inicio": 13.273,
+   "fin": 13.618
   },
   {
    "texto": "Pero",
-   "inicio": 15.38,
-   "fin": 15.58
+   "inicio": 13.982,
+   "fin": 14.164
   },
   {
    "texto": "cuando",
-   "inicio": 15.58,
-   "fin": 15.88
+   "inicio": 14.164,
+   "fin": 14.436
   },
   {
    "texto": "descuentas",
-   "inicio": 15.88,
-   "fin": 16.46
+   "inicio": 14.436,
+   "fin": 14.964
   },
   {
    "texto": "inflación",
-   "inicio": 16.46,
-   "fin": 17.06
+   "inicio": 14.964,
+   "fin": 15.509
   },
   {
    "texto": "y",
-   "inicio": 17.06,
-   "fin": 17.38
+   "inicio": 15.509,
+   "fin": 15.8
   },
   {
    "texto": "piensas",
-   "inicio": 17.38,
-   "fin": 17.8
+   "inicio": 15.8,
+   "fin": 16.182
   },
   {
    "texto": "en",
-   "inicio": 17.8,
-   "fin": 17.94
+   "inicio": 16.182,
+   "fin": 16.309
   },
   {
    "texto": "qué",
-   "inicio": 17.94,
-   "fin": 18.04
+   "inicio": 16.309,
+   "fin": 16.4
   },
   {
    "texto": "pasa",
-   "inicio": 18.04,
-   "fin": 18.28
+   "inicio": 16.4,
+   "fin": 16.618
   },
   {
    "texto": "si",
-   "inicio": 18.28,
-   "fin": 18.42
+   "inicio": 16.618,
+   "fin": 16.745
   },
   {
    "texto": "la",
-   "inicio": 18.42,
-   "fin": 18.64
+   "inicio": 16.745,
+   "fin": 16.945
   },
   {
    "texto": "moneda",
-   "inicio": 18.64,
-   "fin": 18.86
+   "inicio": 16.945,
+   "fin": 17.145
   },
   {
    "texto": "se",
-   "inicio": 18.86,
-   "fin": 19.12
+   "inicio": 17.145,
+   "fin": 17.382
   },
   {
    "texto": "mueve,",
-   "inicio": 19.12,
-   "fin": 19.7
+   "inicio": 17.382,
+   "fin": 17.909
   },
   {
    "texto": "ese",
-   "inicio": 19.94,
-   "fin": 20.1
+   "inicio": 18.127,
+   "fin": 18.273
   },
   {
    "texto": "número",
-   "inicio": 20.1,
-   "fin": 20.48
+   "inicio": 18.273,
+   "fin": 18.618
   },
   {
    "texto": "ya",
-   "inicio": 20.48,
-   "fin": 20.78
+   "inicio": 18.618,
+   "fin": 18.891
   },
   {
    "texto": "no",
-   "inicio": 20.78,
-   "fin": 20.92
+   "inicio": 18.891,
+   "fin": 19.018
   },
   {
    "texto": "se",
-   "inicio": 20.92,
-   "fin": 21.04
+   "inicio": 19.018,
+   "fin": 19.127
   },
   {
    "texto": "ve",
-   "inicio": 21.04,
-   "fin": 21.18
+   "inicio": 19.127,
+   "fin": 19.255
   },
   {
    "texto": "igual.",
-   "inicio": 21.18,
-   "fin": 21.52
+   "inicio": 19.255,
+   "fin": 19.564
   },
   {
    "texto": "Ahora,",
-   "inicio": 21.98,
-   "fin": 22.36
+   "inicio": 19.982,
+   "fin": 20.327
   },
   {
    "texto": "cuando",
-   "inicio": 22.46,
-   "fin": 22.7
+   "inicio": 20.418,
+   "fin": 20.636
   },
   {
    "texto": "estructuras",
-   "inicio": 22.7,
-   "fin": 23.28
+   "inicio": 20.636,
+   "fin": 21.164
   },
   {
    "texto": "una",
-   "inicio": 23.28,
-   "fin": 23.6
+   "inicio": 21.164,
+   "fin": 21.455
   },
   {
    "texto": "parte",
-   "inicio": 23.6,
-   "fin": 23.84
+   "inicio": 21.455,
+   "fin": 21.673
   },
   {
    "texto": "del",
-   "inicio": 23.84,
-   "fin": 24.06
+   "inicio": 21.673,
+   "fin": 21.873
   },
   {
    "texto": "patrimonio",
-   "inicio": 24.06,
-   "fin": 24.68
+   "inicio": 21.873,
+   "fin": 22.436
   },
   {
    "texto": "en",
-   "inicio": 24.68,
-   "fin": 24.92
+   "inicio": 22.436,
+   "fin": 22.655
   },
   {
    "texto": "dólares,",
-   "inicio": 24.92,
-   "fin": 25.32
+   "inicio": 22.655,
+   "fin": 23.018
   },
   {
    "texto": "no",
-   "inicio": 25.78,
-   "fin": 25.96
+   "inicio": 23.436,
+   "fin": 23.6
   },
   {
    "texto": "estás",
-   "inicio": 25.96,
-   "fin": 26.12
+   "inicio": 23.6,
+   "fin": 23.745
   },
   {
    "texto": "buscando",
-   "inicio": 26.12,
-   "fin": 26.62
+   "inicio": 23.745,
+   "fin": 24.2
   },
   {
    "texto": "una",
-   "inicio": 26.62,
-   "fin": 26.94
+   "inicio": 24.2,
+   "fin": 24.491
   },
   {
    "texto": "mejor",
-   "inicio": 26.94,
-   "fin": 27.16
+   "inicio": 24.491,
+   "fin": 24.691
   },
   {
    "texto": "inversión,",
-   "inicio": 27.16,
-   "fin": 27.9
+   "inicio": 24.691,
+   "fin": 25.364
   },
   {
    "texto": "estás",
-   "inicio": 27.9,
-   "fin": 28.3
+   "inicio": 25.364,
+   "fin": 25.727
   },
   {
    "texto": "buscando",
-   "inicio": 28.3,
-   "fin": 28.72
+   "inicio": 25.727,
+   "fin": 26.109
   },
   {
    "texto": "estabilidad,",
-   "inicio": 28.72,
-   "fin": 29.46
+   "inicio": 26.109,
+   "fin": 26.782
   },
   {
    "texto": "opciones",
-   "inicio": 29.72,
-   "fin": 30.02
+   "inicio": 27.018,
+   "fin": 27.291
   },
   {
    "texto": "y",
-   "inicio": 30.02,
-   "fin": 30.42
+   "inicio": 27.291,
+   "fin": 27.655
   },
   {
    "texto": "continuidad",
-   "inicio": 30.42,
-   "fin": 30.88
+   "inicio": 27.655,
+   "fin": 28.073
   },
   {
    "texto": "para",
-   "inicio": 30.88,
-   "fin": 31.1
+   "inicio": 28.073,
+   "fin": 28.273
   },
   {
    "texto": "el",
-   "inicio": 31.1,
-   "fin": 31.26
+   "inicio": 28.273,
+   "fin": 28.418
   },
   {
    "texto": "futuro",
-   "inicio": 31.26,
-   "fin": 31.52
+   "inicio": 28.418,
+   "fin": 28.655
   },
   {
    "texto": "de",
-   "inicio": 31.52,
-   "fin": 31.74
+   "inicio": 28.655,
+   "fin": 28.855
   },
   {
    "texto": "tu",
-   "inicio": 31.74,
-   "fin": 31.8
+   "inicio": 28.855,
+   "fin": 28.909
   },
   {
    "texto": "familia.",
-   "inicio": 31.8,
-   "fin": 32.3
+   "inicio": 28.909,
+   "fin": 29.364
   },
   {
    "texto": "Eso",
-   "inicio": 33.04,
-   "fin": 33.2
+   "inicio": 30.036,
+   "fin": 30.182
   },
   {
    "texto": "es",
-   "inicio": 33.2,
-   "fin": 33.4
+   "inicio": 30.182,
+   "fin": 30.364
   },
   {
    "texto": "herencia",
-   "inicio": 33.4,
-   "fin": 33.76
+   "inicio": 30.364,
+   "fin": 30.691
   },
   {
    "texto": "bien",
-   "inicio": 33.76,
-   "fin": 34.0
+   "inicio": 30.691,
+   "fin": 30.909
   },
   {
    "texto": "pensada.",
-   "inicio": 34.0,
-   "fin": 34.58
+   "inicio": 30.909,
+   "fin": 31.436
   },
   {
    "texto": "No",
-   "inicio": 34.84,
-   "fin": 35.0
+   "inicio": 31.673,
+   "fin": 31.818
   },
   {
    "texto": "improvisada.",
-   "inicio": 35.0,
-   "fin": 35.76
+   "inicio": 31.818,
+   "fin": 32.509
   },
   {
    "texto": "Este",
-   "inicio": 36.26,
-   "fin": 36.4
+   "inicio": 32.964,
+   "fin": 33.091
   },
   {
    "texto": "veintinueve",
-   "inicio": 36.4,
-   "fin": 36.94
+   "inicio": 33.091,
+   "fin": 33.582
   },
   {
    "texto": "y",
-   "inicio": 36.94,
-   "fin": 37.08
+   "inicio": 33.582,
+   "fin": 33.709
   },
   {
    "texto": "treinta",
-   "inicio": 37.08,
-   "fin": 37.46
+   "inicio": 33.709,
+   "fin": 34.055
   },
   {
    "texto": "de",
-   "inicio": 37.46,
-   "fin": 37.66
+   "inicio": 34.055,
+   "fin": 34.236
   },
   {
    "texto": "enero",
-   "inicio": 37.66,
-   "fin": 37.94
+   "inicio": 34.236,
+   "fin": 34.491
   },
   {
    "texto": "en",
-   "inicio": 37.94,
-   "fin": 38.2
+   "inicio": 34.491,
+   "fin": 34.727
   },
   {
    "texto": "Bogotá,",
-   "inicio": 38.2,
-   "fin": 38.74
+   "inicio": 34.727,
+   "fin": 35.218
   },
   {
    "texto": "en",
-   "inicio": 38.92,
-   "fin": 38.96
+   "inicio": 35.382,
+   "fin": 35.418
   },
   {
    "texto": "el",
-   "inicio": 38.96,
-   "fin": 39.1
+   "inicio": 35.418,
+   "fin": 35.545
   },
   {
    "texto": "Hotel",
-   "inicio": 39.1,
-   "fin": 39.26
+   "inicio": 35.545,
+   "fin": 35.691
   },
   {
    "texto": "La",
-   "inicio": 39.26,
-   "fin": 39.46
+   "inicio": 35.691,
+   "fin": 35.873
   },
   {
    "texto": "Fontana,",
-   "inicio": 39.46,
-   "fin": 40.32
+   "inicio": 35.873,
+   "fin": 36.655
   },
   {
    "texto": "vamos",
-   "inicio": 40.68,
-   "fin": 40.74
+   "inicio": 36.982,
+   "fin": 37.036
   },
   {
    "texto": "a",
-   "inicio": 40.74,
-   "fin": 40.98
+   "inicio": 37.036,
+   "fin": 37.255
   },
   {
    "texto": "sentarnos",
-   "inicio": 40.98,
-   "fin": 41.34
+   "inicio": 37.255,
+   "fin": 37.582
   },
   {
    "texto": "con",
-   "inicio": 41.34,
-   "fin": 41.62
+   "inicio": 37.582,
+   "fin": 37.836
   },
   {
    "texto": "bancos",
-   "inicio": 41.62,
-   "fin": 42.1
+   "inicio": 37.836,
+   "fin": 38.273
   },
   {
    "texto": "y",
-   "inicio": 42.1,
-   "fin": 42.44
+   "inicio": 38.273,
+   "fin": 38.582
   },
   {
    "texto": "expertos",
-   "inicio": 42.44,
-   "fin": 42.8
+   "inicio": 38.582,
+   "fin": 38.909
   },
   {
    "texto": "a",
-   "inicio": 42.8,
-   "fin": 43.0
+   "inicio": 38.909,
+   "fin": 39.091
   },
   {
    "texto": "analizar",
-   "inicio": 43.0,
-   "fin": 43.34
+   "inicio": 39.091,
+   "fin": 39.4
   },
   {
    "texto": "estos",
-   "inicio": 43.34,
-   "fin": 43.58
+   "inicio": 39.4,
+   "fin": 39.618
   },
   {
    "texto": "escenarios",
-   "inicio": 43.58,
-   "fin": 44.12
+   "inicio": 39.618,
+   "fin": 40.109
   },
   {
    "texto": "con",
-   "inicio": 44.12,
-   "fin": 44.34
+   "inicio": 40.109,
+   "fin": 40.309
   },
   {
    "texto": "números",
-   "inicio": 44.34,
-   "fin": 44.68
+   "inicio": 40.309,
+   "fin": 40.618
   },
   {
    "texto": "reales",
-   "inicio": 44.68,
-   "fin": 45.52
+   "inicio": 40.618,
+   "fin": 41.382
   },
   {
    "texto": "y",
-   "inicio": 45.52,
-   "fin": 45.82
+   "inicio": 41.382,
+   "fin": 41.655
   },
   {
    "texto": "ver",
-   "inicio": 45.82,
-   "fin": 46.16
+   "inicio": 41.655,
+   "fin": 41.964
   },
   {
    "texto": "cómo",
-   "inicio": 46.16,
-   "fin": 46.46
+   "inicio": 41.964,
+   "fin": 42.236
   },
   {
    "texto": "estructurar",
-   "inicio": 46.46,
-   "fin": 47.02
+   "inicio": 42.236,
+   "fin": 42.745
   },
   {
    "texto": "patrimonio",
-   "inicio": 47.02,
-   "fin": 47.8
+   "inicio": 42.745,
+   "fin": 43.455
   },
   {
    "texto": "a",
-   "inicio": 47.8,
-   "fin": 47.96
+   "inicio": 43.455,
+   "fin": 43.6
   },
   {
    "texto": "largo",
-   "inicio": 47.96,
-   "fin": 48.22
+   "inicio": 43.6,
+   "fin": 43.836
   },
   {
    "texto": "plazo",
-   "inicio": 48.22,
-   "fin": 48.66
+   "inicio": 43.836,
+   "fin": 44.236
   },
   {
    "texto": "para",
-   "inicio": 48.66,
-   "fin": 48.94
+   "inicio": 44.236,
+   "fin": 44.491
   },
   {
    "texto": "que",
-   "inicio": 48.94,
-   "fin": 49.08
+   "inicio": 44.491,
+   "fin": 44.618
   },
   {
    "texto": "puedas",
-   "inicio": 49.08,
-   "fin": 49.44
+   "inicio": 44.618,
+   "fin": 44.945
   },
   {
    "texto": "invertir.",
-   "inicio": 49.44,
-   "fin": 50.16
+   "inicio": 44.945,
+   "fin": 45.6
   },
   {
    "texto": "Si",
-   "inicio": 50.56,
-   "fin": 50.74
+   "inicio": 45.964,
+   "fin": 46.127
   },
   {
    "texto": "esto",
-   "inicio": 50.74,
-   "fin": 50.92
+   "inicio": 46.127,
+   "fin": 46.291
   },
   {
    "texto": "te",
-   "inicio": 50.92,
-   "fin": 51.1
+   "inicio": 46.291,
+   "fin": 46.455
   },
   {
    "texto": "hizo",
-   "inicio": 51.1,
-   "fin": 51.28
+   "inicio": 46.455,
+   "fin": 46.618
   },
   {
    "texto": "pensar",
-   "inicio": 51.28,
-   "fin": 51.62
+   "inicio": 46.618,
+   "fin": 46.927
   },
   {
    "texto": "distinto,",
-   "inicio": 51.62,
-   "fin": 52.4
+   "inicio": 46.927,
+   "fin": 47.636
   },
   {
    "texto": "regístrate",
-   "inicio": 52.74,
-   "fin": 53.24
+   "inicio": 47.945,
+   "fin": 48.4
   },
   {
    "texto": "tocando",
-   "inicio": 53.24,
-   "fin": 53.64
+   "inicio": 48.4,
+   "fin": 48.764
   },
   {
    "texto": "el",
-   "inicio": 53.64,
-   "fin": 53.84
+   "inicio": 48.764,
+   "fin": 48.945
   },
   {
    "texto": "botón.",
-   "inicio": 53.84,
-   "fin": 54.18
+   "inicio": 48.945,
+   "fin": 49.255
   }
  ]
 }

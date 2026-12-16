@@ -4,8 +4,8 @@
     "toma": "vo_sofia.mp3 (locución subida por Alex), alineada con whisper"
   },
   "subtitulo": {
-    "arriba": 1220,
+    "arriba": 1300,
     "borde": true
   },
-  "duracion": 6.3
+  "duracion": 5.7
 }

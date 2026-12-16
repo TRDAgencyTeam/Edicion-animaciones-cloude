@@ -1,4 +1,10 @@
-  0.21 s  fajo          aterriza la primera tanda de fajos sobre la pila
-  1.09 s  fajo          aterriza la segunda tanda
-  1.95 s  fajo          aterriza la tercera tanda
-  4.13 s  fajo          cae la última tanda, la grande, y la cifra se clava en 500.000.000
+  0.09 s  whoosh        la cámara se abre de golpe desde la faja de un fajo a toda la pila
+  0.44 s  fajo          aterriza la primera tanda de fajos
+  0.83 s  fajo          aterriza la segunda tanda
+  1.57 s  fajo          aterriza la tercera tanda
+  2.48 s  subida        la tensión sube hasta que la cifra llega a 500 millones
+  2.66 s  swipe         la cámara baja y gira alrededor de la pila
+  3.77 s  fajo          cae la última tanda, la grande
+  3.77 s  impacto       golpe y destello: la cifra se clava en 500.000.000
+  3.82 s  brillos       saltan las chispas doradas
+  4.81 s  pop           aparece la etiqueta de pesos
