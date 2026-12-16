@@ -211,27 +211,32 @@ export default function Video() {
     }
   }
   // «es una decisión financiera»: la cámara se acerca a John y se queda hasta el cierre
-  zoom *= interpolate(f, [decision2 - 4, financiera + 6], [1, 1.16], { ...clamp, easing: Easing.out(Easing.cubic) }) * interpolate(f, [comenta - 6, comenta + 4], [1, 1 / 1.16], clamp);
+  const johnZoom = interpolate(f, [decision2 - 4, financiera + 6], [1, 1.22], { ...clamp, easing: Easing.out(Easing.cubic) }) * interpolate(f, [comenta - 6, comenta + 4], [1, 1 / 1.22], clamp);
+  // la cámara respira siempre: nunca hay un segundo quieto
+  zoom *= 1.03 + 0.025 * Math.sin(f / 40);
+  tx += Math.sin(f / 55) * 10;
   const rojoGrande = interpolate(f, [decision2 - 3, decision2 + 3, comenta - 4, comenta + 2], [0, 1, 1, 0], clamp);
 
   return (
     <AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>
       <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${zoom})`, transformOrigin: "50% 42%" }}>
         {/* 1. John */}
-        <OffthreadVideo src={staticFile("john.mp4")} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        <AbsoluteFill style={{ transform: `scale(${johnZoom})`, transformOrigin: "50% 100%" }}>
+          <OffthreadVideo src={staticFile("john.mp4")} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        </AbsoluteFill>
 
         {/* 2. lo que va DETRÁS de John */}
-        <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 40%, ${ROJO} 0%, ${GRANATE} 55%, #1a0204 100%)`, opacity: rojoGrande }} />
+        <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 40%, ${ROJO} 0%, ${GRANATE} 60%, #1a0204 100%)`, opacity: rojoGrande * 0.62 }} />
         <Detras {...{ yEsQue, coincidencia, senal, larry, yEsto, quiere, capital1, reacciona, alto, porQue, mientras, asi, estilo, esUna, decision2, financiera, comenta, brickellCta, oportunidades }} />
 
         {/* 3. John recortado, encima de lo de detrás */}
-        <AbsoluteFill style={{ opacity: johnSeVe ? 1 : 0 }}>
+        <AbsoluteFill style={{ opacity: johnSeVe ? 1 : 0, transform: `scale(${johnZoom})`, transformOrigin: "50% 100%" }}>
           <OffthreadVideo src={staticFile("john_recorte.webm")} transparent muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </AbsoluteFill>
 
         {/* 4. escenas a pantalla completa */}
         <Escena desde={portada[0]} hasta={portada[1]}>
-          <Portada google={google1} miami={miami1} />
+          <Portada fund={cue("fundadores")} google={google1} comprar={cue("comprar")} prop={cue("propiedades")} miami={miami1} />
         </Escena>
 
         <Escena desde={oficinas1[0]} hasta={oficinas1[1]}>
@@ -249,9 +254,9 @@ export default function Video() {
 
         <Escena desde={fundadores[0]} hasta={fundadores[1]}>
           <Fondo src="venetian.mp4" desde={fundadores[0]} hasta={fundadores[1]} zoom={[1.3, 1.05]} oscuro={0.45} />
-          <Pegatina src="page.png" desde={larry} x={10} y={520} alto={720} giro={-5} nombre="Larry Page" detalle="cofundador de Google" />
-          <Pegatina src="brin.png" desde={sergey} x={440} y={540} alto={720} giro={5} nombre="Sergey Brin" detalle="cofundador de Google" lado="der" />
-          <Golpe desde={millones} style={{ left: 0, right: 0, top: 320, display: "flex", justifyContent: "center" }} desdeEscala={3}>
+          <Pegatina src="page.png" desde={larry} x={10} y={300} alto={680} giro={-5} nombre="Larry Page" detalle="cofundador de Google" />
+          <Pegatina src="brin.png" desde={sergey} x={440} y={320} alto={680} giro={5} nombre="Sergey Brin" detalle="cofundador de Google" lado="der" />
+          <Golpe desde={millones} style={{ left: 0, right: 0, top: 1010, display: "flex", justifyContent: "center" }} desdeEscala={3}>
             <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 80, color: "#fff", background: ROJO, padding: "6px 30px", boxShadow: sombra, transform: "rotate(-2deg)" }}>$ CIENTOS DE MILLONES</div>
           </Golpe>
         </Escena>
@@ -299,28 +304,49 @@ export default function Video() {
 // ───────────────────────── escenas ─────────────────────────
 
 /** fotograma 0 = portada de IG: John, los dos fundadores y la promesa, todo ya montado */
-const Portada: React.FC<{ google: number; miami: number }> = ({ google, miami }) => {
+const Portada: React.FC<{ fund: number; google: number; comprar: number; prop: number; miami: number }> = ({ fund, google, comprar, prop, miami }) => {
   const { f, fps } = useVoz();
+  const portada = f === 0; // el fotograma 0 es la portada de IG: quieto y compuesto; desde el 1, todo se mueve
   const t = f / fps;
-  const latido = (d: number) => (f >= d ? 1 + 0.08 * Math.exp(-(f - d) / 4) : 1);
+  const golpe = (d: number, k = 0.08) => (!portada && f >= d ? 1 + k * Math.exp(-(f - d) / 4) : 1);
+  const entrada = portada ? 1 : interpolate(f, [1, 10], [1.3, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const camara = entrada * (portada ? 1 : 1 + t * 0.05) * golpe(google, 0.06) * golpe(miami, 0.08);
+  const muelle = (d: number) => (portada ? 1 : spring({ frame: f - d, fps, config: { damping: 11, mass: 0.55 } }));
+  const ePage = muelle(fund), eBrin = muelle(google);
+  const flota = (fase: number) => (portada ? 0 : Math.sin(t * 2.4 + fase) * 10);
+  const linea = (d: number) => {
+    const e = muelle(d);
+    return { transform: `scale(${interpolate(e, [0, 1], [1.8, 1])})`, opacity: Math.min(1, e * 3) };
+  };
+  const desliza = portada ? 0 : (f * 9) % 1000;
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ transform: `scale(${1.15 + t * 0.03})` }}>
-        <OffthreadVideo src={staticFile("brickell_open.mp4")} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-      </AbsoluteFill>
-      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(4,43,63,0.85) 0%, rgba(4,43,63,0.35) 38%, rgba(114,14,16,0.55) 75%, rgba(20,2,4,0.95) 100%)` }} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 600, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 300, letterSpacing: -10, color: "rgba(255,255,255,0.10)", WebkitTextStroke: "3px rgba(255,255,255,0.45)", transform: `scale(${latido(google)})` }}>GOOGLE</div>
-      <AbsoluteFill style={{ transform: `scale(${1 + t * 0.025})`, transformOrigin: "50% 60%" }}>
-        <Img src={staticFile("page.png")} style={{ position: "absolute", left: -40, top: 700, height: 620, transform: "rotate(-7deg)", filter: "drop-shadow(0 16px 30px rgba(0,0,0,0.6))" }} />
-        <Img src={staticFile("brin.png")} style={{ position: "absolute", right: -60, top: 710, height: 620, transform: "rotate(7deg)", filter: "drop-shadow(0 16px 30px rgba(0,0,0,0.6))" }} />
-        <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, transform: "translate(-170px, -1000px) scale(2.0)", transformOrigin: "0 0" }}>
-          <Img src={staticFile("john_portada.png")} style={{ width: 1080, height: 1920, filter: "drop-shadow(0 20px 40px rgba(0,0,0,0.6))" }} />
+      <AbsoluteFill style={{ transform: `scale(${camara})`, transformOrigin: "50% 55%" }}>
+        <AbsoluteFill style={{ transform: `scale(${1.15 + t * 0.04}) translateX(${portada ? 0 : -t * 12}px)` }}>
+          <OffthreadVideo src={staticFile("brickell_open.mp4")} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        </AbsoluteFill>
+        <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(4,43,63,0.85) 0%, rgba(4,43,63,0.35) 38%, rgba(114,14,16,0.45) 75%, rgba(20,2,4,0.9) 100%)` }} />
+        <div style={{ position: "absolute", left: -1000 + desliza, top: 640, whiteSpace: "nowrap", fontFamily: SANS, fontWeight: 800, fontSize: 280, letterSpacing: -8, color: "rgba(255,255,255,0.08)", WebkitTextStroke: "3px rgba(255,255,255,0.42)", transform: `scale(${golpe(google, 0.1)})` }}>
+          {portada ? <span style={{ display: "inline-block", width: 3080, textAlign: "center" }}>GOOGLE</span> : "GOOGLE GOOGLE GOOGLE GOOGLE"}
         </div>
+        {/* Larry y Sergey: en la portada, quietos; en el gancho, entran volando */}
+        <Img src={staticFile("page.png")} style={{ position: "absolute", left: -40, top: 700 + flota(0), height: 620, transform: `translateX(${(1 - ePage) * -700}px) rotate(${-7 * ePage - 20 * (1 - ePage)}deg) scale(${golpe(prop, 0.06)})`, filter: "drop-shadow(0 16px 30px rgba(0,0,0,0.6))" }} />
+        <Img src={staticFile("brin.png")} style={{ position: "absolute", right: -60, top: 710 + flota(2), height: 620, transform: `translateX(${(1 - eBrin) * 700}px) rotate(${7 * eBrin + 20 * (1 - eBrin)}deg) scale(${golpe(prop, 0.06)})`, filter: "drop-shadow(0 16px 30px rgba(0,0,0,0.6))" }} />
+        {portada ? (
+          <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, transform: "translate(-20px, -830px) scale(1.6)", transformOrigin: "0 0" }}>
+            <Img src={staticFile("john_portada.png")} style={{ width: 1080, height: 1920, filter: "drop-shadow(0 20px 40px rgba(0,0,0,0.6))" }} />
+          </div>
+        ) : (
+          <AbsoluteFill style={{ transform: "scale(0.78)", transformOrigin: "50% 100%", filter: "drop-shadow(0 20px 40px rgba(0,0,0,0.6))" }}>
+            <OffthreadVideo src={staticFile("john_recorte.webm")} transparent muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          </AbsoluteFill>
+        )}
       </AbsoluteFill>
       <div style={{ position: "absolute", left: 60, right: 60, top: 300, textAlign: "center" }}>
-        <div style={{ display: "inline-block", fontFamily: SANS, fontWeight: 800, fontSize: 40, letterSpacing: 4, color: "#fff", background: ROJO, padding: "6px 22px", marginBottom: 16 }}>MIAMI · REAL ESTATE</div>
-        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 84, lineHeight: 1, color: "#fff", textShadow: sombra }}>LOS FUNDADORES<br />DE GOOGLE</div>
-        <div style={{ display: "inline-block", marginTop: 14, fontFamily: SERIF, fontStyle: "italic", fontWeight: 800, fontSize: 92, color: "#fff", background: ROJO, padding: "0 28px 8px", boxShadow: sombra, transform: `rotate(-2deg) scale(${latido(miami)})` }}>compraron en Miami</div>
+        <div style={{ display: "inline-block", fontFamily: SANS, fontWeight: 800, fontSize: 40, letterSpacing: 4, color: "#fff", background: ROJO, padding: "6px 22px", marginBottom: 16, ...linea(1) }}>MIAMI · REAL ESTATE</div>
+        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 84, lineHeight: 1, color: "#fff", textShadow: sombra, ...linea(fund) }}>LOS FUNDADORES</div>
+        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 84, lineHeight: 1, color: "#fff", textShadow: sombra, ...linea(google), transform: `${linea(google).transform} scale(${golpe(google, 0.1)})` }}>DE GOOGLE</div>
+        <div style={{ display: "inline-block", marginTop: 14, fontFamily: SERIF, fontStyle: "italic", fontWeight: 800, fontSize: 92, color: "#fff", background: ROJO, padding: "0 28px 8px", boxShadow: sombra, opacity: linea(comprar).opacity, transform: `${linea(comprar).transform} rotate(-2deg) scale(${golpe(miami, 0.12)})` }}>compraron en Miami</div>
       </div>
     </AbsoluteFill>
   );
@@ -347,9 +373,6 @@ const Oficinas: React.FC<{ compania: number; cuatro: number; financiero: number 
       <div style={{ position: "absolute", left: 560, top: 340, fontFamily: SANS, fontWeight: 800, fontSize: 280, color: "#fff", lineHeight: 0.9, textShadow: sombra, transform: `scale(${f >= cuatro ? 1 + 0.25 * Math.exp(-(f - cuatro) / 5) : 1})`, transformOrigin: "left center" }}>×{Math.max(1, n)}</div>
       <Golpe desde={cuatro + 4} style={{ left: 80, top: 920 }}>
         <div style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 700, fontSize: 66, color: "#fff", background: ROJO, padding: "4px 24px", boxShadow: sombra }}>más espacio en Brickell</div>
-      </Golpe>
-      <Golpe desde={financiero} style={{ left: 80, top: 1040 }}>
-        <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 54, color: "#fff", textShadow: sombra }}>en el centro financiero</div>
       </Golpe>
     </>
   );
@@ -483,11 +506,18 @@ const Fiscal: React.FC<{ desde: number; california: number; impuestos: number; f
 };
 
 /** texto enorme detrás de John */
-const Gigante: React.FC<{ texto: string; desde: number; top: number; tam: number; color?: string; serif?: boolean }> = ({ texto, desde, top, tam, color = "#fff", serif = false }) => (
-  <Golpe desde={desde} style={{ left: 0, right: 0, top, textAlign: "center" }} desdeEscala={1.8}>
-    <div style={{ fontFamily: serif ? SERIF : SANS, fontStyle: serif ? "italic" : "normal", fontWeight: 800, fontSize: tam, lineHeight: 0.92, color, letterSpacing: serif ? 0 : -4, textShadow: sombra }}>{texto}</div>
-  </Golpe>
-);
+const Gigante: React.FC<{ texto: string; desde: number; top: number; tam: number; color?: string; serif?: boolean }> = ({ texto, desde, top, tam, color = "#fff", serif = false }) => {
+  const { f, fps } = useVoz();
+  // cabe en 860 px (márgenes de 110 px a cada lado, con hueco para el temblor de la cámara)
+  const ancho = [...texto].reduce((a, ch) => a + (ch === " " ? 0.28 : serif ? 0.5 : 0.72), 0);
+  const t = Math.min(tam, Math.floor(860 / ancho));
+  const vivo = f >= desde ? 1 + 0.025 * ((f - desde) / fps) : 1; // nunca quieto: crece despacio
+  return (
+    <Golpe desde={desde} style={{ left: 0, right: 0, top, textAlign: "center" }} desdeEscala={1.8}>
+      <div style={{ fontFamily: serif ? SERIF : SANS, fontStyle: serif ? "italic" : "normal", fontWeight: 800, fontSize: t, lineHeight: 0.92, color, letterSpacing: serif ? 0 : -4, textShadow: sombra, transform: `scale(${vivo})` }}>{texto}</div>
+    </Golpe>
+  );
+};
 
 /** todo lo que va detrás de John (lo tapa su recorte) */
 const Detras: React.FC<Record<string, number>> = (c) => {
@@ -527,8 +557,9 @@ const Detras: React.FC<Record<string, number>> = (c) => {
       )}
       {entre(c.esUna, c.comenta) && (
         <>
-          <Gigante texto="DECISIÓN" desde={c.decision2} top={290} tam={190} />
-          <Gigante texto="FINANCIERA" desde={c.financiera} top={470} tam={168} />
+          <Gigante texto="es una" desde={c.esUna} top={330} tam={90} serif />
+          <Gigante texto="DECISIÓN" desde={c.decision2} top={440} tam={190} />
+          <Gigante texto="FINANCIERA" desde={c.financiera} top={590} tam={190} color="#FFD9DA" />
         </>
       )}
       {f >= c.comenta && <Cta comenta={c.comenta} brickell={c.brickellCta} oportunidades={c.oportunidades} />}
@@ -544,7 +575,7 @@ const Grafica: React.FC<{ desde: number; capital: number; reacciona: number; alt
   const d = pts.map(([x, y], i) => `${i ? "L" : "M"}${x},${y}`).join(" ");
   return (
     <>
-      <Golpe desde={capital} style={{ left: 70, top: 300 }}>
+      <Golpe desde={desde + 3} style={{ left: 70, top: 300 }}>
         <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 110, color: "#fff", textShadow: sombra, lineHeight: 1 }}>CAPITAL</div>
         <div style={{ fontFamily: SERIF, fontStyle: "italic", fontWeight: 700, fontSize: 56, color: "#fff", background: ROJO, padding: "2px 20px", display: "inline-block" }}>→ inmobiliario</div>
       </Golpe>
