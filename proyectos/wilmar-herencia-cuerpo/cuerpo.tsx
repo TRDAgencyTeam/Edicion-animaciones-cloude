@@ -147,7 +147,7 @@ export const Cuerpo: React.FC = () => {
     T(112, -4, 12, "mesa", 750, 380, 1.65, -5),
     T(116, -4, 14, "mesa", 480, 760, 1.2, 2),
     T(119, -2, 10, "mesa", 480, 760, 1.38, -2),
-    T(120, -6, 15, "plazo", 480, 460, 1.0, 3),
+    T(120, -6, 15, "plazo", 480, 300, 1.05, 3),
     T(123, -4, 12, "plazo", 480, 160, 1.12, -4),
     T(125, -2, 14, "plazo", 260, 450, 1.35, 2),
     T(127, 0, 26, "plazo", 700, 430, 1.35, -2),
@@ -665,10 +665,10 @@ const Mesa: React.FC<Props> = ({ f, P }) => {
 
 // ── 8 · estructurar patrimonio a largo plazo para que puedas invertir ─────────────────────────────────────────────
 const Plazo: React.FC<Props> = ({ f, P }) => {
-  const largo = interpolate(f, [P(125) - 4, P(128) + 6], [0, 1], { ...cl, easing: Easing.inOut(Easing.cubic) });
+  const largo = interpolate(f, [P(121), P(124), P(125) - 4, P(128) + 6], [0, 0.35, 0.35, 1], { ...cl, easing: Easing.inOut(Easing.cubic) });
   return (
     <Panel p="plazo" f={f} fase={7.2}>
-      <Escribe f={f} a={P(123) - 4} d={14} style={{ left: 60, top: 110, fontSize: 64, fontWeight: 800, color: BLANCO }}>
+      <Escribe f={f} a={P(120) - 4} d={18} style={{ left: 60, top: 110, fontSize: 64, fontWeight: 800, color: BLANCO }}>
         Estructurar patrimonio
       </Escribe>
       {/* la línea del tiempo */}
