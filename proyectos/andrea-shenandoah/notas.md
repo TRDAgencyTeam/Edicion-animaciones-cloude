@@ -10,3 +10,4 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - Cierre provisional: «¿Te la imaginas tuya? / Escríbeme y te cuento más» (la llamada a la acción no venía en el guion).
 - Música: «background music» de ZHRØ (freesound, CC BY 4.0): hay que nombrar al autor en el texto de la publicación. Magnific: solo 6 créditos, la música cuesta 80–960.
 - Montaje con ffmpeg (montar.py), no con Remotion: es vídeo real, sin animación.
+- Correcciones de Valentina: sin textos; dejar entero el plano de la puerta (antes se cortaba feo) y quitar el tramo de pared/consola (8–10 s). Ahora: fachada y puerta 3–12.9 · pasillo 13.1–14.4 · pasillo a comedor y sala 24–35 · cocina 38–46 · habitación 133–141 · patio 56–67. 46 s.
