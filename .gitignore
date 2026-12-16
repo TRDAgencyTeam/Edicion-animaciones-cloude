@@ -1,3 +1,5 @@
 node_modules/
 .env.local
 **/revision/
+# los vídeos terminados se entregan aparte: pesan demasiado para el repositorio
+salida/*.mp4
