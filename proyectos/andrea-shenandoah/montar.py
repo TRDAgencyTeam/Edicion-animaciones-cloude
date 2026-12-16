@@ -7,7 +7,7 @@ OUT=sys.argv[1]
 XF=0.6
 # cortada a la música (inicio 2.72 s de la pista): fundidos centrados en 6.90 (salto corto), 8.70, 17.92, 24.88, 31.84, 38.66; final 43.30
 # (inicio, fin, velocidad): la puerta va a 1/2.2 para sostenerla y que el fundido al comedor caiga en 8.70
-segs=[(3.0,10.0,1),(11.0,12.0,1/2.2),(24.0,33.82,1),(38.0,45.56,1),(133.0,140.56,1),(56.0,63.42,1),(68.0,72.94,1)]
+segs=[(3.0,10.0,1),(11.0,12.0,1/2.2),(24.0,33.82,1),(38.0,45.56,1),(85.4,92.96,1),(133.0,140.42,1),(68.0,72.94,1)]
 XFS=[0.2,0.6,0.6,0.6,0.6,0.6]
 MUS=2.72
 # textos: (inicio, fin, texto, tamaño, y)

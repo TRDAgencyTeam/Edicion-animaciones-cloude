@@ -16,3 +16,5 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
   En el patio se quitó la columna y las plantas de cerca (64–67 s del material, con un salto que ya trae el original); el cierre es la casa vista desde el jardín (68–72.9).
 - Corrección 4 de Valentina: quitar 7–8 s (pasando la columna del porche) y pasar de la puerta directo al comedor, sin el pasillo.
   Ahora: fachada 3–10 → salto corto (0,2 s) a la puerta 11–12 a 1/2,2 de velocidad (minterpolate) para sostenerla y que el fundido al comedor siga cayendo en 8,70 → comedor y sala 24–33.82. El resto, igual. 43,3 s.
+- Corrección 5 de Valentina: quitar 32–38 s (patio con parque y zona cubierta) y poner antes de la habitación la sala de estar de arriba (1:26 del material).
+  Ahora: fachada → puerta → comedor y sala → cocina → sala de estar 85.4–92.96 → habitación 133–140.42 → casa desde el jardín 68–72.94. Fundidos en los mismos tiempos de la música. 43,3 s.
