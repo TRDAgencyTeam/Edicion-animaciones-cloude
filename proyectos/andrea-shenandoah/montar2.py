@@ -4,10 +4,18 @@
 import subprocess, os, sys
 SRC = "/mnt/user-data/uploads/c9b2ab72-fbd7-4751-84b1-d474c240d38b/Shenandoah floor plan.mp4"
 P = os.path.dirname(os.path.abspath(__file__))
-TMP = "/tmp/claude-0/s/821279764828/scratchpad/build/v2"; os.makedirs(TMP, exist_ok=True)
 OUT = sys.argv[1]
-BEAT, FASE = 0.5797, 0.526
-b = lambda k: FASE + k * BEAT
+# música: archivo, pulso (s), primer pulso en el vídeo (s), segundo de la pista en que empieza el vídeo
+MUSICAS = {
+    "uplifting": ("uplifting.mp3", 0.5797, 0.526, 0.0),
+    "summer": ("summer.mp3", 0.4990, 0.0, 7.98),      # Rafael Krux, 120 BPM; entra con fuerza a los 15 s de la pista
+    "futurepop": ("futurepop.ogg", 0.5687, 0.0, 13.80),  # Infraction, 105,5 BPM
+}
+MUS = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else "uplifting"
+ARCH, BEAT, FASE, INICIO = MUSICAS[MUS]
+TMP = f"/tmp/claude-0/s/821279764828/scratchpad/build/v2_{MUS}"; os.makedirs(TMP, exist_ok=True)
+REF = 0.5797  # los pulsos de PLANOS están contados con la música de 103,5 BPM; se reescalan al pulso de la música elegida
+b = lambda k: FASE + round(k * REF / BEAT) * BEAT
 XF = 0.2  # fundido corto centrado en cada corte
 
 # (inicio, fin en el material, pulso en el que termina, nombre)
@@ -27,7 +35,9 @@ PLANOS = [
     (67.4, 73.0, 74, "cierre: la casa desde el jardín"),
 ]
 
+import math
 cortes = [0.0] + [b(k) for _, _, k, _ in PLANOS]
+cortes[-1] = FASE + math.ceil((43.2 - FASE) / BEAT) * BEAT  # el final, en el primer pulso desde 43,2 s
 TOTAL = cortes[-1]
 clips = []
 for i, (a, z, _, nombre) in enumerate(PLANOS):
@@ -59,8 +69,8 @@ for i in range(1, len(clips)):
     fc.append(f"[{prev}][v{i}]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]")
     prev, dur = f"x{i}", off + clips[i][1]
 m = len(clips)
-inp += ["-i", f"{P}/medios/sonidos/uplifting.mp3"]
-fc.append(f"[{m}:a]atrim=0:{TOTAL:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={TOTAL-1.2:.3f}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
+inp += ["-i", f"{P}/medios/sonidos/{ARCH}"]
+fc.append(f"[{m}:a]atrim={INICIO}:{INICIO+TOTAL:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={TOTAL-1.2:.3f}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
 subprocess.run(["ffmpeg", "-v", "error", "-y", *inp, "-filter_complex", ";".join(fc), "-map", f"[{prev}]", "-map", "[a]",
                 "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                 "-movflags", "+faststart", "-t", f"{TOTAL:.3f}", OUT], check=True)

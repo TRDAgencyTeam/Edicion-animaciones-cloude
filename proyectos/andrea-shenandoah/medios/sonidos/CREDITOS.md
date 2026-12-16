@@ -1,2 +1,4 @@
 - background.mp3: «background music.mp3» de ZHRØ, licencia by 4.0 (hay que nombrarlo al publicar), https://freesound.org/people/ZHR%C3%98/sounds/544416
 - uplifting.mp3: «Free Uplifting Music» de Seth_Makes_Sounds, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Seth_Makes_Sounds/sounds/670819
+- summer.mp3: «Rafael Krux - Inspiring Advertising - Upbeat Summer Corporate (cc-by) (filmmusic)» de Rafael Krux, licencia by 4.0 (hay que nombrarlo al publicar), https://commons.wikimedia.org/w/index.php?curid=84678522
+- futurepop.ogg: «Infraction - Dance (Upbeat Creative Future Pop)» de Infraction - No Copyright Music, licencia by 3.0 (hay que nombrarlo al publicar), https://commons.wikimedia.org/w/index.php?curid=152439963

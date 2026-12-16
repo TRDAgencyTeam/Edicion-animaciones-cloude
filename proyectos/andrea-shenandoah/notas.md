@@ -24,3 +24,7 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - montar2.py: cada plano estabilizado con vidstab (smoothing 24, zoom 6 %), acelerado ×1,73 (fachada y puerta ×1,37, cierre ×1,21), 13 planos y cortes en el pulso de la música, con fundidos de 0,2 s.
 - Música nueva: «Free Uplifting Music» de Seth_Makes_Sounds (freesound, CC0, no hace falta nombrarlo), 103,5 BPM. La anterior (ZHRØ) ya no se usa.
 - Planos: fachada · puerta · comedor de diario · comedor y sala · cocina · sala de estar · habitación azul · habitación rosa · habitación principal · baño principal · vestidor · habitación principal (ventana) · la casa desde el jardín. 43,4 s.
+- A Valentina no le gustó «Free Uplifting Music». Opciones de música (mismo montaje, cortes reajustados al pulso de cada una; `python3 montar2.py <salida> summer|futurepop`):
+  1. «Inspiring Advertising – Upbeat Summer Corporate» de Rafael Krux (CC BY 4.0), 120 BPM, desde el segundo 7,98 de la pista. 43,4 s.
+  2. «Dance (Upbeat Creative Future Pop)» de Infraction (CC BY 3.0), 105,5 BPM, desde el segundo 13,8. 43,2 s.
+  Las dos piden nombrar al autor al publicar. Están en salida/opciones-musica/.
