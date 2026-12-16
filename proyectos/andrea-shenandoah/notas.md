@@ -1,0 +1,12 @@
+# Reel recorrido casa modelo Shenandoah (Mattamy Homes, Port St. Lucie) para Andrea Hidalgo: ~45 s, ritmo pausado, sin voz, música de fondo y textos cortos
+
+Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus palabras.
+
+## Reel Shenandoah (Andrea Hidalgo) – 15/12/2026
+- Material: «Shenandoah floor plan.mp4» (2:48, 886×1920, sin sonido). Referencia IG DFbh1_dvy7w (12 s, otra casa con piscina).
+- El guion técnico describe la casa de la referencia (piscina, lanai); el material no tiene piscina. Valentina aprobó el recorrido adaptado:
+  fachada 3–10.5 · recibidor 12.5–17 · sala/comedor 28–35 · cocina 38–46 · habitación principal 133–141 · patio 56–70 (segundos del material), fundidos de 0,6 s, 46 s en total.
+- Sin voz (no hay grabación de Andrea). Textos cortos en Figtree con datos del cartel (4 hab, 2.5 baños, 2,582 sq ft) y de la URL (Cadence at Tradition, Port St. Lucie).
+- Cierre provisional: «¿Te la imaginas tuya? / Escríbeme y te cuento más» (la llamada a la acción no venía en el guion).
+- Música: «background music» de ZHRØ (freesound, CC BY 4.0): hay que nombrar al autor en el texto de la publicación. Magnific: solo 6 créditos, la música cuesta 80–960.
+- Montaje con ffmpeg (montar.py), no con Remotion: es vídeo real, sin animación.
