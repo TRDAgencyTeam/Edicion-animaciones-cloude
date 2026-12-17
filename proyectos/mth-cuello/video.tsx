@@ -106,6 +106,10 @@ export function Personaje({ giro = -12, mueca = 1, dolor = 1 }: { giro?: number;
           <stop offset="0" stopColor={C.azulMedio} />
           <stop offset="1" stopColor={C.celeste} />
         </linearGradient>
+        <linearGradient id="antebrazo" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#F2B48E" />
+          <stop offset="1" stopColor="#C9805E" />
+        </linearGradient>
         <linearGradient id="pelo" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#4A2F22" />
           <stop offset="1" stopColor="#24150F" />
@@ -201,15 +205,20 @@ export function Personaje({ giro = -12, mueca = 1, dolor = 1 }: { giro?: number;
         <path d="M712 830 C 712 940, 640 1020, 540 1020" stroke={C.celeste} strokeWidth={5} fill="none" opacity={0.5} />
       </g>
 
-      {/* el brazo: sale del hombro y la mano agarra la nuca */}
-      <path d="M800 1330 C 850 1220, 800 1130, 718 1092" stroke="url(#manga)" strokeWidth={104} fill="none" strokeLinecap="round" />
-      <path d="M718 1092 C 690 1080, 672 1066, 662 1050" stroke="url(#cuelloPiel)" strokeWidth={70} fill="none" strokeLinecap="round" />
-      <g transform="translate(646 1030) rotate(-28)">
-        <rect x={-34} y={-46} width={84} height={96} rx={40} fill="url(#piel)" />
-        {[0, 1, 2, 3].map((k) => (
-          <rect key={k} x={-62} y={-44 + k * 22} width={56} height={22} rx={11} fill="url(#piel)" stroke="#C47B59" strokeWidth={2} />
+      {/* el brazo: codo hacia fuera y la palma abierta apoyada en el lado del cuello, como al ir a torcerlo */}
+      <g transform="translate(690 1052) rotate(-14)">
+        {/* la mano, con los dedos juntos, apoyada en el lado del cuello */}
+        <path d="M44 -32 C 14 -40, -36 -40, -60 -28 C -82 -16, -82 16, -60 26 C -36 38, 14 38, 44 30 Z" fill="url(#piel)" />
+        {[-12, 4, 18].map((y, k) => (
+          <path key={k} d={`M-76 ${y} C -64 ${y - 2}, -50 ${y - 2}, -38 ${y}`} stroke="#C47B59" strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.55} />
         ))}
+        {/* pulgar, pegado arriba hacia la mandíbula */}
+        <path d="M30 -30 C 14 -52, -14 -60, -32 -52 C -40 -46, -34 -38, -22 -38 C -4 -38, 10 -32, 22 -22 Z" fill="url(#piel)" stroke="#C47B59" strokeWidth={2} strokeOpacity={0.4} />
       </g>
+      <path d="M930 1150 C 860 1110, 790 1084, 726 1062" stroke="url(#antebrazo)" strokeWidth={60} fill="none" strokeLinecap="round" />
+      <path d="M870 1236 C 900 1200, 918 1176, 930 1150" stroke="url(#antebrazo)" strokeWidth={74} fill="none" strokeLinecap="round" />
+      <path d="M800 1290 C 820 1270, 840 1252, 868 1238" stroke="url(#manga)" strokeWidth={118} fill="none" strokeLinecap="round" />
+      
 
       {/* líneas de tensión junto a la articulación */}
       <g stroke={C.rojo} strokeWidth={7} strokeLinecap="round" opacity={dolor}>

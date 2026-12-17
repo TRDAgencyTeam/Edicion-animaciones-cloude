@@ -10,3 +10,4 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 
 ## Primer fotograma
 - v1: la cara tapaba el título y la mano flotaba. v2: personaje más abajo, brazo que sale del hombro, rayos X del cuello con borde suave.
+- v3 (Vale: «la mano se ve rara»): el puño flotaba sobre el cuello. Ahora el codo sale hacia fuera desde el hombro y la mano va con los dedos juntos, apoyada en el lado del cuello.
