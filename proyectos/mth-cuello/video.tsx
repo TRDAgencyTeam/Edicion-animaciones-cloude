@@ -628,10 +628,11 @@ const tramo = (f: number, a: number, b: number, de = 0, a2 = 1, e = suave) =>
   interpolate(f, [a, b], [de, a2], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: e });
 
 /** un título que entra con muelle y se va hacia arriba */
-function Rotulo({ desde, hasta, children, top = 380 }: { desde: number; hasta: number; children: React.ReactNode; top?: number }) {
+function Rotulo({ desde, hasta, children, top = 380, rapido = false }: { desde: number; hasta: number; children: React.ReactNode; top?: number; rapido?: boolean }) {
   const { f, fps } = useVoz();
   if (f < desde - 1 || f > hasta + 14) return null;
-  const entra = desde <= 0 ? 1 : spring({ frame: f - desde, fps, config: { damping: 14, stiffness: 170, mass: 0.7 } });
+  // «rapido»: entra con una curva que acaba quieta a los 14 fotogramas (para el último fotograma, que es el primero)
+  const entra = desde <= 0 ? 1 : rapido ? tramo(f, desde, desde + 14, 0, 1, Easing.out(Easing.cubic)) : spring({ frame: f - desde, fps, config: { damping: 14, stiffness: 170, mass: 0.7 } });
   const sale = tramo(f, hasta, hasta + 12);
   return (
     <div style={{ position: "absolute", top, left: 0, right: 0, textAlign: "center", fontFamily: POPPINS, color: C.blanco, lineHeight: 1,
@@ -651,7 +652,8 @@ const Caja = ({ t, fondo = C.rojo, s = 52 }: { t: string; fondo?: string; s?: nu
 /** el subtítulo de DiaTres: Poppins cursiva, 2-3 palabras, la palabra clave en amarillo */
 const CLAVES = new Set(["neck", "tight", "sound", "bone", "tiny", "gas", "bubble", "twist", "quickly", "pressure", "drops", "again", "resets", "backfire", "ligaments", "muscles", "stiff", "relief", "specialists", "xrays", "guessing", "force", "share"]);
 function Subtitulo({ top = 1290 }: { top?: number }) {
-  const { f, palabras, fps } = useVoz();
+  const { f, palabras, fps, frames } = useVoz();
+  const fin = 1 - tramo(f, frames - 24, frames - 8);
   const tarjetas = React.useMemo(() => {
     const out: (typeof palabras)[] = [];
     let act: typeof palabras = [];
@@ -668,7 +670,7 @@ function Subtitulo({ top = 1290 }: { top?: number }) {
   const entra = spring({ frame: f - t[0].fs, fps, config: { damping: 16, stiffness: 220 } });
   return (
     <div style={{ position: "absolute", top, left: 60, right: 60, textAlign: "center", fontFamily: POPPINS, fontStyle: "italic", fontWeight: 600, fontSize: 66,
-      textShadow: "0 4px 18px rgba(0,8,30,0.85), 0 0 3px rgba(0,8,30,0.9)", transform: `translateY(${(1 - entra) * 14}px)`, opacity: entra }}>
+      textShadow: "0 4px 18px rgba(0,8,30,0.85), 0 0 3px rgba(0,8,30,0.9)", transform: `translateY(${(1 - entra) * 14}px)`, opacity: entra * fin }}>
       {t.map((p, k) => {
         const dicha = f >= p.f;
         const clave = CLAVES.has(p.texto.toLowerCase().replace(/[^a-z]/g, ""));
@@ -792,68 +794,440 @@ const Etiqueta2 = ({ texto, desde, hasta, color = C.celeste }: { texto: string; 
   return <div style={{ opacity: op }}><Etiqueta texto={texto} color={color} /></div>;
 };
 
+// ---------------------------------------------------------------------------------------------------------------
+// las escenas del resto del vídeo
+
+/** el anillo que se llena alrededor de la articulación: ~20 min hasta que se puede volver a tronar */
+function Reloj({ x, y, r, avance, o }: { x: number; y: number; r: number; avance: number; o: number }) {
+  if (o <= 0) return null;
+  const a = -Math.PI / 2 + avance * Math.PI * 2;
+  const large = avance > 0.5 ? 1 : 0;
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: o }}>
+      <circle cx={x} cy={y} r={r} fill="none" stroke={C.blanco} strokeWidth={10} opacity={0.18} />
+      {avance > 0.001 && (
+        <path d={`M${x} ${y - r} A ${r} ${r} 0 ${large} 1 ${x + Math.cos(a) * r} ${y + Math.sin(a) * r}`} stroke={C.amarillo} strokeWidth={12} fill="none" strokeLinecap="round" style={{ filter: `drop-shadow(0 0 10px ${C.amarillo})` }} />
+      )}
+      <circle cx={x + Math.cos(a) * r} cy={y + Math.sin(a) * r} r={12} fill={C.amarillo} />
+    </svg>
+  );
+}
+
+/** signos de interrogación que aparecen dentro del cuello: no sabes qué pasa dentro */
+function Dudas({ desde, hasta }: { desde: number; hasta: number }) {
+  const { f, fps } = useVoz();
+  if (f < desde || f > hasta + 12) return null;
+  const sale = tramo(f, hasta, hasta + 12);
+  const pos: [number, number, number][] = [[430, 1080, 0], [660, 1050, 5], [560, 1250, 10]];
+  return (
+    <>
+      {pos.map(([x, y, d], k) => {
+        const e = spring({ frame: f - desde - d, fps, config: { damping: 9, stiffness: 180 } });
+        return (
+          <div key={k} style={{ position: "absolute", left: x - 40, top: y - 60 + Math.sin((f + d * 7) / 10) * 6, width: 80, textAlign: "center", fontFamily: POPPINS, fontWeight: 800, fontSize: 110, color: C.amarillo,
+            transform: `scale(${e})`, opacity: 1 - sale, textShadow: "0 6px 24px rgba(0,0,0,0.5)" }}>?</div>
+        );
+      })}
+    </>
+  );
+}
+
+/** la columna cervical de frente, con arterias, ligamentos y músculos */
+function Anatomia({ arterias, musculos, ligamentos, sacudida, f }: { arterias: number; musculos: number; ligamentos: number; sacudida: number; f: number }) {
+  const n = 7, y0 = 690, paso = 92;
+  const temblor = sacudida * Math.sin(f * 2.2) * 14;
+  return (
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+      <defs>
+        <linearGradient id="huesoA" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#FFFFFF" />
+          <stop offset="1" stopColor="#B7D6F0" />
+        </linearGradient>
+        <filter id="brilloAn" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="8" result="b" />
+          <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+        </filter>
+      </defs>
+      {/* músculos a los lados */}
+      <g opacity={musculos * 0.85}>
+        {[-1, 1].map((l) => (
+          <g key={l}>
+            {[0, 1, 2, 3, 4].map((k) => (
+              <path key={k} d={`M${540 + l * (150 + k * 16)} ${y0 - 40} C ${540 + l * (210 + k * 14)} ${y0 + 200}, ${540 + l * (230 + k * 10)} ${y0 + 420}, ${540 + l * (300 + k * 8)} ${y0 + 690}`}
+                stroke={sacudida > 0.3 ? "#FF6B6B" : "#E86A6A"} strokeWidth={16} fill="none" strokeLinecap="round" opacity={0.55 + 0.1 * (k % 2)} />
+            ))}
+          </g>
+        ))}
+      </g>
+      <g transform={`translate(${temblor} 0) skewX(${sacudida * Math.sin(f * 1.3) * 4})`} style={{ transformOrigin: "540px 1000px" }}>
+        {/* arterias vertebrales */}
+        {[-1, 1].map((l) => (
+          <path key={l} d={`M${540 + l * 88} ${y0 - 80} C ${540 + l * 80} ${y0 + 200}, ${540 + l * 96} ${y0 + 420}, ${540 + l * 88} ${y0 + 700}`} stroke={C.rojo} strokeWidth={12} fill="none"
+            strokeDasharray={1000} strokeDashoffset={1000 * (1 - arterias)} filter="url(#brilloAn)" />
+        ))}
+        {/* vértebras */}
+        {Array.from({ length: n }).map((_, i) => {
+          const y = y0 + i * paso, w = 120 + i * 6;
+          return (
+            <g key={i}>
+              <rect x={540 - w * 0.95} y={y - 10} width={w * 1.9} height={24} rx={12} fill="url(#huesoA)" />
+              <rect x={540 - w / 2} y={y - 30} width={w} height={64} rx={20} fill="url(#huesoA)" />
+              <circle cx={540 - 88} cy={y + 2} r={9} fill="#0A2A6A" opacity={0.6} />
+              <circle cx={540 + 88} cy={y + 2} r={9} fill="#0A2A6A" opacity={0.6} />
+              {i < n - 1 && <rect x={540 - w / 2 + 8} y={y + 36} width={w - 16} height={18} rx={9} fill={C.celeste} opacity={0.9} />}
+            </g>
+          );
+        })}
+        {/* ligamentos: bandas amarillas por delante */}
+        <rect x={540 - 22} y={y0 - 40} width={44} height={paso * (n - 1) + 80} rx={18} fill={C.amarillo} opacity={0.55 * ligamentos} />
+        {[-1, 1].map((l) => (
+          <path key={l} d={`M${540 + l * 70} ${y0 - 30} L ${540 + l * 76} ${y0 + paso * (n - 1) + 30}`} stroke={C.amarillo} strokeWidth={10} opacity={0.8 * ligamentos} strokeLinecap="round" />
+        ))}
+      </g>
+      {/* rótulos */}
+      {[
+        { t: "ARTERIES", c: C.rojo, o: arterias, y: y0 + 170, x: 96 },
+        { t: "MUSCLES", c: "#FF8A8A", o: musculos, y: y0 + 430, x: 96 },
+        { t: "LIGAMENTS", c: C.amarillo, o: ligamentos, y: y0 + 300, x: 700 },
+      ].map((r, k) => (
+        <g key={k} opacity={r.o}>
+          <circle cx={r.x} cy={r.y - 8} r={7} fill={r.c} />
+          <text x={r.x + 18} y={r.y} fontFamily={POPPINS} fontWeight={700} fontSize={34} letterSpacing={1.5} fill={C.blanco}>{r.t}</text>
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+/** el círculo vicioso: ligamentos → músculos → rigidez → ganas de tronar */
+function Ciclo({ pasos, giro, f }: { pasos: number[]; giro: number; f: number }) {
+  const cx = 540, cy = 1010, R = 250;
+  const nodos = [
+    { t: "LIGAMENTS", t2: "STRAINED", c: C.amarillo },
+    { t: "MUSCLES", t2: "TIGHTEN", c: "#FF7A7A" },
+    { t: "STIFF", t2: "NECK", c: C.celeste },
+    { t: "POP IT", t2: "AGAIN", c: C.blanco },
+  ];
+  return (
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+      <g transform={`rotate(${giro} ${cx} ${cy})`}>
+        <circle cx={cx} cy={cy} r={R} fill="none" stroke={C.blanco} strokeWidth={6} opacity={0.12} />
+        {nodos.map((n, i) => {
+          const a0 = -Math.PI / 2 + (i * Math.PI) / 2 + 0.32, a1 = a0 + Math.PI / 2 - 0.64;
+          const p = pasos[(i + 1) % 4] ?? 0; // la flecha hacia el siguiente
+          const a = a0 + (a1 - a0) * p;
+          return (
+            p > 0.01 && (
+              <g key={`f${i}`}>
+                <path d={`M${cx + Math.cos(a0) * R} ${cy + Math.sin(a0) * R} A ${R} ${R} 0 0 1 ${cx + Math.cos(a) * R} ${cy + Math.sin(a) * R}`} stroke={C.celeste} strokeWidth={10} fill="none" strokeLinecap="round" />
+                <g transform={`translate(${cx + Math.cos(a) * R} ${cy + Math.sin(a) * R}) rotate(${(a * 180) / Math.PI + 90})`}>
+                  <path d="M-16 -8 L 0 14 L 16 -8" stroke={C.celeste} strokeWidth={10} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+                </g>
+              </g>
+            )
+          );
+        })}
+      </g>
+      {nodos.map((n, i) => {
+        const a = -Math.PI / 2 + (i * Math.PI) / 2 + (giro * Math.PI) / 180;
+        const x = cx + Math.cos(a) * R, y = cy + Math.sin(a) * R;
+        const e = pasos[i];
+        if (e <= 0.001) return null;
+        return (
+          <g key={i} transform={`translate(${x} ${y}) scale(${e})`}>
+            <circle r={92} fill="#071A4D" stroke={n.c} strokeWidth={6} style={{ filter: `drop-shadow(0 0 16px ${n.c}88)` }} />
+            <text y={-4} textAnchor="middle" fontFamily={POPPINS} fontWeight={800} fontSize={i === 0 ? 24 : 27} fill={n.c}>{n.t}</text>
+            <text y={28} textAnchor="middle" fontFamily={POPPINS} fontWeight={600} fontSize={22} fill={C.blanco}>{n.t2}</text>
+          </g>
+        );
+      })}
+      {/* en el centro, el cuello */}
+      <g transform={`translate(${cx} ${cy})`} opacity={Math.min(1, pasos[0] * 2)}>
+        {[0, 1, 2, 3].map((i) => (
+          <g key={i}>
+            <rect x={-34} y={-70 + i * 38} width={68} height={28} rx={10} fill={i === 2 ? "#FFD2D2" : C.blanco} />
+            <rect x={-56} y={-62 + i * 38} width={112} height={12} rx={6} fill={i === 2 ? "#F48A8A" : "#CFE4F7"} />
+          </g>
+        ))}
+        <circle r={70 + Math.sin(f / 6) * 4} fill="none" stroke={C.rojo} strokeWidth={4} opacity={0.4} />
+      </g>
+    </svg>
+  );
+}
+
+/** la barra de alivio: se llena rápido y se vacía enseguida */
+function Alivio({ nivel, o }: { nivel: number; o: number }) {
+  if (o <= 0) return null;
+  const w = 720, x = 180, y = 960;
+  const color = nivel > 0.45 ? C.amarillo : C.rojo;
+  return (
+    <div style={{ position: "absolute", inset: 0, opacity: o }}>
+      <div style={{ position: "absolute", left: x, top: y - 70, fontFamily: POPPINS, fontWeight: 700, fontSize: 32, letterSpacing: 2, color: C.blanco }}>RELIEF</div>
+      <div style={{ position: "absolute", left: x, top: y, width: w, height: 90, borderRadius: 45, background: "#071A4D", border: `5px solid ${C.blanco}33` }} />
+      <div style={{ position: "absolute", left: x + 10, top: y + 10, width: Math.max(0, (w - 20) * nivel), height: 70, borderRadius: 35, background: `linear-gradient(90deg, ${color}, ${color}cc)`, boxShadow: `0 0 30px ${color}88` }} />
+      <div style={{ position: "absolute", left: x, top: y + 110, width: w, textAlign: "right", fontFamily: POPPINS, fontWeight: 800, fontSize: 64, color }}>{Math.round(nivel * 100)}%</div>
+    </div>
+  );
+}
+
+/** la radiografía lateral del cuello en la clínica, con el barrido y la mira en C4–C5 */
+function Radiografia({ barrido, mira, f }: { barrido: number; mira: number; f: number }) {
+  const px = 220, py = 760, pw = 640, ph = 620;
+  const curva = (t: number): P => [600 - Math.sin(t * Math.PI) * 60 + t * -10, 950 + t * 360];
+  const objetivo = curva(3.5 / 7);
+  return (
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+      <defs>
+        <filter id="brilloX" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="6" result="b" />
+          <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+        </filter>
+        <clipPath id="panelX"><rect x={px} y={py} width={pw} height={ph} rx={28} /></clipPath>
+        <linearGradient id="barridoX" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={C.celeste} stopOpacity={0} />
+          <stop offset="1" stopColor={C.celeste} stopOpacity={0.55} />
+        </linearGradient>
+      </defs>
+      <rect x={px} y={py} width={pw} height={ph} rx={28} fill="#04103A" stroke={C.celeste} strokeWidth={5} style={{ filter: `drop-shadow(0 0 24px ${C.celeste}55)` }} />
+      <g clipPath="url(#panelX)" filter="url(#brilloX)">
+        {/* cráneo de perfil */}
+        <path d="M400 960 C 360 860, 420 790, 520 785 C 640 780, 720 850, 712 940 C 708 990, 690 1010, 680 1040 C 676 1062, 650 1070, 630 1062 L 600 1050" stroke="#DDEBFA" strokeWidth={6} fill="#DDEBFA22" />
+        <path d="M600 1050 C 620 1080, 660 1086, 690 1070" stroke="#DDEBFA" strokeWidth={6} fill="none" opacity={0.8} />
+        {/* vértebras siguiendo la curva del cuello */}
+        {Array.from({ length: 7 }).map((_, i) => {
+          const [x, y] = curva((i + 0.5) / 7);
+          const roja = i === 3 || i === 4;
+          return (
+            <g key={i} transform={`translate(${x} ${y})`}>
+              <rect x={-34} y={-18} width={60} height={36} rx={8} fill={roja && mira > 0.5 ? "#FFB4B4" : "#E6F1FC"} opacity={0.9} />
+              <path d="M26 -6 L 70 -2 L 66 10 L 26 8 Z" fill="#E6F1FC" opacity={0.75} />
+              <text x={-90} y={8} fontFamily={POPPINS} fontWeight={600} fontSize={20} fill={C.celeste} opacity={0.8}>{`C${i + 1}`}</text>
+            </g>
+          );
+        })}
+        {/* barrido */}
+        {barrido > 0 && barrido < 1 && <rect x={px} y={py + ph * barrido - 160} width={pw} height={160} fill="url(#barridoX)" />}
+        {barrido > 0 && barrido < 1 && <rect x={px} y={py + ph * barrido - 3} width={pw} height={6} fill={C.celeste} />}
+      </g>
+      {/* la mira en C4–C5 */}
+      {mira > 0.01 && (
+        <g transform={`translate(${objetivo[0]} ${objetivo[1]}) scale(${1.8 - 0.8 * mira}) rotate(${(1 - mira) * 45})`} opacity={mira}>
+          {[[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([sx, sy], k) => (
+            <path key={k} d={`M${sx * 62} ${sy * 30} L ${sx * 62} ${sy * 58} L ${sx * 34} ${sy * 58}`} stroke={C.amarillo} strokeWidth={8} fill="none" strokeLinecap="round" />
+          ))}
+          <text x={78} y={10} fontFamily={POPPINS} fontWeight={800} fontSize={30} fill={C.amarillo}>C4–C5</text>
+        </g>
+      )}
+      <circle cx={px + pw - 36} cy={py + 34} r={9} fill={C.rojo} opacity={0.5 + 0.5 * Math.sin(f / 8)} />
+    </svg>
+  );
+}
+
+const Ciudades = () => (
+  <div style={{ marginTop: 18, display: "inline-block", padding: "8px 22px 10px", borderRadius: 12, background: C.azul, fontWeight: 600, fontSize: 36, color: C.blanco }}>
+    Orlando · Kissimmee · Melbourne
+  </div>
+);
+
 export default function Video() {
-  const { f, fps, cue, cueFin } = useVoz();
-  // A: el personaje se tuerce el cuello y suena
-  const tTight = cue("tight?");
+  const { f, fps, cue, frames } = useVoz();
+  const ventana = (a: number, b: number, e = 10) => Math.min(tramo(f, a - e, a + e), 1 - tramo(f, b - e, b + e));
+
+  // los momentos
+  const tTight = cue("tight?"), tThat = cue("That"), tIts = cue("it's"), tWhen = cue("When");
+  const tTry = cue("Try"), tAgain = cue("again"), tAway = cue("away."), tIt = cue("it", 1, cue("away.")), tUntil = cue("until"), tResets = cue("resets.");
+  const tThe = cue("the", 1, cue("resets.")), tForcing = cue("forcing"), tKnowing = cue("knowing"), tInside = cue("inside"), tBackfire = cue("backfire.");
+  const tTug = cue("Tugging"), tSudden = cue("sudden"), tDelicate = cue("delicate"), tTissues = cue("tissues"), tStructures = cue("structures");
+  const tOver = cue("Over"), tLig = cue("ligaments,"), tMus = cue("muscles"), tStiff = cue("stiff"), tPop = cue("pop"), tAgain2 = cue("again", 2);
+  const tA = cue("quick") - 6, tBrief = cue("brief"), tWhen2 = cue("When", 2), tChecked = cue("checked"), tTrained = cue("trained");
+  const tAt = cue("at", 1, cue("matters.")), tXrays = cue("X-rays"), tTargeted = cue("targeted"), tGuess = cue("guessing.");
+  const tDont = cue("Don't"), tShare = cue("Share");
+  const tFinal = frames - 26;
+
+  // A–D: el chasquido, la cámara entra, la burbuja y la presión (como en el gancho aprobado)
   const torsion = tramo(f, 0, tTight - 4, 0, 1, Easing.in(Easing.quad));
   const chasquido = spring({ frame: f - tTight, fps, config: { damping: 9, stiffness: 260, mass: 0.6 } });
-  const giro = f < tTight ? -12 - 10 * torsion : -22 + 32 * chasquido;
-  const pop = f >= tTight ? tramo(f, tTight, tTight + 26, 0, 1, Easing.out(Easing.cubic)) : 0;
+  const pop = f >= tTight && f < tThat ? tramo(f, tTight, tTight + 26, 0, 1, Easing.out(Easing.cubic)) : 0;
   const temblor = f >= tTight && f < tTight + 10 ? Math.sin(f * 2.6) * (10 - (f - tTight)) * 1.4 : 0;
-  // B: la cámara entra en el cuello
-  const zoom = tramo(f, cue("That"), cue("it's") + 8, 1, 4.2, Easing.inOut(Easing.cubic));
-  const verPersonaje = 1 - tramo(f, cue("it's") - 10, cue("it's") + 8);
-  // C: dentro de la articulación
-  const verJunta = tramo(f, cue("it's") - 10, cue("it's") + 8);
-  const juntaZoom = interpolate(verJunta, [0, 1], [0.55, 1]);
+  const verJunta = ventana(tIts, tTry);
+  const juntaZoom = interpolate(tramo(f, tIts - 10, tIts + 8), [0, 1], [0.55, 1]) + tramo(f, tIts, tTry, 0, 0.14, Easing.linear) + tramo(f, tTry - 10, tTry + 8, 0, 1.2);
   const bur1 = spring({ frame: f - cue("bubble."), fps, config: { damping: 9, stiffness: 140 } }) * 0.45 + tramo(f, cue("tiny"), cue("bubble.")) * 0.15;
-  // D: torcer rápido → baja la presión → se forma la burbuja
-  const tWhen = cue("When");
   const reinicia = tramo(f, tWhen, tWhen + 14);
   const hueco = spring({ frame: f - cue("twist"), fps, config: { damping: 12, stiffness: 120 } });
   const presion = spring({ frame: f - cue("twist") - 4, fps, config: { damping: 13 } });
   const aguja = 1 - tramo(f, cue("drops"), cue("drops") + 22, 0, 1, Easing.inOut(Easing.cubic));
   const tB2 = cue("bubble.", 2);
   const bur2 = spring({ frame: f - cue("forms"), fps, config: { damping: 10, stiffness: 150 } });
-  const popB = f >= tB2 ? tramo(f, tB2, tB2 + 24, 0, 1, Easing.out(Easing.cubic)) : 0;
+  const popB = f >= tB2 && f < tTry ? tramo(f, tB2, tB2 + 24, 0, 1, Easing.out(Easing.cubic)) : 0;
   const burbuja = f < tWhen ? bur1 : Math.max(bur1 * (1 - reinicia), bur2);
-  const respira = Math.sin(f / 22);
+
+  // el personaje: tres ventanas (gancho, «try again» + «forcing», y el cierre)
+  const verP = Math.max(1 - tramo(f, tIts - 10, tIts + 8), ventana(tTry, tTug), tramo(f, tDont - 14, tDont + 6));
+  let zoom = 1;
+  if (f < tTry - 12) zoom = tramo(f, tThat, tIts + 8, 1, 4.2, Easing.inOut(Easing.cubic));
+  else if (f < tDont - 14) zoom = tramo(f, tTry - 12, cue("popping", 1, tTry - 20) + 10, 4.2, 1, Easing.out(Easing.cubic)) + tramo(f, tInside, tTug + 8, 0, 0.6, Easing.inOut(Easing.cubic));
+  else zoom = tramo(f, tDont - 14, cue("force", 1, tDont - 5) + 12, 2.6, 1, Easing.out(Easing.cubic));
+  let giro = -12;
+  if (f < tTry - 12) giro = f < tTight ? -12 - 10 * torsion : -22 + 32 * chasquido;
+  else if (f < tDont - 14) {
+    // lo intenta otra vez y no suena; luego lo fuerza
+    const intento = tramo(f, cue("popping", 1, tTry - 20), tAgain + 6, 0, 1, Easing.in(Easing.quad)) * (1 - tramo(f, tAway, tAway + 16, 0, 1, Easing.out(Easing.back(2))));
+    const fuerza = tramo(f, tForcing - 4, tForcing + 8) * (1 - tramo(f, tInside, tInside + 10));
+    giro = -12 - 14 * intento + fuerza * 16 * Math.sin((f - tForcing) / 3.2);
+  }
+  const respira = Math.sin(f / 22) * (1 - tramo(f, frames - 40, frames - 1));
+
+  // F–G: anatomía
+  const verAn = ventana(tTug, tOver, 12);
+  const anZoom = interpolate(tramo(f, tTug - 12, tTug + 10), [0, 1], [0.6, 1]) * (1 - 0.55 * tramo(f, tOver - 12, tOver + 10, 0, 1, Easing.inOut(Easing.cubic)));
+  const sacudida = tramo(f, tSudden - 2, tSudden + 4) * (1 - tramo(f, cue("stress") + 6, cue("stress") + 30));
+
+  // H: el ciclo
+  const verCi = ventana(tOver, tA, 12);
+  const pasos = [tLig, tMus, tStiff, tPop].map((t) => spring({ frame: f - t, fps, config: { damping: 12, stiffness: 160 } }));
+  const giroCiclo = tramo(f, tAgain2, tA + 12, 0, 90, Easing.inOut(Easing.cubic));
+
+  // I: el alivio dura poco
+  const verAl = ventana(tA, tWhen2, 10);
+  const nivel = tramo(f, cue("pop", 2), cue("pop", 2) + 14, 0, 1, Easing.out(Easing.cubic)) - tramo(f, tBrief, cue("relief.") + 14, 0, 0.88, Easing.in(Easing.cubic));
+
+  // J–K: la clínica
+  const verX = ventana(tWhen2, tDont, 12);
+  const xZoom = interpolate(tramo(f, tWhen2 - 12, tWhen2 + 12), [0, 1], [0.7, 1]) + tramo(f, tDont - 14, tDont + 6, 0, 1.4, Easing.in(Easing.cubic));
+  const barrido = tramo(f, tXrays - 4, tXrays + 50, 0, 1, Easing.inOut(Easing.quad));
+  const mira = spring({ frame: f - tTargeted, fps, config: { damping: 13, stiffness: 150 } });
+
+  // reloj de 20 minutos alrededor de la articulación
+  const reloj = tramo(f, tUntil, tResets + 30, 0, 1, Easing.inOut(Easing.cubic));
+  const verReloj = ventana(tIt, tThe, 8);
+
+  const tinte = verP > 0.5 ? C.azul : C.marino;
 
   return (
     <AbsoluteFill style={{ background: C.fondo }}>
-      <Fondo tinte={verJunta > 0.5 ? C.marino : C.azul} />
-      {verPersonaje > 0 && (
-        <AbsoluteFill style={{ opacity: verPersonaje, transform: `translateX(${temblor}px) scale(${zoom})`, transformOrigin: "540px 1175px", filter: `blur(${(zoom - 1) * 1.2 * (1 - verPersonaje)}px)` }}>
+      <Fondo tinte={tinte} />
+      {verP > 0 && (
+        <AbsoluteFill style={{ opacity: verP, transform: `translateX(${temblor}px) scale(${zoom})`, transformOrigin: "540px 1175px" }}>
           <PersonajePlano giro={giro * 0.5} dolor={1} pop={pop} respira={respira} />
         </AbsoluteFill>
       )}
+      <Reloj x={540} y={1175} r={150} avance={reloj} o={verReloj * verP} />
+      <Dudas desde={tKnowing} hasta={tInside + 6} />
       {verJunta > 0 && (
-        <AbsoluteFill style={{ opacity: verJunta, transform: `scale(${juntaZoom + tramo(f, cue("it's"), cue("it's") + 8 * fps, 0, 0.14, Easing.linear)}) rotate(${(f < tWhen ? 0 : hueco) * -5}deg)`, transformOrigin: "540px 1010px" }}>
+        <AbsoluteFill style={{ opacity: verJunta, transform: `scale(${juntaZoom}) rotate(${(f < tWhen ? 0 : hueco) * -5}deg)`, transformOrigin: "540px 1010px" }}>
           <Articulacion hueco={f < tWhen ? 0 : hueco} burbuja={burbuja} popB={popB} presion={f < tWhen ? 0 : presion} aguja={aguja} />
         </AbsoluteFill>
       )}
+      {verAn > 0 && (
+        <AbsoluteFill style={{ opacity: verAn, transform: `scale(${anZoom})`, transformOrigin: "540px 1010px" }}>
+          <Anatomia f={f} sacudida={sacudida} arterias={tramo(f, tDelicate - 4, tDelicate + 22)} musculos={tramo(f, tTissues - 4, tTissues + 16)} ligamentos={tramo(f, tStructures - 4, tStructures + 16)} />
+        </AbsoluteFill>
+      )}
+      {verCi > 0 && (
+        <AbsoluteFill style={{ opacity: verCi, transform: `scale(${interpolate(verCi, [0, 1], [0.8, 1])})`, transformOrigin: "540px 1010px" }}>
+          <Ciclo f={f} pasos={pasos} giro={giroCiclo} />
+        </AbsoluteFill>
+      )}
+      <Alivio nivel={Math.max(0, nivel)} o={verAl} />
+      {verX > 0 && (
+        <AbsoluteFill style={{ opacity: verX, transform: `scale(${xZoom})`, transformOrigin: "540px 1080px" }}>
+          <Radiografia f={f} barrido={barrido} mira={mira} />
+        </AbsoluteFill>
+      )}
 
-      <Etiqueta2 texto="NECK CHECK · ORLANDO, FL" desde={0} hasta={cue("it's") - 6} />
-      <Etiqueta2 texto="INSIDE THE JOINT · C4–C5" desde={cue("it's")} hasta={99999} />
+      {/* etiquetas de arriba */}
+      <Etiqueta2 texto="NECK CHECK · ORLANDO, FL" desde={0} hasta={tIts - 6} />
+      <Etiqueta2 texto="INSIDE THE JOINT · C4–C5" desde={tIts} hasta={tTry - 6} />
+      <Etiqueta2 texto="NECK CHECK · ORLANDO, FL" desde={tTry} hasta={tTug - 6} />
+      <Etiqueta2 texto="CERVICAL SPINE · FRONT VIEW" desde={tTug} hasta={tOver - 6} />
+      <Etiqueta2 texto="THE STIFFNESS LOOP" desde={tOver} hasta={tA - 6} />
+      <Etiqueta2 texto="RELIEF METER" desde={tA} hasta={tWhen2 - 6} />
+      <Etiqueta2 texto="X-RAY · CERVICAL LATERAL" desde={tWhen2} hasta={tDont - 6} />
+      <Etiqueta2 texto="NECK CHECK · ORLANDO, FL" desde={tDont} hasta={99999} />
 
-      <Rotulo desde={0} hasta={cue("That")}>
+      {/* títulos */}
+      <Rotulo desde={0} hasta={tThat}>
         <Linea t="Popping your" />
         <Linea t="NECK?" s={196} c={C.amarillo} w={800} />
         <Caja t="it's not a bone" />
       </Rotulo>
-      <Rotulo desde={cue("That")} hasta={cue("bone") + 20}>
+      <Rotulo desde={tThat} hasta={cue("bone") + 20}>
         <Linea t="That sound?" />
         <Linea t="NOT A BONE" s={150} w={800} />
       </Rotulo>
-      <Rotulo desde={cue("it's")} hasta={tWhen}>
+      <Rotulo desde={tIts} hasta={tWhen}>
         <Linea t="It's a tiny" />
         <Linea t="GAS BUBBLE" s={140} c={C.amarillo} w={800} />
       </Rotulo>
-      <Rotulo desde={tWhen} hasta={99999}>
+      <Rotulo desde={tWhen} hasta={tTry}>
         <Linea t="Quick twist" />
         <Linea t="PRESSURE" s={140} c={C.amarillo} w={800} />
         <Caja t="drops" fondo={C.azul} />
+      </Rotulo>
+      <Rotulo desde={tTry} hasta={tIt}>
+        <Linea t="Try it again?" />
+        <Linea t="NO POP" s={170} w={800} />
+      </Rotulo>
+      <Rotulo desde={tIt} hasta={tThe}>
+        <Linea t="The joint needs" />
+        <Linea t="~20 MIN" s={170} c={C.amarillo} w={800} />
+        <Caja t="to reset" fondo={C.azul} />
+      </Rotulo>
+      <Rotulo desde={tThe} hasta={tTug}>
+        <Linea t="FORCING IT" s={120} w={800} />
+        <Linea t="YOURSELF" s={90} c={C.amarillo} w={800} />
+        <div style={{ opacity: tramo(f, tBackfire - 4, tBackfire + 6), transform: `scale(${0.8 + 0.2 * tramo(f, tBackfire - 4, tBackfire + 6)})` }}>
+          <Caja t="can backfire" />
+        </div>
+      </Rotulo>
+      <Rotulo desde={tTug} hasta={tOver}>
+        <Linea t="Sudden stress on" />
+        <Linea t="DELICATE" s={140} c={C.amarillo} w={800} />
+        <Caja t="tissues" fondo={C.azul} />
+      </Rotulo>
+      <Rotulo desde={tOver} hasta={tStiff}>
+        <Linea t="Over time" />
+        <Linea t="THE CYCLE" s={150} c={C.amarillo} w={800} />
+      </Rotulo>
+      <Rotulo desde={tStiff} hasta={tA}>
+        <Linea t="STIFFNESS RETURNS" s={84} w={800} />
+        <Linea t="THE CYCLE" s={130} c={C.amarillo} w={800} />
+        <Caja t="repeats" />
+      </Rotulo>
+      <Rotulo desde={tA} hasta={tWhen2}>
+        <Linea t="QUICK RELIEF" s={120} c={C.amarillo} w={800} />
+        <Caja t="temporary" />
+      </Rotulo>
+      <Rotulo desde={tWhen2} hasta={tTrained}>
+        <Linea t="Stiff or sore?" />
+        <Linea t="GET CHECKED" s={136} c={C.amarillo} w={800} />
+      </Rotulo>
+      <Rotulo desde={tTrained} hasta={tAt}>
+        <Linea t="TRAINED" s={130} w={800} />
+        <Linea t="SPECIALISTS" s={120} c={C.amarillo} w={800} />
+      </Rotulo>
+      <Rotulo desde={tAt} hasta={tTargeted}>
+        <Linea t="Mauricio Total Health" s={58} />
+        <Linea t="X-RAYS FIRST" s={130} c={C.amarillo} w={800} />
+        <Ciudades />
+      </Rotulo>
+      <Rotulo desde={tTargeted} hasta={tDont}>
+        <Linea t="Mauricio Total Health" s={58} />
+        <Linea t="TARGETED CARE" s={116} c={C.amarillo} w={800} />
+        <Ciudades />
+      </Rotulo>
+      <Rotulo desde={tDont} hasta={tShare}>
+        <Linea t="DON'T FORCE IT" s={120} c={C.amarillo} w={800} />
+      </Rotulo>
+      <Rotulo desde={tShare} hasta={tFinal}>
+        <Linea t="Share it with a" />
+        <Linea t="NECK-POPPER" s={140} c={C.amarillo} w={800} />
+      </Rotulo>
+      {/* el último fotograma es el primero: el reel vuelve a empezar sin salto */}
+      <Rotulo desde={tFinal} hasta={99999} rapido>
+        <Linea t="Popping your" />
+        <Linea t="NECK?" s={196} c={C.amarillo} w={800} />
+        <Caja t="it's not a bone" />
       </Rotulo>
 
       <Subtitulo />

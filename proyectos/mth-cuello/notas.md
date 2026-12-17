@@ -22,3 +22,8 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - v6 (Vale pasó una referencia de vector plano: jersey naranja, brazo levantado; «mira los brazos, el cuerpo, las manos, que se vea más natural»): PersonajePlano. Colores planos con una sombra, jersey celeste con canalé azul marino en el cuello y los puños, brazos de una pieza con el codo marcado, manos por el dorso más grandes, ojos «> <» y dientes apretados. Probado: las mangas en azul medio se perdían en el fondo; las curvas muy abiertas hacían brazos de fideo.
 - (Vale: «que salga de la composición para que no se vea cortada cuando se gira»): los huesos y el líquido de la articulación van de x -420 a 1500, así no se ven los bordes al girar.
 - Un render se cortó al 91 % («Target closed»); con --hilos 2 terminó bien.
+
+## Resto del vídeo (v1)
+- Escenas nuevas, todas encadenadas sin cortes: lo intenta otra vez y no suena, con un anillo de ~20 min; lo fuerza y aparecen «?»; columna de frente (arterias, músculos, ligamentos) con sacudida en «sudden stress»; el círculo vicioso de 4 pasos; la barra de alivio, que se llena y se vacía; la radiografía lateral, con barrido y mira en C4–C5 y las ciudades en pantalla; el cierre vuelve al personaje y el último fotograma es igual al primero.
+- Fallo: cue("It"), cue("The") y cue("At") encontraban antes «it», «the» y «at» en minúscula. Ahora se buscan desde la palabra anterior.
+- El zoom hacia dentro en «inside» tapaba el título con la cara: lo dejé en 1.6.
