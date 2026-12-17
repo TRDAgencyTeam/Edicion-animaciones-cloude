@@ -16,3 +16,4 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - ElevenLabs sin créditos (29.995 de 30.000 usados): palabras.json es PROVISIONAL, con tiempos estimados (~190 ppm). Cuando haya voz, voz.mjs lo reescribe y todo se recoloca solo con cue().
 - A: se tuerce el cuello y suena (anillos amarillos en la articulación). B: la cámara entra en el cuello («NOT A BONE»). C: dentro de la articulación, hueso, líquido y la burbuja («GAS BUBBLE»). D: al torcer, los huesos se separan, el medidor de presión baja y se forma la burbuja.
 - Probado: carillas blancas rectas parecían cajas y tapaban el subtítulo → hueso redondeado, con textura, que se funde con el fondo.
+- v4 (Vale: «que use las dos manos para traquearse el cuello, solo una se ve rara; brazos proporcionales al rostro y al cuerpo»): una mano en la mandíbula y otra en el lado de la cabeza; las manos giran con la cabeza; brazos y manos más gruesos; sin las rayitas rojas, que chocaban con el brazo.

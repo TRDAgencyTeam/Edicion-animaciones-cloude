@@ -81,6 +81,34 @@ function Disco({ y, w, dolor = 0 }: { y: number; w: number; dolor?: number }) {
   return <rect x={-w / 2 + 4} y={y - 5} width={w - 8} height={10} rx={5} fill={dolor ? C.rojo : C.celeste} opacity={0.95} />;
 }
 
+type P = [number, number];
+/** gira un punto alrededor del cuello, para que las manos vayan con la cabeza */
+const girar = ([x, y]: P, g: number, c: P = [540, 980]): P => {
+  const a = (g * Math.PI) / 180, dx = x - c[0], dy = y - c[1];
+  return [c[0] + dx * Math.cos(a) - dy * Math.sin(a), c[1] + dx * Math.sin(a) + dy * Math.cos(a)];
+};
+
+/** un brazo entero: manga corta, brazo, antebrazo y la mano con los dedos juntos (apunta en «angulo», grados) */
+function Brazo({ hombro, codo, mano, angulo, pulgar }: { hombro: P; codo: P; mano: P; angulo: number; pulgar: 1 | -1 }) {
+  const a = (angulo * Math.PI) / 180;
+  const muneca: P = [mano[0] - Math.cos(a) * 62, mano[1] - Math.sin(a) * 62];
+  const manga: P = [hombro[0] + (codo[0] - hombro[0]) * 0.42, hombro[1] + (codo[1] - hombro[1]) * 0.42];
+  return (
+    <g>
+      <path d={`M${codo[0]} ${codo[1]} L ${muneca[0]} ${muneca[1]}`} stroke="url(#antebrazo)" strokeWidth={76} strokeLinecap="round" />
+      <path d={`M${hombro[0]} ${hombro[1]} L ${codo[0]} ${codo[1]}`} stroke="url(#antebrazo)" strokeWidth={86} strokeLinecap="round" />
+      <path d={`M${hombro[0]} ${hombro[1]} L ${manga[0]} ${manga[1]}`} stroke="url(#manga)" strokeWidth={122} strokeLinecap="round" />
+      <g transform={`translate(${mano[0]} ${mano[1]}) rotate(${angulo}) scale(1.28)`}>
+        <path d="M-46 -34 C -6 -40, 40 -38, 62 -24 C 82 -10, 82 12, 62 24 C 40 38, -6 40, -46 34 C -60 20, -60 -20, -46 -34 Z" fill="url(#piel)" />
+        {[-14, 2, 18].map((y, n) => (
+          <path key={n} d={`M34 ${y} C 50 ${y - 2}, 62 ${y - 1}, 74 ${y + 1}`} stroke="#C47B59" strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.5} />
+        ))}
+        <path d={`M-20 ${30 * pulgar} C 6 ${52 * pulgar}, 36 ${54 * pulgar}, 48 ${42 * pulgar} C 54 ${34 * pulgar}, 44 ${26 * pulgar}, 30 ${26 * pulgar} Z`} fill="url(#piel)" stroke="#C47B59" strokeWidth={2} strokeOpacity={0.4} />
+      </g>
+    </g>
+  );
+}
+
 /** el personaje: cabeza ladeada al torcer el cuello, mano en la nuca y la columna cervical vista por rayos X */
 export function Personaje({ giro = -12, mueca = 1, dolor = 1, pop = 0, respira = 0 }: { giro?: number; mueca?: number; dolor?: number; pop?: number; respira?: number }) {
   const vertebras = [0, 1, 2, 3, 4, 5, 6];
@@ -206,20 +234,9 @@ export function Personaje({ giro = -12, mueca = 1, dolor = 1, pop = 0, respira =
         <path d="M712 830 C 712 940, 640 1020, 540 1020" stroke={C.celeste} strokeWidth={5} fill="none" opacity={0.5} />
       </g>
 
-      {/* el brazo: codo hacia fuera y la palma abierta apoyada en el lado del cuello, como al ir a torcerlo */}
-      <g transform="translate(690 1052) rotate(-14)">
-        {/* la mano, con los dedos juntos, apoyada en el lado del cuello */}
-        <path d="M44 -32 C 14 -40, -36 -40, -60 -28 C -82 -16, -82 16, -60 26 C -36 38, 14 38, 44 30 Z" fill="url(#piel)" />
-        {[-12, 4, 18].map((y, k) => (
-          <path key={k} d={`M-76 ${y} C -64 ${y - 2}, -50 ${y - 2}, -38 ${y}`} stroke="#C47B59" strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.55} />
-        ))}
-        {/* pulgar, pegado arriba hacia la mandíbula */}
-        <path d="M30 -30 C 14 -52, -14 -60, -32 -52 C -40 -46, -34 -38, -22 -38 C -4 -38, 10 -32, 22 -22 Z" fill="url(#piel)" stroke="#C47B59" strokeWidth={2} strokeOpacity={0.4} />
-      </g>
-      <path d="M930 1150 C 860 1110, 790 1084, 726 1062" stroke="url(#antebrazo)" strokeWidth={60} fill="none" strokeLinecap="round" />
-      <path d="M870 1236 C 900 1200, 918 1176, 930 1150" stroke="url(#antebrazo)" strokeWidth={74} fill="none" strokeLinecap="round" />
-      <path d="M800 1290 C 820 1270, 840 1252, 868 1238" stroke="url(#manga)" strokeWidth={118} fill="none" strokeLinecap="round" />
-      
+      {/* los dos brazos: una mano en la mandíbula y la otra en el lado de la cabeza, como al ir a tronarse el cuello */}
+      <Brazo hombro={[372, 1238]} codo={[196, 1046]} mano={girar([392, 782], giro)} angulo={-62 + giro} pulgar={1} />
+      <Brazo hombro={[708, 1238]} codo={[902, 1128]} mano={girar([702, 978], giro)} angulo={-128 + giro} pulgar={-1} />
 
       {pop > 0 && pop < 1 && (
         <g style={{ mixBlendMode: "screen" }}>
@@ -232,12 +249,7 @@ export function Personaje({ giro = -12, mueca = 1, dolor = 1, pop = 0, respira =
           })}
         </g>
       )}
-      {/* líneas de tensión junto a la articulación */}
-      <g stroke={C.rojo} strokeWidth={7} strokeLinecap="round" opacity={dolor}>
-        <line x1={385} y1={1085} x2={345} y2={1070} />
-        <line x1={380} y1={1115} x2={335} y2={1118} />
-        <line x1={388} y1={1145} x2={350} y2={1162} />
-      </g>
+
       </g>
     </svg>
   );
