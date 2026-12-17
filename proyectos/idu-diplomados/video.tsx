@@ -127,7 +127,6 @@ const Cortinilla: React.FC<{ en: number }> = ({ en }) => {
   const x = interpolate(Easing.inOut(Easing.cubic)(p), [0, 1], [-900, 1900]);
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
-      <div style={{ position: "absolute", left: x - 1500, top: -400, width: 1500, height: 2800, background: C.noche, transform: "rotate(25deg)", opacity: 0.0 }} />
       <Franjas x={x} color={C.naranja} fina={C.morado} grosor={120} />
       <Franjas x={x - 260} color={C.morado} fina={C.azul} grosor={70} />
     </AbsoluteFill>
