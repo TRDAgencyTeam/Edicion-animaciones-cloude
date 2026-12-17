@@ -27,3 +27,4 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - Escenas nuevas, todas encadenadas sin cortes: lo intenta otra vez y no suena, con un anillo de ~20 min; lo fuerza y aparecen «?»; columna de frente (arterias, músculos, ligamentos) con sacudida en «sudden stress»; el círculo vicioso de 4 pasos; la barra de alivio, que se llena y se vacía; la radiografía lateral, con barrido y mira en C4–C5 y las ciudades en pantalla; el cierre vuelve al personaje y el último fotograma es igual al primero.
 - Fallo: cue("It"), cue("The") y cue("At") encontraban antes «it», «the» y «at» en minúscula. Ahora se buscan desde la palabra anterior.
 - El zoom hacia dentro en «inside» tapaba el título con la cara: lo dejé en 1.6.
+- Etiqueta de arriba: solo «NECK CHECK · ORLANDO, FL» hasta el segundo 3 (lo pidió el creador); las de escena, fuera.

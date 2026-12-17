@@ -1135,15 +1135,8 @@ export default function Video() {
         </AbsoluteFill>
       )}
 
-      {/* etiquetas de arriba */}
-      <Etiqueta2 texto="NECK CHECK · ORLANDO, FL" desde={0} hasta={tIts - 6} />
-      <Etiqueta2 texto="INSIDE THE JOINT · C4–C5" desde={tIts} hasta={tTry - 6} />
-      <Etiqueta2 texto="NECK CHECK · ORLANDO, FL" desde={tTry} hasta={tTug - 6} />
-      <Etiqueta2 texto="CERVICAL SPINE · FRONT VIEW" desde={tTug} hasta={tOver - 6} />
-      <Etiqueta2 texto="THE STIFFNESS LOOP" desde={tOver} hasta={tA - 6} />
-      <Etiqueta2 texto="RELIEF METER" desde={tA} hasta={tWhen2 - 6} />
-      <Etiqueta2 texto="X-RAY · CERVICAL LATERAL" desde={tWhen2} hasta={tDont - 6} />
-      <Etiqueta2 texto="NECK CHECK · ORLANDO, FL" desde={tDont} hasta={99999} />
+      {/* etiqueta de arriba: solo los primeros 3 s */}
+      <Etiqueta2 texto="NECK CHECK · ORLANDO, FL" desde={0} hasta={3 * fps} />
 
       {/* títulos */}
       <Rotulo desde={0} hasta={tThat}>
