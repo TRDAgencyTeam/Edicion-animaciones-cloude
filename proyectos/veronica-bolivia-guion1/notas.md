@@ -25,3 +25,7 @@ Alex aprobó estilo y voces (Renata + Mayk). La conversación se hace en una sol
 una línea de guion.txt por turno, alternando empresario / Verónica; luego `voz.mjs --toma` para alinear.
 ElevenLabs sin créditos: plan Starter, quedan 5 de 30.000; la toma completa pide unos 650. Se renuevan en unos 8 días
 (después de la entrega del jueves 17). mp3_44100_192 no está en Starter: usar 128.
+Alex pidió voces gratis. Muestras en revision/voces/ (A/B Kokoro: Dora con Alex o Santa; C/D Piper: Claude MX o
+Daniela AR con Ald). Licencias de uso comercial: Kokoro Apache-2.0; Piper claude Apache-2.0, ald Unlicense, daniela CC BY-SA
+(pide atribución). Transcritas con whisper local: todas se entienden; en las masculinas «Verónica» arranca comida
+(sale «Perónica»): dejar un respiro antes de la primera palabra.
