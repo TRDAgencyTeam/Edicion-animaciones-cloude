@@ -28,3 +28,6 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - Fallo: cue("It"), cue("The") y cue("At") encontraban antes «it», «the» y «at» en minúscula. Ahora se buscan desde la palabra anterior.
 - El zoom hacia dentro en «inside» tapaba el título con la cara: lo dejé en 1.6.
 - Etiqueta de arriba: solo «NECK CHECK · ORLANDO, FL» hasta el segundo 3 (lo pidió el creador); las de escena, fuera.
+
+## Sonidos (v3)
+- 12 efectos de Openverse (cc0), con su porqué en efectos.json: el chasquido del gancho, las burbujas, el «no pop», la sacudida, los 4 nodos del ciclo, el alivio que se vacía, el escáner y la mira. Sin fondo ni música. En conjunto, 14 dB por debajo de la voz.

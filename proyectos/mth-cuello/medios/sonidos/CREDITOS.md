@@ -1,0 +1,6 @@
+- crack.mp3: «Bones Crack 2.wav» de Kane53126, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Kane53126/sounds/257927
+- crujido.mp3: «knuckles cracking» de borq1, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/borq1/sounds/475965
+- pop.mp3: «Bubble Pop» de Mafon2, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Mafon2/sounds/253956
+- buzz.mp3: «buzzer.mp3» de Loyalty_Freak_Music, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Loyalty_Freak_Music/sounds/407466
+- escaner.mp3: «Sci Fi Scanner 2 (Also Loopable)» de neopolitansixth, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/neopolitansixth/sounds/547258
+- beep.mp3: «BeepPing.wav» de noirenex, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/noirenex/sounds/245242

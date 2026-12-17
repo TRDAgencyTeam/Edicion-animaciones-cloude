@@ -1,0 +1,12 @@
+  1.39 s  crack         el chasquido del cuello: el golpe del gancho
+  5.47 s  pop           aparece la burbuja de gas en la articulación
+  8.79 s  pop           la segunda burbuja revienta (anillos)
+ 10.50 s  buzz          lo intenta otra vez y no suena: NO POP
+ 20.59 s  crujido       la sacudida de la columna en «sudden stress»
+ 27.85 s  pop           nodo 1 del ciclo
+ 29.19 s  pop           nodo 2 del ciclo
+ 32.19 s  pop           nodo 3 del ciclo
+ 33.79 s  pop           nodo 4 del ciclo: se cierra el círculo
+ 35.73 s  buzz          la barra de alivio se vacía y se pone roja
+ 43.43 s  escaner       la línea de luz recorre la radiografía
+ 44.64 s  beep          la mira amarilla se fija en C4–C5

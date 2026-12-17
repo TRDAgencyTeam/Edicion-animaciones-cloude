@@ -1,0 +1,145 @@
+[
+ {
+  "sonido": "crack",
+  "en": {
+   "palabra": "tight?",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -2,
+  "por": "el chasquido del cuello: el golpe del gancho"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "bubble.",
+   "vez": 1,
+   "mas": 0.02
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 3,
+  "por": "aparece la burbuja de gas en la articulación"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "bubble.",
+   "vez": 2,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -7,
+  "por": "la segunda burbuja revienta (anillos)"
+ },
+ {
+  "sonido": "buzz",
+  "en": {
+   "palabra": "away.",
+   "vez": 1,
+   "mas": 0.05
+  },
+  "parte": "ataque",
+  "db": -13,
+  "dura": 0.35,
+  "por": "lo intenta otra vez y no suena: NO POP"
+ },
+ {
+  "sonido": "crujido",
+  "en": {
+   "palabra": "sudden",
+   "vez": 1,
+   "mas": 0.04
+  },
+  "parte": "pico",
+  "db": -8,
+  "dura": 0.9,
+  "semitonos": -2,
+  "por": "la sacudida de la columna en «sudden stress»"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "ligaments,",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -12,
+  "semitonos": -2,
+  "por": "nodo 1 del ciclo"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "muscles",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -12,
+  "semitonos": 0,
+  "por": "nodo 2 del ciclo"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "stiff",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -12,
+  "semitonos": 2,
+  "por": "nodo 3 del ciclo"
+ },
+ {
+  "sonido": "pop",
+  "en": {
+   "palabra": "pop",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 4,
+  "por": "nodo 4 del ciclo: se cierra el círculo"
+ },
+ {
+  "sonido": "buzz",
+  "en": {
+   "palabra": "brief",
+   "vez": 1,
+   "mas": 0.1
+  },
+  "parte": "ataque",
+  "db": -15,
+  "semitonos": -3,
+  "dura": 0.3,
+  "por": "la barra de alivio se vacía y se pone roja"
+ },
+ {
+  "sonido": "escaner",
+  "en": {
+   "palabra": "X-rays",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -14,
+  "dura": 0.9,
+  "por": "la línea de luz recorre la radiografía"
+ },
+ {
+  "sonido": "beep",
+  "en": {
+   "palabra": "targeted",
+   "vez": 1,
+   "mas": 0.05
+  },
+  "parte": "ataque",
+  "db": -10,
+  "por": "la mira amarilla se fija en C4–C5"
+ }
+]
