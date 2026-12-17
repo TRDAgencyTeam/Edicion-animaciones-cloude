@@ -36,3 +36,6 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
   lo que se mueve son los giros de cámara de un lado a otro (0,1–0,4 Hz), y al acelerarlos ×1,7 se notan bruscos. vidstab con paredes lisas añadía saltos
   (sacudidas en la cocina 0,057 → 0,087) y con más suavizado era peor; un estabilizador propio (estabilizar.py, traslación + recorte) tampoco mejoraba: los giros son más anchos que el margen de recorte.
   Solución v4: sin vidstab, tramos más quietos de cada cuarto (elegidos midiendo el giro) y menos acelerados (×1,25). Vídeo entero: velocidad de giro 3,93 → 2,68 y sacudidas 0,396 → 0,271 (−31 %).
+- Valentina: tomas un poco más lentas, máximo 45 s, se pueden quitar cosas. v5: casi a velocidad real (×0,94–1,23), 44,9 s.
+  Fuera comedor de diario, habitación rosa y vestidor. Planos: fachada · puerta · comedor y sala · cocina · sala de estar · habitación azul · habitación principal · baño principal · la casa desde el jardín.
+  Movimiento medido: giro 2,72 → 2,16, sacudidas 0,269 → 0,104.

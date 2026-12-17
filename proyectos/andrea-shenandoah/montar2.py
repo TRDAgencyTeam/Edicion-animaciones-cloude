@@ -16,32 +16,29 @@ MUS = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else
 ARCH, BEAT, FASE, INICIO = MUSICAS[MUS]
 TMP = f"/tmp/claude-0/s/821279764828/scratchpad/build/v2_{MUS}"; os.makedirs(TMP, exist_ok=True)
 REF = 0.5797  # los pulsos de PLANOS están contados con la música de 103,5 BPM; se reescalan al pulso de la música elegida
-b = lambda k: FASE + round(k * REF / BEAT) * BEAT
+b = lambda k: FASE + k * BEAT  # v5: los pulsos de PLANOS son ya los de la música elegida (Infraction, 0,5687 s)
 ESTAB = False  # medido: el material ya es suave (estabilizador de mano); vidstab añadía saltos en paredes lisas
 XF = 0.2  # fundido corto centrado en cada corte
-XF_CORTE = {11: 0.6}  # corte nº 11 (vestidor → la casa desde el jardín): fundido más largo
+XF_CORTE = {8: 0.6}  # corte nº 8 (baño → la casa desde el jardín): fundido más largo
 xf = lambda i: XF_CORTE.get(i, XF)  # fundido del corte que abre el plano i
 
 # (inicio, fin en el material, pulso en el que termina, nombre)
 # v4: tramos más quietos de cada cuarto (menos giro de cámara, medido) y menos acelerados (×1,25)
+# v5: casi a velocidad real (×1,0–1,2), máximo 45 s; fuera comedor de diario, habitación rosa y vestidor
 PLANOS = [
-    (3.00, 10.00, 8, "fachada"),
-    (11.00, 12.60, 10, "puerta"),
-    (17.35, 20.19, 14, "comedor de diario"),
-    (23.60, 29.29, 22, "comedor y sala"),
-    (42.25, 48.65, 30, "cocina"),
-    (85.40, 89.67, 36, "sala de estar"),
-    (104.65, 107.49, 40, "habitación azul"),
-    (110.35, 113.19, 44, "habitación rosa"),
-    (132.90, 140.01, 54, "habitación principal"),
-    (147.50, 151.05, 59, "baño principal"),
-    (153.80, 157.20, 64, "vestidor"),
-    (67.40, 73.00, 74, "cierre: la casa desde el jardín"),
+    (3.00, 10.00, 10, "fachada"),
+    (11.00, 12.60, 13, "puerta"),
+    (23.60, 31.00, 26, "comedor y sala"),
+    (42.25, 48.65, 37, "cocina"),
+    (85.40, 90.50, 46, "sala de estar"),
+    (104.60, 107.50, 51, "habitación azul"),
+    (133.40, 140.00, 63, "habitación principal"),
+    (147.50, 150.90, 69, "baño principal"),
+    (67.40, 73.00, 79, "cierre: la casa desde el jardín"),
 ]
 
 import math
 cortes = [0.0] + [b(k) for _, _, k, _ in PLANOS]
-cortes[-1] = FASE + math.ceil((43.2 - FASE) / BEAT) * BEAT  # el final, en el primer pulso desde 43,2 s
 TOTAL = cortes[-1]
 clips = []
 for i, (a, z, _, nombre) in enumerate(PLANOS):
