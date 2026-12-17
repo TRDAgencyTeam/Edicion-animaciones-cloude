@@ -911,7 +911,7 @@ function Ciclo({ pasos, giro, f }: { pasos: number[]; giro: number; f: number })
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
       <g transform={`rotate(${giro} ${cx} ${cy})`}>
-        <circle cx={cx} cy={cy} r={R} fill="none" stroke={C.blanco} strokeWidth={6} opacity={0.12} />
+        <circle cx={cx} cy={cy} r={R} fill="none" stroke={C.celeste} strokeWidth={6} opacity={0.25} strokeDasharray="4 22" strokeLinecap="round" />
         {nodos.map((n, i) => {
           const a0 = -Math.PI / 2 + (i * Math.PI) / 2 + 0.32, a1 = a0 + Math.PI / 2 - 0.64;
           const p = pasos[(i + 1) % 4] ?? 0; // la flecha hacia el siguiente
@@ -942,7 +942,7 @@ function Ciclo({ pasos, giro, f }: { pasos: number[]; giro: number; f: number })
         );
       })}
       {/* en el centro, el cuello */}
-      <g transform={`translate(${cx} ${cy})`} opacity={Math.min(1, pasos[0] * 2)}>
+      <g transform={`translate(${cx} ${cy})`} >
         {[0, 1, 2, 3].map((i) => (
           <g key={i}>
             <rect x={-34} y={-70 + i * 38} width={68} height={28} rx={10} fill={i === 2 ? "#FFD2D2" : C.blanco} />
