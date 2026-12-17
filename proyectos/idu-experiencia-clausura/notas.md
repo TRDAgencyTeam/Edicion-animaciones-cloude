@@ -17,3 +17,5 @@ por fotogramas del montaje, palabras, cortes y apoyos trasladados. Subtítulos c
   momento o de persona: 4.2 (Sebastián → Astrid), 9.0 (Astrid → Sebastián) y 17.27.
 - Empalmes (fundido real: la toma que sale sigue medio segundo, `medios/colas`, `fuentes/colas.py`): 39.57 y 60.07.
 - foto3 (el grupo) de 63.0 a 70.07, recorriéndola de izquierda a derecha todo el rato.
+- Ronda 7: el cliente prefiere la cortinilla de solo líneas (la banda noche «se ve muy pesada»); vuelve la de antes.
+  El corte 4.2 (Sebastián → Astrid) pasa a ser un desvanecido (empalme), no cortinilla.

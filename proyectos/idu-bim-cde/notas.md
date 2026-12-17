@@ -13,3 +13,4 @@ por fotogramas del montaje, palabras, cortes y apoyos trasladados. Subtítulos c
 - La cortinilla nueva (una banda que tapa la pantalla en el corte) va en 4.2 y 20.37.
 - La nueva «Foto grupo» (`medios/apoyo/fotogrupo.jpg`) va de 41.0 a 48.0, recorrida de izquierda a derecha.
 - foto6 pasa a 53.07–58.0.
+- Ronda 7: vuelve la cortinilla de solo líneas (la banda noche se veía pesada).

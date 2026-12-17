@@ -140,28 +140,16 @@ const Franjas: React.FC<{ x: number; color?: string; fina?: string; alto?: numbe
   </>
 );
 
-/** cortinilla entre momentos y entre personas: una banda noche con las franjas de la marca barre la pantalla en
- *  diagonal y la tapa entera justo en el corte, así el cambio de toma no se ve */
+/** cortinilla entre momentos y personas: solo líneas (sin bloque); las franjas cruzan la pantalla de izquierda a derecha en el corte */
 const Cortinilla: React.FC<{ en: number }> = ({ en }) => {
   const { f, fps } = useVoz();
-  const D = 14;
-  const p = interpolate(f, [en * fps - D, en * fps + D], [0, 1], clamp);
+  const p = interpolate(f, [en * fps - 9, en * fps + 9], [0, 1], clamp);
   if (p <= 0 || p >= 1) return null;
-  const BANDA = 2700, ALCANCE = 900 + BANDA / 2 + 420;
-  const u = interpolate(Easing.inOut(Easing.cubic)(p), [0, 1], [-ALCANCE, ALCANCE]);
-  const tira = (x: number, ancho: number, color: string) => (
-    <div style={{ position: "absolute", left: u + x, top: -2600, width: ancho, height: 5200, background: color }} />
-  );
+  const x = interpolate(Easing.inOut(Easing.cubic)(p), [0, 1], [-900, 1900]);
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
-      <div style={{ position: "absolute", left: W / 2, top: H / 2, width: 0, height: 0, transform: "rotate(25deg)" }}>
-        {tira(-BANDA / 2 - 150, 46, C.naranja)}
-        {tira(-BANDA / 2 - 80, 80, C.morado)}
-        {tira(-BANDA / 2, BANDA, C.noche)}
-        {tira(BANDA / 2, 110, C.morado)}
-        {tira(BANDA / 2 + 150, 130, C.naranja)}
-        {tira(BANDA / 2 + 320, 34, C.azul)}
-      </div>
+      <Franjas x={x} color={C.naranja} fina={C.morado} grosor={120} />
+      <Franjas x={x - 260} color={C.morado} fina={C.azul} grosor={70} />
     </AbsoluteFill>
   );
 };
