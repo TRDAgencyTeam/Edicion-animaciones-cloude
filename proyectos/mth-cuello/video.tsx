@@ -1,6 +1,6 @@
 // MTH · Stop popping your own neck. Estilo DiaTres: azul marino, amarillo, rojo y celeste, Poppins en negrita.
 import React from "react";
-import { AbsoluteFill, continueRender, delayRender, staticFile, interpolate, spring, Easing } from "remotion";
+import { Audio, AbsoluteFill, continueRender, delayRender, staticFile, interpolate, spring, Easing } from "remotion";
 import { useVoz } from "@motor";
 
 // Poppins, la letra de DiaTres, desde medios/letra (sin pedirla a internet al renderizar)
@@ -1223,6 +1223,8 @@ export default function Video() {
         <Caja t="it's not a bone" />
       </Rotulo>
 
+      {/* música de fondo (Openverse, cc by 3.0: ver medios/sonidos/CREDITOS.md), ya bajada bajo la voz */}
+      <Audio src={staticFile("musica.wav")} />
       <Subtitulo />
     </AbsoluteFill>
   );

@@ -59,67 +59,6 @@
   "por": "la sacudida de la columna en «sudden stress»"
  },
  {
-  "sonido": "pop",
-  "en": {
-   "palabra": "ligaments,",
-   "vez": 1,
-   "mas": 0
-  },
-  "parte": "ataque",
-  "db": -12,
-  "semitonos": -2,
-  "por": "nodo 1 del ciclo"
- },
- {
-  "sonido": "pop",
-  "en": {
-   "palabra": "muscles",
-   "vez": 1,
-   "mas": 0
-  },
-  "parte": "ataque",
-  "db": -12,
-  "semitonos": 0,
-  "por": "nodo 2 del ciclo"
- },
- {
-  "sonido": "pop",
-  "en": {
-   "palabra": "stiff",
-   "vez": 1,
-   "mas": 0
-  },
-  "parte": "ataque",
-  "db": -12,
-  "semitonos": 2,
-  "por": "nodo 3 del ciclo"
- },
- {
-  "sonido": "pop",
-  "en": {
-   "palabra": "pop",
-   "vez": 1,
-   "mas": 0
-  },
-  "parte": "ataque",
-  "db": -11,
-  "semitonos": 4,
-  "por": "nodo 4 del ciclo: se cierra el círculo"
- },
- {
-  "sonido": "buzz",
-  "en": {
-   "palabra": "brief",
-   "vez": 1,
-   "mas": 0.1
-  },
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": -3,
-  "dura": 0.3,
-  "por": "la barra de alivio se vacía y se pone roja"
- },
- {
   "sonido": "escaner",
   "en": {
    "palabra": "X-rays",
@@ -141,5 +80,110 @@
   "parte": "ataque",
   "db": -10,
   "por": "la mira amarilla se fija en C4–C5"
+ },
+ {
+  "sonido": "carga-anillo",
+  "en": {
+   "palabra": "until",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -12,
+  "por": "el anillo amarillo se va llenando alrededor del cuello (~20 min)"
+ },
+ {
+  "sonido": "cruje",
+  "en": {
+   "palabra": "forcing",
+   "vez": 1,
+   "mas": -0.05
+  },
+  "parte": "ataque",
+  "db": -10,
+  "dura": 2.4,
+  "por": "fuerza el cuello de un lado al otro: crujido de tensión"
+ },
+ {
+  "sonido": "burbuja",
+  "en": {
+   "palabra": "ligaments,",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": -2,
+  "por": "nodo 1 del ciclo aparece como burbuja"
+ },
+ {
+  "sonido": "burbuja",
+  "en": {
+   "palabra": "muscles",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 0,
+  "por": "nodo 2 del ciclo"
+ },
+ {
+  "sonido": "burbuja",
+  "en": {
+   "palabra": "stiff",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 2,
+  "por": "nodo 3 del ciclo"
+ },
+ {
+  "sonido": "burbuja",
+  "en": {
+   "palabra": "pop",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": 4,
+  "por": "nodo 4 del ciclo: se cierra el círculo"
+ },
+ {
+  "sonido": "rueda",
+  "en": {
+   "palabra": "again",
+   "vez": 2,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -10,
+  "dura": 0.95,
+  "por": "el círculo gira como una rueda"
+ },
+ {
+  "sonido": "sube",
+  "en": {
+   "palabra": "pop",
+   "vez": 2,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -13,
+  "por": "la barra de alivio sube al 100 %"
+ },
+ {
+  "sonido": "vacia",
+  "en": {
+   "palabra": "brief",
+   "vez": 1,
+   "mas": 0
+  },
+  "parte": "ataque",
+  "db": -13,
+  "por": "la barra se vacía y se pone roja"
  }
 ]

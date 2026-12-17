@@ -4,3 +4,10 @@
 - buzz.mp3: «buzzer.mp3» de Loyalty_Freak_Music, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Loyalty_Freak_Music/sounds/407466
 - escaner.mp3: «Sci Fi Scanner 2 (Also Loopable)» de neopolitansixth, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/neopolitansixth/sounds/547258
 - beep.mp3: «BeepPing.wav» de noirenex, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/noirenex/sounds/245242
+- carga.mp3: «Jump sound or Power Up sound» de Cman634, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Cman634/sounds/198784
+- cruje.mp3: «Creaking» de Lightnessko, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Lightnessko/sounds/390323
+- burbuja.mp3: «Plopp» de leonohra, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/leonohra/sounds/664872
+- rueda.mp3: «Wheel Spin Click Slow Down Fast.wav» de pooky1, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/pooky1/sounds/398236
+- baja.mp3: «power-down-01.wav» de newagesoup, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/newagesoup/sounds/348249
+- musica.mp3: «Uplifting Corporate» de Soundrider/Dope, licencia by 3.0 (hay que nombrarlo al publicar), https://www.jamendo.com/track/1670597
+- musica2.mp3: «Vibrant Momentum (Energetic Track for Engaging Content)» de LolaMoore, licencia by 4.0 (hay que nombrarlo al publicar), https://freesound.org/people/LolaMoore/sounds/762602

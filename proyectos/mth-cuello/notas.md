@@ -31,3 +31,5 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 
 ## Sonidos (v3)
 - 12 efectos de Openverse (cc0), con su porqué en efectos.json: el chasquido del gancho, las burbujas, el «no pop», la sacudida, los 4 nodos del ciclo, el alivio que se vacía, el escáner y la mira. Sin fondo ni música. En conjunto, 14 dB por debajo de la voz.
+- v4 (lo pidió el creador): anillo que se carga (tono que sube, sintetizado), crujido mientras fuerza el cuello, burbujas en los nodos del ciclo, rueda al girar el ciclo, barra que sube y baja (tonos sintetizados).
+- Música: en Magnific no se pudo (30 s cuestan 80 créditos y hay 6). Va «Uplifting Corporate» (Jamendo, CC BY 3.0, ver CREDITOS), ~14 dB bajo la voz y se agacha cuando habla; medios/musica.wav con <Audio> en video.tsx.
