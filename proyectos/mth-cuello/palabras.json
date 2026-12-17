@@ -1,0 +1,836 @@
+{
+ "duracion": 53.49,
+ "provisional": true,
+ "palabras": [
+  {
+   "texto": "Popping",
+   "inicio": 0.15,
+   "fin": 0.494
+  },
+  {
+   "texto": "your",
+   "inicio": 0.514,
+   "fin": 0.762
+  },
+  {
+   "texto": "neck",
+   "inicio": 0.782,
+   "fin": 1.03
+  },
+  {
+   "texto": "every",
+   "inicio": 1.05,
+   "fin": 1.33
+  },
+  {
+   "texto": "time",
+   "inicio": 1.35,
+   "fin": 1.598
+  },
+  {
+   "texto": "it",
+   "inicio": 1.618,
+   "fin": 1.802
+  },
+  {
+   "texto": "feels",
+   "inicio": 1.822,
+   "fin": 2.102
+  },
+  {
+   "texto": "tight?",
+   "inicio": 2.122,
+   "fin": 2.402
+  },
+  {
+   "texto": "That",
+   "inicio": 2.702,
+   "fin": 2.95
+  },
+  {
+   "texto": "sound",
+   "inicio": 2.97,
+   "fin": 3.25
+  },
+  {
+   "texto": "isn't",
+   "inicio": 3.27,
+   "fin": 3.518
+  },
+  {
+   "texto": "a",
+   "inicio": 3.538,
+   "fin": 3.69
+  },
+  {
+   "texto": "bone",
+   "inicio": 3.71,
+   "fin": 3.958
+  },
+  {
+   "texto": "snapping",
+   "inicio": 3.978,
+   "fin": 4.354
+  },
+  {
+   "texto": "back",
+   "inicio": 4.374,
+   "fin": 4.622
+  },
+  {
+   "texto": "into",
+   "inicio": 4.642,
+   "fin": 4.89
+  },
+  {
+   "texto": "place,",
+   "inicio": 4.91,
+   "fin": 5.19
+  },
+  {
+   "texto": "it's",
+   "inicio": 5.33,
+   "fin": 5.546
+  },
+  {
+   "texto": "a",
+   "inicio": 5.566,
+   "fin": 5.718
+  },
+  {
+   "texto": "tiny",
+   "inicio": 5.738,
+   "fin": 5.986
+  },
+  {
+   "texto": "gas",
+   "inicio": 6.006,
+   "fin": 6.222
+  },
+  {
+   "texto": "bubble.",
+   "inicio": 6.242,
+   "fin": 6.554
+  },
+  {
+   "texto": "When",
+   "inicio": 6.854,
+   "fin": 7.102
+  },
+  {
+   "texto": "you",
+   "inicio": 7.122,
+   "fin": 7.338
+  },
+  {
+   "texto": "twist",
+   "inicio": 7.358,
+   "fin": 7.638
+  },
+  {
+   "texto": "quickly,",
+   "inicio": 7.658,
+   "fin": 8.002
+  },
+  {
+   "texto": "pressure",
+   "inicio": 8.142,
+   "fin": 8.518
+  },
+  {
+   "texto": "drops",
+   "inicio": 8.538,
+   "fin": 8.818
+  },
+  {
+   "texto": "and",
+   "inicio": 8.838,
+   "fin": 9.054
+  },
+  {
+   "texto": "gas",
+   "inicio": 9.074,
+   "fin": 9.29
+  },
+  {
+   "texto": "forms",
+   "inicio": 9.31,
+   "fin": 9.59
+  },
+  {
+   "texto": "a",
+   "inicio": 9.61,
+   "fin": 9.762
+  },
+  {
+   "texto": "bubble.",
+   "inicio": 9.782,
+   "fin": 10.094
+  },
+  {
+   "texto": "Try",
+   "inicio": 10.394,
+   "fin": 10.61
+  },
+  {
+   "texto": "popping",
+   "inicio": 10.63,
+   "fin": 10.974
+  },
+  {
+   "texto": "it",
+   "inicio": 10.994,
+   "fin": 11.178
+  },
+  {
+   "texto": "again",
+   "inicio": 11.198,
+   "fin": 11.478
+  },
+  {
+   "texto": "right",
+   "inicio": 11.498,
+   "fin": 11.778
+  },
+  {
+   "texto": "away.",
+   "inicio": 11.798,
+   "fin": 12.046
+  },
+  {
+   "texto": "It",
+   "inicio": 12.346,
+   "fin": 12.53
+  },
+  {
+   "texto": "usually",
+   "inicio": 12.55,
+   "fin": 12.894
+  },
+  {
+   "texto": "won't",
+   "inicio": 12.914,
+   "fin": 13.162
+  },
+  {
+   "texto": "happen",
+   "inicio": 13.182,
+   "fin": 13.494
+  },
+  {
+   "texto": "until",
+   "inicio": 13.514,
+   "fin": 13.794
+  },
+  {
+   "texto": "the",
+   "inicio": 13.814,
+   "fin": 14.03
+  },
+  {
+   "texto": "joint",
+   "inicio": 14.05,
+   "fin": 14.33
+  },
+  {
+   "texto": "resets.",
+   "inicio": 14.35,
+   "fin": 14.662
+  },
+  {
+   "texto": "The",
+   "inicio": 14.962,
+   "fin": 15.178
+  },
+  {
+   "texto": "catch",
+   "inicio": 15.198,
+   "fin": 15.478
+  },
+  {
+   "texto": "with",
+   "inicio": 15.498,
+   "fin": 15.746
+  },
+  {
+   "texto": "doing",
+   "inicio": 15.766,
+   "fin": 16.046
+  },
+  {
+   "texto": "it",
+   "inicio": 16.066,
+   "fin": 16.25
+  },
+  {
+   "texto": "yourself",
+   "inicio": 16.27,
+   "fin": 16.646
+  },
+  {
+   "texto": "is",
+   "inicio": 16.666,
+   "fin": 16.85
+  },
+  {
+   "texto": "that",
+   "inicio": 16.87,
+   "fin": 17.118
+  },
+  {
+   "texto": "forcing",
+   "inicio": 17.138,
+   "fin": 17.482
+  },
+  {
+   "texto": "a",
+   "inicio": 17.502,
+   "fin": 17.654
+  },
+  {
+   "texto": "twist",
+   "inicio": 17.674,
+   "fin": 17.954
+  },
+  {
+   "texto": "without",
+   "inicio": 17.974,
+   "fin": 18.318
+  },
+  {
+   "texto": "knowing",
+   "inicio": 18.338,
+   "fin": 18.682
+  },
+  {
+   "texto": "what's",
+   "inicio": 18.702,
+   "fin": 18.982
+  },
+  {
+   "texto": "going",
+   "inicio": 19.002,
+   "fin": 19.282
+  },
+  {
+   "texto": "on",
+   "inicio": 19.302,
+   "fin": 19.486
+  },
+  {
+   "texto": "inside",
+   "inicio": 19.506,
+   "fin": 19.818
+  },
+  {
+   "texto": "can",
+   "inicio": 19.838,
+   "fin": 20.054
+  },
+  {
+   "texto": "backfire.",
+   "inicio": 20.074,
+   "fin": 20.45
+  },
+  {
+   "texto": "Tugging",
+   "inicio": 20.75,
+   "fin": 21.094
+  },
+  {
+   "texto": "on",
+   "inicio": 21.114,
+   "fin": 21.298
+  },
+  {
+   "texto": "your",
+   "inicio": 21.318,
+   "fin": 21.566
+  },
+  {
+   "texto": "own",
+   "inicio": 21.586,
+   "fin": 21.802
+  },
+  {
+   "texto": "neck",
+   "inicio": 21.822,
+   "fin": 22.07
+  },
+  {
+   "texto": "puts",
+   "inicio": 22.09,
+   "fin": 22.338
+  },
+  {
+   "texto": "sudden",
+   "inicio": 22.358,
+   "fin": 22.67
+  },
+  {
+   "texto": "stress",
+   "inicio": 22.69,
+   "fin": 23.002
+  },
+  {
+   "texto": "on",
+   "inicio": 23.022,
+   "fin": 23.206
+  },
+  {
+   "texto": "delicate",
+   "inicio": 23.226,
+   "fin": 23.602
+  },
+  {
+   "texto": "tissues",
+   "inicio": 23.622,
+   "fin": 23.966
+  },
+  {
+   "texto": "and",
+   "inicio": 23.986,
+   "fin": 24.202
+  },
+  {
+   "texto": "structures",
+   "inicio": 24.222,
+   "fin": 24.662
+  },
+  {
+   "texto": "supporting",
+   "inicio": 24.682,
+   "fin": 25.122
+  },
+  {
+   "texto": "your",
+   "inicio": 25.142,
+   "fin": 25.39
+  },
+  {
+   "texto": "head.",
+   "inicio": 25.41,
+   "fin": 25.658
+  },
+  {
+   "texto": "Over",
+   "inicio": 25.958,
+   "fin": 26.206
+  },
+  {
+   "texto": "time,",
+   "inicio": 26.226,
+   "fin": 26.474
+  },
+  {
+   "texto": "forceful",
+   "inicio": 26.614,
+   "fin": 26.99
+  },
+  {
+   "texto": "self-cracking",
+   "inicio": 27.01,
+   "fin": 27.514
+  },
+  {
+   "texto": "can",
+   "inicio": 27.534,
+   "fin": 27.75
+  },
+  {
+   "texto": "strain",
+   "inicio": 27.77,
+   "fin": 28.082
+  },
+  {
+   "texto": "supporting",
+   "inicio": 28.102,
+   "fin": 28.542
+  },
+  {
+   "texto": "ligaments,",
+   "inicio": 28.562,
+   "fin": 28.97
+  },
+  {
+   "texto": "making",
+   "inicio": 29.11,
+   "fin": 29.422
+  },
+  {
+   "texto": "nearby",
+   "inicio": 29.442,
+   "fin": 29.754
+  },
+  {
+   "texto": "muscles",
+   "inicio": 29.774,
+   "fin": 30.118
+  },
+  {
+   "texto": "tighten",
+   "inicio": 30.138,
+   "fin": 30.482
+  },
+  {
+   "texto": "up",
+   "inicio": 30.502,
+   "fin": 30.686
+  },
+  {
+   "texto": "to",
+   "inicio": 30.706,
+   "fin": 30.89
+  },
+  {
+   "texto": "protect",
+   "inicio": 30.91,
+   "fin": 31.254
+  },
+  {
+   "texto": "the",
+   "inicio": 31.274,
+   "fin": 31.49
+  },
+  {
+   "texto": "area,",
+   "inicio": 31.51,
+   "fin": 31.758
+  },
+  {
+   "texto": "which",
+   "inicio": 31.898,
+   "fin": 32.178
+  },
+  {
+   "texto": "brings",
+   "inicio": 32.198,
+   "fin": 32.51
+  },
+  {
+   "texto": "back",
+   "inicio": 32.53,
+   "fin": 32.778
+  },
+  {
+   "texto": "that",
+   "inicio": 32.798,
+   "fin": 33.046
+  },
+  {
+   "texto": "stiff",
+   "inicio": 33.066,
+   "fin": 33.346
+  },
+  {
+   "texto": "feeling",
+   "inicio": 33.366,
+   "fin": 33.71
+  },
+  {
+   "texto": "and",
+   "inicio": 33.73,
+   "fin": 33.946
+  },
+  {
+   "texto": "makes",
+   "inicio": 33.966,
+   "fin": 34.246
+  },
+  {
+   "texto": "you",
+   "inicio": 34.266,
+   "fin": 34.482
+  },
+  {
+   "texto": "want",
+   "inicio": 34.502,
+   "fin": 34.75
+  },
+  {
+   "texto": "to",
+   "inicio": 34.77,
+   "fin": 34.954
+  },
+  {
+   "texto": "pop",
+   "inicio": 34.974,
+   "fin": 35.19
+  },
+  {
+   "texto": "it",
+   "inicio": 35.21,
+   "fin": 35.394
+  },
+  {
+   "texto": "again.",
+   "inicio": 35.414,
+   "fin": 35.694
+  },
+  {
+   "texto": "A",
+   "inicio": 35.994,
+   "fin": 36.146
+  },
+  {
+   "texto": "quick",
+   "inicio": 36.166,
+   "fin": 36.446
+  },
+  {
+   "texto": "pop",
+   "inicio": 36.466,
+   "fin": 36.682
+  },
+  {
+   "texto": "only",
+   "inicio": 36.702,
+   "fin": 36.95
+  },
+  {
+   "texto": "gives",
+   "inicio": 36.97,
+   "fin": 37.25
+  },
+  {
+   "texto": "brief",
+   "inicio": 37.27,
+   "fin": 37.55
+  },
+  {
+   "texto": "relief.",
+   "inicio": 37.57,
+   "fin": 37.882
+  },
+  {
+   "texto": "When",
+   "inicio": 38.182,
+   "fin": 38.43
+  },
+  {
+   "texto": "your",
+   "inicio": 38.45,
+   "fin": 38.698
+  },
+  {
+   "texto": "neck",
+   "inicio": 38.718,
+   "fin": 38.966
+  },
+  {
+   "texto": "stays",
+   "inicio": 38.986,
+   "fin": 39.266
+  },
+  {
+   "texto": "stiff",
+   "inicio": 39.286,
+   "fin": 39.566
+  },
+  {
+   "texto": "or",
+   "inicio": 39.586,
+   "fin": 39.77
+  },
+  {
+   "texto": "sore,",
+   "inicio": 39.79,
+   "fin": 40.038
+  },
+  {
+   "texto": "getting",
+   "inicio": 40.178,
+   "fin": 40.522
+  },
+  {
+   "texto": "checked",
+   "inicio": 40.542,
+   "fin": 40.886
+  },
+  {
+   "texto": "by",
+   "inicio": 40.906,
+   "fin": 41.09
+  },
+  {
+   "texto": "trained",
+   "inicio": 41.11,
+   "fin": 41.454
+  },
+  {
+   "texto": "specialists",
+   "inicio": 41.474,
+   "fin": 41.946
+  },
+  {
+   "texto": "matters.",
+   "inicio": 41.966,
+   "fin": 42.31
+  },
+  {
+   "texto": "At",
+   "inicio": 42.61,
+   "fin": 42.794
+  },
+  {
+   "texto": "Mauricio",
+   "inicio": 42.814,
+   "fin": 43.19
+  },
+  {
+   "texto": "Total",
+   "inicio": 43.21,
+   "fin": 43.49
+  },
+  {
+   "texto": "Health,",
+   "inicio": 43.51,
+   "fin": 43.822
+  },
+  {
+   "texto": "we",
+   "inicio": 43.962,
+   "fin": 44.146
+  },
+  {
+   "texto": "evaluate",
+   "inicio": 44.166,
+   "fin": 44.542
+  },
+  {
+   "texto": "first",
+   "inicio": 44.562,
+   "fin": 44.842
+  },
+  {
+   "texto": "with",
+   "inicio": 44.862,
+   "fin": 45.11
+  },
+  {
+   "texto": "X-rays",
+   "inicio": 45.13,
+   "fin": 45.41
+  },
+  {
+   "texto": "and",
+   "inicio": 45.43,
+   "fin": 45.646
+  },
+  {
+   "texto": "combine",
+   "inicio": 45.666,
+   "fin": 46.01
+  },
+  {
+   "texto": "targeted",
+   "inicio": 46.03,
+   "fin": 46.406
+  },
+  {
+   "texto": "care",
+   "inicio": 46.426,
+   "fin": 46.674
+  },
+  {
+   "texto": "instead",
+   "inicio": 46.694,
+   "fin": 47.038
+  },
+  {
+   "texto": "of",
+   "inicio": 47.058,
+   "fin": 47.242
+  },
+  {
+   "texto": "guessing.",
+   "inicio": 47.262,
+   "fin": 47.638
+  },
+  {
+   "texto": "Don't",
+   "inicio": 47.938,
+   "fin": 48.186
+  },
+  {
+   "texto": "force",
+   "inicio": 48.206,
+   "fin": 48.486
+  },
+  {
+   "texto": "it",
+   "inicio": 48.506,
+   "fin": 48.69
+  },
+  {
+   "texto": "on",
+   "inicio": 48.71,
+   "fin": 48.894
+  },
+  {
+   "texto": "your",
+   "inicio": 48.914,
+   "fin": 49.162
+  },
+  {
+   "texto": "own.",
+   "inicio": 49.182,
+   "fin": 49.398
+  },
+  {
+   "texto": "Share",
+   "inicio": 49.698,
+   "fin": 49.978
+  },
+  {
+   "texto": "this",
+   "inicio": 49.998,
+   "fin": 50.246
+  },
+  {
+   "texto": "with",
+   "inicio": 50.266,
+   "fin": 50.514
+  },
+  {
+   "texto": "someone",
+   "inicio": 50.534,
+   "fin": 50.878
+  },
+  {
+   "texto": "who",
+   "inicio": 50.898,
+   "fin": 51.114
+  },
+  {
+   "texto": "pops",
+   "inicio": 51.134,
+   "fin": 51.382
+  },
+  {
+   "texto": "their",
+   "inicio": 51.402,
+   "fin": 51.682
+  },
+  {
+   "texto": "neck",
+   "inicio": 51.702,
+   "fin": 51.95
+  },
+  {
+   "texto": "all",
+   "inicio": 51.97,
+   "fin": 52.186
+  },
+  {
+   "texto": "day",
+   "inicio": 52.206,
+   "fin": 52.422
+  },
+  {
+   "texto": "long.",
+   "inicio": 52.442,
+   "fin": 52.69
+  }
+ ]
+}

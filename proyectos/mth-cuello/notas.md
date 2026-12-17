@@ -11,3 +11,8 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 ## Primer fotograma
 - v1: la cara tapaba el título y la mano flotaba. v2: personaje más abajo, brazo que sale del hombro, rayos X del cuello con borde suave.
 - v3 (Vale: «la mano se ve rara»): el puño flotaba sobre el cuello. Ahora el codo sale hacia fuera desde el hombro y la mano va con los dedos juntos, apoyada en el lado del cuello.
+
+## Gancho y primer trozo (0–10,6 s), sin voz
+- ElevenLabs sin créditos (29.995 de 30.000 usados): palabras.json es PROVISIONAL, con tiempos estimados (~190 ppm). Cuando haya voz, voz.mjs lo reescribe y todo se recoloca solo con cue().
+- A: se tuerce el cuello y suena (anillos amarillos en la articulación). B: la cámara entra en el cuello («NOT A BONE»). C: dentro de la articulación, hueso, líquido y la burbuja («GAS BUBBLE»). D: al torcer, los huesos se separan, el medidor de presión baja y se forma la burbuja.
+- Probado: carillas blancas rectas parecían cajas y tapaban el subtítulo → hueso redondeado, con textura, que se funde con el fondo.

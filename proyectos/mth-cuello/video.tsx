@@ -1,6 +1,7 @@
 // MTH · Stop popping your own neck. Estilo DiaTres: azul marino, amarillo, rojo y celeste, Poppins en negrita.
 import React from "react";
-import { AbsoluteFill, continueRender, delayRender, staticFile } from "remotion";
+import { AbsoluteFill, continueRender, delayRender, staticFile, interpolate, spring, Easing } from "remotion";
+import { useVoz } from "@motor";
 
 // Poppins, la letra de DiaTres, desde medios/letra (sin pedirla a internet al renderizar)
 const POPPINS = "Poppins";
@@ -81,11 +82,11 @@ function Disco({ y, w, dolor = 0 }: { y: number; w: number; dolor?: number }) {
 }
 
 /** el personaje: cabeza ladeada al torcer el cuello, mano en la nuca y la columna cervical vista por rayos X */
-export function Personaje({ giro = -12, mueca = 1, dolor = 1 }: { giro?: number; mueca?: number; dolor?: number }) {
+export function Personaje({ giro = -12, mueca = 1, dolor = 1, pop = 0, respira = 0 }: { giro?: number; mueca?: number; dolor?: number; pop?: number; respira?: number }) {
   const vertebras = [0, 1, 2, 3, 4, 5, 6];
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
-      <g transform="translate(540 1000) scale(0.92) translate(-540 -880)">
+      <g transform={`translate(540 ${1000 + respira * 6}) scale(0.92) translate(-540 -880)`}>
       <defs>
         <radialGradient id="piel" cx="42%" cy="35%" r="75%">
           <stop offset="0" stopColor="#FFD9BE" />
@@ -220,6 +221,17 @@ export function Personaje({ giro = -12, mueca = 1, dolor = 1 }: { giro?: number;
       <path d="M800 1290 C 820 1270, 840 1252, 868 1238" stroke="url(#manga)" strokeWidth={118} fill="none" strokeLinecap="round" />
       
 
+      {pop > 0 && pop < 1 && (
+        <g style={{ mixBlendMode: "screen" }}>
+          <circle cx={540} cy={1103} r={20 + pop * 150} fill="none" stroke={C.amarillo} strokeWidth={10 * (1 - pop)} opacity={1 - pop} />
+          <circle cx={540} cy={1103} r={10 + pop * 90} fill="none" stroke={C.blanco} strokeWidth={6 * (1 - pop)} opacity={1 - pop} />
+          <circle cx={540} cy={1103} r={60 * (1 - pop)} fill={C.blanco} opacity={(1 - pop) * 0.8} filter="url(#brillo)" />
+          {[0, 1, 2, 3, 4, 5, 6, 7].map((k) => {
+            const a = (k / 8) * Math.PI * 2 + 0.3, r1 = 40 + pop * 120, r2 = 70 + pop * 170;
+            return <line key={k} x1={540 + Math.cos(a) * r1} y1={1103 + Math.sin(a) * r1} x2={540 + Math.cos(a) * r2} y2={1103 + Math.sin(a) * r2} stroke={C.amarillo} strokeWidth={8} strokeLinecap="round" opacity={1 - pop} />;
+          })}
+        </g>
+      )}
       {/* líneas de tensión junto a la articulación */}
       <g stroke={C.rojo} strokeWidth={7} strokeLinecap="round" opacity={dolor}>
         <line x1={385} y1={1085} x2={345} y2={1070} />
@@ -231,13 +243,243 @@ export function Personaje({ giro = -12, mueca = 1, dolor = 1 }: { giro?: number;
   );
 }
 
+// ---------------------------------------------------------------------------------------------------------------
+// movimiento
+
+const suave = Easing.bezier(0.45, 0, 0.2, 1);
+const tramo = (f: number, a: number, b: number, de = 0, a2 = 1, e = suave) =>
+  interpolate(f, [a, b], [de, a2], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: e });
+
+/** un título que entra con muelle y se va hacia arriba */
+function Rotulo({ desde, hasta, children, top = 380 }: { desde: number; hasta: number; children: React.ReactNode; top?: number }) {
+  const { f, fps } = useVoz();
+  if (f < desde - 1 || f > hasta + 14) return null;
+  const entra = desde <= 0 ? 1 : spring({ frame: f - desde, fps, config: { damping: 14, stiffness: 170, mass: 0.7 } });
+  const sale = tramo(f, hasta, hasta + 12);
+  return (
+    <div style={{ position: "absolute", top, left: 0, right: 0, textAlign: "center", fontFamily: POPPINS, color: C.blanco, lineHeight: 1,
+      opacity: Math.min(1, entra * 1.4) * (1 - sale), transform: `translateY(${(1 - entra) * 40 - sale * 60}px) scale(${0.9 + 0.1 * entra})`, filter: `blur(${sale * 8}px)` }}>
+      {children}
+    </div>
+  );
+}
+
+const Linea = ({ t, s = 64, c = C.blanco, w = 700 }: { t: string; s?: number; c?: string; w?: number }) => (
+  <div style={{ fontWeight: w, fontSize: s, color: c, letterSpacing: s > 120 ? -2 : 0 }}>{t}</div>
+);
+const Caja = ({ t, fondo = C.rojo, s = 52 }: { t: string; fondo?: string; s?: number }) => (
+  <div style={{ display: "inline-block", marginTop: 14, padding: "10px 26px 12px", borderRadius: 14, background: fondo, fontWeight: 700, fontSize: s, boxShadow: `0 10px 30px ${fondo}59` }}>{t}</div>
+);
+
+/** el subtítulo de DiaTres: Poppins cursiva, 2-3 palabras, la palabra clave en amarillo */
+const CLAVES = new Set(["neck", "tight", "sound", "bone", "tiny", "gas", "bubble", "twist", "quickly", "pressure", "drops", "again", "resets", "backfire", "ligaments", "muscles", "stiff", "relief", "specialists", "xrays", "guessing", "force", "share"]);
+function Subtitulo({ top = 1290 }: { top?: number }) {
+  const { f, palabras, fps } = useVoz();
+  const tarjetas = React.useMemo(() => {
+    const out: (typeof palabras)[] = [];
+    let act: typeof palabras = [];
+    for (const p of palabras) {
+      act.push(p);
+      if (act.length >= 3 || /[.,?!]$/.test(p.texto)) { out.push(act); act = []; }
+    }
+    if (act.length) out.push(act);
+    return out;
+  }, [palabras]);
+  const i = tarjetas.findIndex((t, k) => f >= t[0].fs && (k === tarjetas.length - 1 || f < tarjetas[k + 1][0].fs));
+  if (i < 0) return null;
+  const t = tarjetas[i];
+  const entra = spring({ frame: f - t[0].fs, fps, config: { damping: 16, stiffness: 220 } });
+  return (
+    <div style={{ position: "absolute", top, left: 60, right: 60, textAlign: "center", fontFamily: POPPINS, fontStyle: "italic", fontWeight: 600, fontSize: 66,
+      textShadow: "0 4px 18px rgba(0,8,30,0.85), 0 0 3px rgba(0,8,30,0.9)", transform: `translateY(${(1 - entra) * 14}px)`, opacity: entra }}>
+      {t.map((p, k) => {
+        const dicha = f >= p.f;
+        const clave = CLAVES.has(p.texto.toLowerCase().replace(/[^a-z]/g, ""));
+        return (
+          <span key={k} style={{ color: clave && dicha ? C.amarillo : C.blanco, opacity: dicha ? 1 : 0.35, marginRight: 18 }}>
+            {p.texto.replace(/[.,]$/, "")}
+          </span>
+        );
+      })}
+    </div>
+  );
+}
+
+/** dentro de la articulación: dos carillas de hueso, el líquido y la burbuja */
+function Articulacion({ hueco = 0, burbuja = 0, popB = 0, presion = 1, aguja = 1 }: { hueco?: number; burbuja?: number; popB?: number; presion?: number; aguja?: number }) {
+  const { f } = useVoz();
+  const g = 46 + hueco * 70; // medio hueco entre las carillas
+  const cy = 1010;
+  const ondas = Math.sin(f / 9) * 6;
+  return (
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+      <defs>
+        <linearGradient id="carilla" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#FFFFFF" />
+          <stop offset="1" stopColor="#A9CCEB" />
+        </linearGradient>
+        <linearGradient id="carilla2" x1="0" y1="1" x2="0" y2="0">
+          <stop offset="0" stopColor="#FFFFFF" />
+          <stop offset="1" stopColor="#A9CCEB" />
+        </linearGradient>
+        <linearGradient id="liquido" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stopColor={C.cian} stopOpacity={0.15} />
+          <stop offset="0.5" stopColor={C.celeste} stopOpacity={0.55} />
+          <stop offset="1" stopColor={C.cian} stopOpacity={0.15} />
+        </linearGradient>
+        <radialGradient id="burbuja" cx="38%" cy="35%" r="70%">
+          <stop offset="0" stopColor="#FFFFFF" stopOpacity={0.95} />
+          <stop offset="0.35" stopColor={C.celeste} stopOpacity={0.35} />
+          <stop offset="1" stopColor={C.celeste} stopOpacity={0.08} />
+        </radialGradient>
+        <filter id="brilloA" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="14" result="b" />
+          <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+        </filter>
+      </defs>
+      <defs>
+        <pattern id="trabecula" width="46" height="46" patternUnits="userSpaceOnUse">
+          <circle cx="12" cy="14" r="7" fill="#7FA6CF" opacity="0.22" />
+          <circle cx="34" cy="30" r="5" fill="#7FA6CF" opacity="0.18" />
+          <circle cx="30" cy="8" r="3" fill="#7FA6CF" opacity="0.2" />
+        </pattern>
+        <radialGradient id="volArriba" cx="50%" cy="100%" r="80%">
+          <stop offset="0" stopColor="#FFFFFF" stopOpacity="0" />
+          <stop offset="1" stopColor="#0A2A6A" stopOpacity="0.55" />
+        </radialGradient>
+        <linearGradient id="fundeArriba" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#fff" stopOpacity="0" />
+          <stop offset="0.55" stopColor="#fff" stopOpacity="1" />
+        </linearGradient>
+        <linearGradient id="fundeAbajo" x1="0" y1="1" x2="0" y2="0">
+          <stop offset="0" stopColor="#fff" stopOpacity="0" />
+          <stop offset="0.55" stopColor="#fff" stopOpacity="1" />
+        </linearGradient>
+        <mask id="mArriba"><rect x={0} y={cy - g - 300} width={1080} height={300} fill="url(#fundeArriba)" /></mask>
+        <mask id="mAbajo"><rect x={0} y={cy + g} width={1080} height={300} fill="url(#fundeAbajo)" /></mask>
+      </defs>
+      {/* cápsula */}
+      {/* líquido */}
+      <path d={`M40 ${cy - g - 70} C 180 ${cy - g + 4}, 900 ${cy - g + 4}, 1040 ${cy - g - 70} L 1040 ${cy + g + 70} C 900 ${cy + g - 4}, 180 ${cy + g - 4}, 40 ${cy + g + 70} Z`} fill="url(#liquido)" />
+      <path d={`M150 ${cy + ondas} C 350 ${cy - 14 - ondas}, 730 ${cy + 14 + ondas}, 930 ${cy - ondas}`} stroke={C.blanco} strokeWidth={2} opacity={0.25} fill="none" />
+      {/* carillas: dos extremos de hueso, redondeados, que se funden con el fondo */}
+      <g mask="url(#mArriba)">
+        <path d={`M40 ${cy - g - 300} L 1040 ${cy - g - 300} L 1040 ${cy - g - 70} C 900 ${cy - g + 4}, 180 ${cy - g + 4}, 40 ${cy - g - 70} Z`} fill="url(#carilla)" />
+        <path d={`M40 ${cy - g - 300} L 1040 ${cy - g - 300} L 1040 ${cy - g - 70} C 900 ${cy - g + 4}, 180 ${cy - g + 4}, 40 ${cy - g - 70} Z`} fill="url(#trabecula)" />
+        <path d={`M40 ${cy - g - 300} L 1040 ${cy - g - 300} L 1040 ${cy - g - 70} C 900 ${cy - g + 4}, 180 ${cy - g + 4}, 40 ${cy - g - 70} Z`} fill="url(#volArriba)" />
+      </g>
+      <g mask="url(#mAbajo)">
+        <path d={`M40 ${cy + g + 300} L 1040 ${cy + g + 300} L 1040 ${cy + g + 70} C 900 ${cy + g - 4}, 180 ${cy + g - 4}, 40 ${cy + g + 70} Z`} fill="url(#carilla2)" />
+        <path d={`M40 ${cy + g + 300} L 1040 ${cy + g + 300} L 1040 ${cy + g + 70} C 900 ${cy + g - 4}, 180 ${cy + g - 4}, 40 ${cy + g + 70} Z`} fill="url(#trabecula)" />
+      </g>
+      {/* cartílago */}
+      <path d={`M40 ${cy - g - 70} C 180 ${cy - g + 4}, 900 ${cy - g + 4}, 1040 ${cy - g - 70}`} stroke={C.celeste} strokeWidth={14} fill="none" opacity={0.9} filter="url(#brilloA)" />
+      <path d={`M40 ${cy + g + 70} C 180 ${cy + g - 4}, 900 ${cy + g - 4}, 1040 ${cy + g + 70}`} stroke={C.celeste} strokeWidth={14} fill="none" opacity={0.9} filter="url(#brilloA)" />
+      {/* burbuja */}
+      {burbuja > 0.01 && (
+        <g filter="url(#brilloA)">
+          <circle cx={540} cy={cy} r={Math.min(g - 6, 12 + burbuja * 90)} fill="url(#burbuja)" stroke={C.blanco} strokeWidth={4} />
+          <circle cx={520} cy={cy - 0.35 * Math.min(g - 6, 12 + burbuja * 90)} r={6 + burbuja * 10} fill={C.blanco} opacity={0.9} />
+        </g>
+      )}
+      {popB > 0 && popB < 1 && (
+        <circle cx={540} cy={cy} r={60 + popB * 260} fill="none" stroke={C.amarillo} strokeWidth={14 * (1 - popB)} opacity={1 - popB} />
+      )}
+      {/* rótulos pequeños, como los de DiaTres */}
+      {[["BONE", cy - g - 150], ["JOINT FLUID", cy + 4], ["BONE", cy + g + 150]].map(([t, y], k) => (
+        <g key={k} opacity={0.85}>
+          <circle cx={92} cy={(y as number) - 8} r={6} fill={C.celeste} />
+          <text x={108} y={y as number} fontFamily={POPPINS} fontWeight={600} fontSize={24} letterSpacing={1.5} fill={k === 1 ? C.celeste : "#0A2A6A"}>{t}</text>
+        </g>
+      ))}
+      {/* el medidor de presión */}
+      {presion > 0.01 && (
+        <g transform={`translate(800 ${cy + 205}) scale(${presion * 0.85})`} opacity={presion}>
+          <circle r={92} fill="#06163F" stroke={C.blanco} strokeWidth={6} />
+          <path d="M-66 40 A 76 76 0 1 1 66 40" stroke={C.celeste} strokeWidth={10} fill="none" opacity={0.35} strokeLinecap="round" />
+          <path d={`M-66 40 A 76 76 0 ${aguja > 0.5 ? 1 : 0} 1 ${Math.cos(Math.PI * (1.16 - 1.32 * aguja)) * 76} ${-Math.sin(Math.PI * (1.16 - 1.32 * aguja)) * 76}`} stroke={aguja > 0.5 ? C.amarillo : C.rojo} strokeWidth={10} fill="none" strokeLinecap="round" />
+          <line x1={0} y1={0} x2={Math.cos(Math.PI * (1.16 - 1.32 * aguja)) * 62} y2={-Math.sin(Math.PI * (1.16 - 1.32 * aguja)) * 62} stroke={C.blanco} strokeWidth={8} strokeLinecap="round" />
+          <circle r={12} fill={C.blanco} />
+          <text y={70} textAnchor="middle" fontFamily={POPPINS} fontWeight={700} fontSize={22} fill={C.blanco} letterSpacing={1.5}>PRESSURE</text>
+        </g>
+      )}
+    </svg>
+  );
+}
+
+const Etiqueta2 = ({ texto, desde, hasta, color = C.celeste }: { texto: string; desde: number; hasta: number; color?: string }) => {
+  const { f } = useVoz();
+  const o = Math.min(tramo(f, desde, desde + 10), 1 - tramo(f, hasta, hasta + 10));
+  const op = desde <= 0 ? 1 - tramo(f, hasta, hasta + 10) : o;
+  if (op <= 0) return null;
+  return <div style={{ opacity: op }}><Etiqueta texto={texto} color={color} /></div>;
+};
+
 export default function Video() {
+  const { f, fps, cue, cueFin } = useVoz();
+  // A: el personaje se tuerce el cuello y suena
+  const tTight = cue("tight?");
+  const torsion = tramo(f, 0, tTight - 4, 0, 1, Easing.in(Easing.quad));
+  const chasquido = spring({ frame: f - tTight, fps, config: { damping: 9, stiffness: 260, mass: 0.6 } });
+  const giro = f < tTight ? -12 - 10 * torsion : -22 + 32 * chasquido;
+  const pop = f >= tTight ? tramo(f, tTight, tTight + 26, 0, 1, Easing.out(Easing.cubic)) : 0;
+  const temblor = f >= tTight && f < tTight + 10 ? Math.sin(f * 2.6) * (10 - (f - tTight)) * 1.4 : 0;
+  // B: la cámara entra en el cuello
+  const zoom = tramo(f, cue("That"), cue("it's") + 8, 1, 4.2, Easing.inOut(Easing.cubic));
+  const verPersonaje = 1 - tramo(f, cue("it's") - 10, cue("it's") + 8);
+  // C: dentro de la articulación
+  const verJunta = tramo(f, cue("it's") - 10, cue("it's") + 8);
+  const juntaZoom = interpolate(verJunta, [0, 1], [0.55, 1]);
+  const bur1 = spring({ frame: f - cue("bubble."), fps, config: { damping: 9, stiffness: 140 } }) * 0.45 + tramo(f, cue("tiny"), cue("bubble.")) * 0.15;
+  // D: torcer rápido → baja la presión → se forma la burbuja
+  const tWhen = cue("When");
+  const reinicia = tramo(f, tWhen, tWhen + 14);
+  const hueco = spring({ frame: f - cue("twist"), fps, config: { damping: 12, stiffness: 120 } });
+  const presion = spring({ frame: f - cue("twist") - 4, fps, config: { damping: 13 } });
+  const aguja = 1 - tramo(f, cue("drops"), cue("drops") + 22, 0, 1, Easing.inOut(Easing.cubic));
+  const tB2 = cue("bubble.", 2);
+  const bur2 = spring({ frame: f - cue("forms"), fps, config: { damping: 10, stiffness: 150 } });
+  const popB = f >= tB2 ? tramo(f, tB2, tB2 + 24, 0, 1, Easing.out(Easing.cubic)) : 0;
+  const burbuja = f < tWhen ? bur1 : Math.max(bur1 * (1 - reinicia), bur2);
+  const respira = Math.sin(f / 22);
+
   return (
     <AbsoluteFill style={{ background: C.fondo }}>
-      <Fondo />
-      <Personaje />
-      <Etiqueta texto="NECK CHECK · ORLANDO, FL" />
-      <Titulo />
+      <Fondo tinte={verJunta > 0.5 ? C.marino : C.azul} />
+      {verPersonaje > 0 && (
+        <AbsoluteFill style={{ opacity: verPersonaje, transform: `translateX(${temblor}px) scale(${zoom})`, transformOrigin: "540px 1205px", filter: `blur(${(zoom - 1) * 1.2 * (1 - verPersonaje)}px)` }}>
+          <Personaje giro={giro} mueca={1} dolor={1} pop={pop} respira={respira} />
+        </AbsoluteFill>
+      )}
+      {verJunta > 0 && (
+        <AbsoluteFill style={{ opacity: verJunta, transform: `scale(${juntaZoom + tramo(f, cue("it's"), cue("it's") + 8 * fps, 0, 0.14, Easing.linear)}) rotate(${(f < tWhen ? 0 : hueco) * -5}deg)`, transformOrigin: "540px 1010px" }}>
+          <Articulacion hueco={f < tWhen ? 0 : hueco} burbuja={burbuja} popB={popB} presion={f < tWhen ? 0 : presion} aguja={aguja} />
+        </AbsoluteFill>
+      )}
+
+      <Etiqueta2 texto="NECK CHECK · ORLANDO, FL" desde={0} hasta={cue("it's") - 6} />
+      <Etiqueta2 texto="INSIDE THE JOINT · C4–C5" desde={cue("it's")} hasta={99999} />
+
+      <Rotulo desde={0} hasta={cue("That")}>
+        <Linea t="Popping your" />
+        <Linea t="NECK?" s={196} c={C.amarillo} w={800} />
+        <Caja t="it's not a bone" />
+      </Rotulo>
+      <Rotulo desde={cue("That")} hasta={cue("bone") + 20}>
+        <Linea t="That sound?" />
+        <Linea t="NOT A BONE" s={150} w={800} />
+      </Rotulo>
+      <Rotulo desde={cue("it's")} hasta={tWhen}>
+        <Linea t="It's a tiny" />
+        <Linea t="GAS BUBBLE" s={140} c={C.amarillo} w={800} />
+      </Rotulo>
+      <Rotulo desde={tWhen} hasta={99999}>
+        <Linea t="Quick twist" />
+        <Linea t="PRESSURE" s={140} c={C.amarillo} w={800} />
+        <Caja t="drops" fondo={C.azul} />
+      </Rotulo>
+
+      <Subtitulo />
     </AbsoluteFill>
   );
 }
