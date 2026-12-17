@@ -6,6 +6,7 @@ import { useVoz } from "@motor";
 import apoyos from "./apoyos.json";
 import cortes from "./cortes.json";
 import voz from "./palabras.json";
+import empalmes from "./empalmes.json";
 
 // Ubuntu (Ubuntu Font Licence), desde medios/letra: la letra de la marca
 const UBUNTU = "Ubuntu";
@@ -26,8 +27,12 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 type Corte = { t: number; fuente: string; momento: number; seco?: boolean };
 const CORTES = cortes as Corte[];
 const inicioMomento = (m: number) => CORTES.find((c) => c.momento === m)!.t;
-// donde cambia el momento (o el tramo del guion): ahí va la cortinilla
-const CAMBIOS = CORTES.filter((c, i) => i > 0 && c.momento !== CORTES[i - 1].momento).map((c) => c.t);
+// empalmes: los cortes que se funden con la toma que sigue (la toma de salida continúa medio segundo, medios/colas)
+const EMPALMES = empalmes as { t: number; src: string; n: number }[];
+const empalmado = (t: number) => EMPALMES.some((e) => Math.abs(e.t - t) < 0.02);
+// donde cambia el momento o la persona (Sebastián / Astrid): ahí va la cortinilla, salvo en un empalme
+const persona = (c: Corte) => (["V3", "V4"].includes(c.fuente) ? "S" : "A");
+const CAMBIOS = CORTES.filter((c, i) => i > 0 && !empalmado(c.t) && (c.momento !== CORTES[i - 1].momento || persona(c) !== persona(CORTES[i - 1]))).map((c) => c.t);
 // las presentaciones (Sebastián y Astrid dicen nombre y cargo): solo el rótulo, sin subtítulo
 const finToma = (k: number) => CORTES.find((c, i) => i > k && (c.fuente !== CORTES[k].fuente || c.momento !== CORTES[k].momento))?.t ?? 9999;
 const kAstrid = CORTES.findIndex((c) => c.fuente === "A");
@@ -37,7 +42,7 @@ type ApoyoPlano = { desde: number; hasta: number; momento: number; tipo: "v" | "
 const APOYOS = apoyos as ApoyoPlano[];
 const tapado = (t: number) => APOYOS.some((a) => a.desde < t && t <= a.hasta + 0.01);
 // los saltos dentro de una misma toma que ningún apoyo tapa: se funden en 8 fotogramas
-const FUNDIDOS = CORTES.filter((c, i) => i > 0 && !c.seco && CORTES[i - 1].fuente === c.fuente && CORTES[i - 1].momento === c.momento && !tapado(c.t)).map((c) => c.t);
+const FUNDIDOS = CORTES.filter((c, i) => i > 0 && !c.seco && !empalmado(c.t) && !CAMBIOS.includes(c.t) && CORTES[i - 1].fuente === c.fuente && CORTES[i - 1].momento === c.momento && !tapado(c.t)).map((c) => c.t);
 const ES_CORTE = (t: number) => CORTES.some((c) => Math.abs(c.t - t) < 0.05);
 
 /** el plano de la entrevista: encuadre fijo, sin zoom; los saltos sin apoyo se funden con el último fotograma */
@@ -56,6 +61,17 @@ const Plano: React.FC = () => {
               <OffthreadVideo src={staticFile("base.mp4")} muted style={video} />
             </Freeze>
           </AbsoluteFill>
+        );
+      })}
+      {EMPALMES.map((e) => {
+        const F = Math.round(e.t * fps);
+        if (f < F || f >= F + e.n) return null;
+        return (
+          <Sequence key={e.t} from={F} layout="none">
+            <AbsoluteFill style={{ opacity: interpolate(f, [F, F + e.n], [1, 0], { ...clamp, easing: Easing.inOut(Easing.sin) }) }}>
+              <OffthreadVideo src={staticFile(e.src)} muted style={video} />
+            </AbsoluteFill>
+          </Sequence>
         );
       })}
     </AbsoluteFill>
@@ -77,9 +93,9 @@ const PlanoApoyo: React.FC<{ a: ApoyoPlano }> = ({ a }) => {
           style={{ width: W, height: H, transform: `scale(${1.04 + 0.05 * p})` }} />
       </Sequence>
     );
-  } else if (a.src.endsWith("foto3.jpg")) {
-    // la foto de grupo llena la pantalla y la recorre de lado a lado, para que salgan todos
-    const ancho = (H / 1501) * 2000;
+  } else if (/(foto3|fotogrupo)\.jpg$/.test(a.src)) {
+    // las fotos de grupo llenan la pantalla y la recorren de lado a lado, para que salgan todos (sentido 1: de izquierda a derecha)
+    const ancho = (H / (a.src.endsWith("foto3.jpg") ? 1501 : 1500)) * 2000;
     const x = interpolate(Easing.inOut(Easing.sin)(p), [0, 1], a.sentido > 0 ? [0, W - ancho] : [W - ancho, 0]);
     dentro = <Img src={staticFile(a.src)} style={{ position: "absolute", height: H, width: ancho, left: 0, transform: `translateX(${x}px)` }} />;
   } else {
@@ -124,17 +140,28 @@ const Franjas: React.FC<{ x: number; color?: string; fina?: string; alto?: numbe
   </>
 );
 
-/** cortinilla entre momentos: las franjas cruzan la pantalla de izquierda a derecha en el corte */
+/** cortinilla entre momentos y entre personas: una banda noche con las franjas de la marca barre la pantalla en
+ *  diagonal y la tapa entera justo en el corte, así el cambio de toma no se ve */
 const Cortinilla: React.FC<{ en: number }> = ({ en }) => {
   const { f, fps } = useVoz();
-  const p = interpolate(f, [en * fps - 9, en * fps + 9], [0, 1], clamp);
+  const D = 14;
+  const p = interpolate(f, [en * fps - D, en * fps + D], [0, 1], clamp);
   if (p <= 0 || p >= 1) return null;
-  const x = interpolate(Easing.inOut(Easing.cubic)(p), [0, 1], [-900, 1900]);
+  const BANDA = 2700, ALCANCE = 900 + BANDA / 2 + 420;
+  const u = interpolate(Easing.inOut(Easing.cubic)(p), [0, 1], [-ALCANCE, ALCANCE]);
+  const tira = (x: number, ancho: number, color: string) => (
+    <div style={{ position: "absolute", left: u + x, top: -2600, width: ancho, height: 5200, background: color }} />
+  );
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
-      <div style={{ position: "absolute", left: x - 1500, top: -400, width: 1500, height: 2800, background: C.noche, transform: "rotate(25deg)", opacity: 0.0 }} />
-      <Franjas x={x} color={C.naranja} fina={C.morado} grosor={120} />
-      <Franjas x={x - 260} color={C.morado} fina={C.azul} grosor={70} />
+      <div style={{ position: "absolute", left: W / 2, top: H / 2, width: 0, height: 0, transform: "rotate(25deg)" }}>
+        {tira(-BANDA / 2 - 150, 46, C.naranja)}
+        {tira(-BANDA / 2 - 80, 80, C.morado)}
+        {tira(-BANDA / 2, BANDA, C.noche)}
+        {tira(BANDA / 2, 110, C.morado)}
+        {tira(BANDA / 2 + 150, 130, C.naranja)}
+        {tira(BANDA / 2 + 320, 34, C.azul)}
+      </div>
     </AbsoluteFill>
   );
 };

@@ -28,8 +28,16 @@
   "sentido": 1
  },
  {
-  "desde": 50.853,
-  "hasta": 53.253,
+  "desde": 41.0,
+  "hasta": 48.0,
+  "momento": 3,
+  "tipo": "f",
+  "src": "apoyo/fotogrupo.jpg",
+  "sentido": 1
+ },
+ {
+  "desde": 53.0666,
+  "hasta": 58.0,
   "momento": 3,
   "tipo": "f",
   "src": "apoyo/foto6.jpg",
