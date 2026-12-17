@@ -1,0 +1,70 @@
+[
+ {
+  "desde": 13.5,
+  "hasta": 15.9,
+  "momento": 1,
+  "tipo": "v",
+  "src": "apoyo/apoyo2.mp4",
+  "inicio": 0.0,
+  "lento": 1,
+  "sentido": 1
+ },
+ {
+  "desde": 22.417,
+  "hasta": 25.197,
+  "momento": 4,
+  "tipo": "f",
+  "src": "apoyo/foto11.jpg",
+  "sentido": -1
+ },
+ {
+  "desde": 29.687,
+  "hasta": 33.697,
+  "momento": 4,
+  "tipo": "v",
+  "src": "apoyo/beneficios.mp4",
+  "inicio": 0.0,
+  "lento": 1,
+  "sentido": 1
+ },
+ {
+  "desde": 42.287,
+  "hasta": 45.237,
+  "momento": 5,
+  "tipo": "f",
+  "src": "apoyo/foto2.jpg",
+  "sentido": -1
+ },
+ {
+  "desde": 51.537,
+  "hasta": 53.937,
+  "momento": 5,
+  "tipo": "f",
+  "src": "apoyo/foto7.jpg",
+  "sentido": 1
+ },
+ {
+  "desde": 56.337,
+  "hasta": 58.737,
+  "momento": 5,
+  "tipo": "f",
+  "src": "apoyo/foto9.jpg",
+  "sentido": -1
+ },
+ {
+  "desde": 67.117,
+  "hasta": 72.067,
+  "momento": 5,
+  "tipo": "f",
+  "src": "apoyo/foto3.jpg",
+  "sentido": 1
+ },
+ {
+  "desde": 75.297,
+  "hasta": 77.697,
+  "momento": 5,
+  "tipo": "f",
+  "src": "apoyo/foto8.jpg",
+  "sentido": -1
+ }
+]

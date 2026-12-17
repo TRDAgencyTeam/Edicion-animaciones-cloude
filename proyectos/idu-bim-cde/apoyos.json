@@ -1,0 +1,46 @@
+[
+ {
+  "desde": 15.653,
+  "hasta": 20.367,
+  "momento": 2,
+  "tipo": "v",
+  "src": "apoyo/somos.mp4",
+  "inicio": 20.0,
+  "lento": 1,
+  "sentido": -1
+ },
+ {
+  "desde": 22.867,
+  "hasta": 25.533,
+  "momento": 3,
+  "tipo": "v",
+  "src": "apoyo/apoyo3.mp4",
+  "inicio": 2.653,
+  "lento": 1,
+  "sentido": -1
+ },
+ {
+  "desde": 33.153,
+  "hasta": 35.553,
+  "momento": 3,
+  "tipo": "f",
+  "src": "apoyo/foto10.jpg",
+  "sentido": 1
+ },
+ {
+  "desde": 50.853,
+  "hasta": 53.253,
+  "momento": 3,
+  "tipo": "f",
+  "src": "apoyo/foto6.jpg",
+  "sentido": -1
+ },
+ {
+  "desde": 65.333,
+  "hasta": 72.303,
+  "momento": 3,
+  "tipo": "f",
+  "src": "apoyo/foto5.jpg",
+  "sentido": 1
+ }
+]

@@ -1,18 +1,27 @@
 # palabras.json + fuentes/puntuado.txt → subtitulos.txt: una línea de unas 3 palabras por bloque, con su puntuación;
 # una frase nueva (tras punto) siempre abre bloque; los conceptos (Inteligencia Artificial…) no se parten y se resaltan enteros
 import json, re, os, unicodedata, difflib
-P = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import sys
+AQUI = os.path.dirname(os.path.abspath(__file__))
+P = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(AQUI)  # otro proyecto hecho de este (dividir.py)
 w = json.load(open(os.path.join(P, "palabras.json")))["palabras"]
 n = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode())
 # 1. la puntuación y las mayúsculas, del texto revisado a mano (mismas palabras que la voz)
-pt = open(os.path.join(P, "fuentes", "puntuado.txt")).read().split()
+pt = open(os.path.join(AQUI, "puntuado.txt")).read().split()
 txt = [re.sub(r"[.,;:]+$", "", x["texto"]) for x in w]
 sm = difflib.SequenceMatcher(a=[n(t) for t in txt], b=[n(t) for t in pt], autojunk=False)
 for op, a0, a1, b0, b1 in sm.get_opcodes():
     if op == "equal":
-        for k in range(a1 - a0): txt[a0 + k] = pt[b0 + k]
+        for k in range(a1 - a0):
+            t = pt[b0 + k]
+            if a0 + k == 0 or (re.search(r"[.?!]$", txt[a0 + k - 1] if a0 + k else "") and t[:1].islower()):
+                t = t[:1].upper() + t[1:]  # empieza frase (también al abrir un tramo del guion)
+            txt[a0 + k] = t
     else:
         print("sin puntuar:", " ".join(txt[a0:a1]), "|", " ".join(pt[b0:b1]))
+# tras «Hola,» la frase sigue: «Hola, soy…» (sin «buenos días» el punto de puntuado.txt ya no está)
+for k in range(1, len(txt)):
+    if txt[k - 1].endswith(",") and txt[k] == "Soy": txt[k] = "soy"
 # 2. conceptos que se resaltan enteros y no se parten
 CONCEPTOS = [("inteligencia", "artificial"), ("metodologia", "bim"), ("transformacion", "digital"), ("centro", "comun", "de", "datos"),
              ("centros", "comunes", "de", "datos"), ("flujo", "de", "trabajo"), ("bim",), ("cde",), ("ascend",), ("diplomados",), ("diplomado",),

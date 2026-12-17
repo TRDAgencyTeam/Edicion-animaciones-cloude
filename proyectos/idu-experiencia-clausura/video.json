@@ -1,0 +1,10 @@
+{
+ "titulo": "IDU × Ascend: experiencia y clausura",
+ "fps": 30,
+ "duracion": 82.23,
+ "adelanto": 0.05,
+ "subtitulo": false,
+ "voz": {
+  "nota": "sin voz generada: la voz son las entrevistas (medios/voz.mp3, montada por fuentes/montar.py)"
+ }
+}
