@@ -465,6 +465,162 @@ export function PersonajeReal({ giro = 0, dolor = 1, pop = 0, respira = 0 }: { g
 }
 
 // ---------------------------------------------------------------------------------------------------------------
+// personaje en vector plano (v6, el estilo que pasó Vale): formas redondeadas, colores planos con una sombra, brazos
+// curvos de una pieza con puño en la manga, manos simples y naturales
+
+const PIEL = "#F5BE9A", PIEL_S = "#E09A76", PELO = "#2B1B12", JERSEY = C.celeste, JERSEY_S = C.azulMedio, JERSEY_L = "#A8DEFF", RIB = C.marino;
+
+/** mano vista por el dorso, con los dedos juntos; apunta en +x */
+function ManoPlana({ x, y, angulo, lado = 1, escala = 1 }: { x: number; y: number; angulo: number; lado?: 1 | -1; escala?: number }) {
+  const dedos = [
+    { y: -25, l: 52 },
+    { y: -8, l: 62 },
+    { y: 9, l: 58 },
+    { y: 25, l: 44 },
+  ];
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${angulo}) scale(${escala} ${escala * lado})`}>
+      {/* pulgar, por debajo */}
+      <g transform="translate(-10 30) rotate(-24)">
+        <rect x={-6} y={-13} width={66} height={26} rx={13} fill={PIEL_S} />
+      </g>
+      {dedos.map((d, k) => (
+        <rect key={k} x={24} y={d.y - 10} width={d.l} height={20} rx={10} fill={PIEL} stroke={PIEL_S} strokeWidth={2.5} />
+      ))}
+      <path d="M-40 -36 C -10 -42, 26 -40, 40 -32 C 50 -14, 50 16, 40 32 C 26 40, -10 42, -40 36 C -52 18, -52 -18, -40 -36 Z" fill={PIEL} />
+      <path d="M-40 14 C -10 26, 26 26, 44 18 C 44 26, 42 30, 40 32 C 26 40, -10 42, -40 36 C -46 30, -48 22, -40 14 Z" fill={PIEL_S} opacity={0.6} />
+    </g>
+  );
+}
+
+/** una manga de una pieza: del hombro al codo y del codo a la muñeca, con sombra, luz y el puño */
+function Manga({ d, puno }: { d: string; puno: [P, P] }) {
+  return (
+    <g>
+      <path d={d} stroke={JERSEY_S} strokeWidth={108} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <path d={d} stroke={JERSEY} strokeWidth={92} fill="none" strokeLinecap="round" strokeLinejoin="round" transform="translate(-5 -5)" />
+      
+      <path d={`M${puno[0][0]} ${puno[0][1]} L ${puno[1][0]} ${puno[1][1]}`} stroke={RIB} strokeWidth={108} strokeLinecap="round" />
+      <path d={`M${puno[0][0]} ${puno[0][1]} L ${puno[1][0]} ${puno[1][1]}`} stroke={C.azul} strokeWidth={4} strokeDasharray="3 9" strokeLinecap="round" opacity={0.6} />
+    </g>
+  );
+}
+
+const hacia = (a: P, b: P, t: number): P => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+
+export function PersonajePlano({ giro = 0, dolor = 1, pop = 0, respira = 0 }: { giro?: number; dolor?: number; pop?: number; respira?: number }) {
+  const cuello: P = [540, 1040];
+  const g = giro;
+  // dónde acaban las muñecas: van con la cabeza
+  const munI = girar([416, 758], g, [540, 990]);
+  const munD = girar([700, 1004], g, [540, 990]);
+  const codoI: P = [214, 936], codoD: P = [884, 1070];
+  const dI = `M326 1186 C 270 1100, 226 1010, ${codoI[0]} ${codoI[1]} C 226 880, 330 800, ${munI[0]} ${munI[1]}`;
+  const dD = `M754 1186 C 820 1150, 868 1110, ${codoD[0]} ${codoD[1]} C 870 1036, 770 1014, ${munD[0]} ${munD[1]}`;
+  const punoI: [P, P] = [hacia(munI, [330, 800], 0.24), munI];
+  const punoD: [P, P] = [hacia(munD, [770, 1014], 0.24), munD];
+  return (
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+      <defs>
+        <radialGradient id="rayosXP" cx="50%" cy="50%" r="60%">
+          <stop offset="0" stopColor="#0B2A7A" stopOpacity={0.92} />
+          <stop offset="1" stopColor="#061446" stopOpacity={0.92} />
+        </radialGradient>
+        <radialGradient id="ardorP">
+          <stop offset="0" stopColor={C.rojo} stopOpacity={0.8} />
+          <stop offset="1" stopColor={C.rojo} stopOpacity={0} />
+        </radialGradient>
+        <filter id="brilloP" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="8" result="b" />
+          <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+        </filter>
+        <filter id="suaveP"><feGaussianBlur stdDeviation="7" /></filter>
+        <filter id="sombraP" x="-30%" y="-30%" width="160%" height="160%">
+          <feDropShadow dx="0" dy="22" stdDeviation="26" floodColor="#000" floodOpacity="0.4" />
+        </filter>
+        <mask id="mascaraCuelloP">
+          <rect x={490} y={968} width={100} height={150} rx={40} fill="#fff" filter="url(#suaveP)" />
+        </mask>
+      </defs>
+
+      <g transform={`translate(0 ${135 + respira * 5})`}>
+        {/* el jersey */}
+        <g filter="url(#sombraP)">
+          <path d="M210 1920 C 205 1600, 222 1330, 282 1218 C 322 1158, 400 1124, 470 1108 L 610 1108 C 680 1124, 758 1158, 798 1218 C 858 1330, 875 1600, 870 1920 Z" fill={JERSEY} />
+          <path d="M716 1300 C 770 1420, 790 1600, 790 1920 L 870 1920 C 875 1600, 858 1330, 798 1218 Z" fill={JERSEY_S} opacity={0.7} />
+          <path d="M300 1200 C 340 1160, 400 1136, 460 1124" stroke={JERSEY_L} strokeWidth={10} fill="none" strokeLinecap="round" opacity={0.6} />
+        </g>
+        {/* cuello */}
+        <path d="M488 930 L 592 930 L 596 1112 L 484 1112 Z" fill={PIEL} />
+        <path d="M488 930 L 592 930 L 594 1000 C 560 1020, 520 1020, 486 1000 Z" fill={PIEL_S} />
+        {/* cuello del jersey (canalé) */}
+        <path d="M462 1104 C 500 1150, 580 1150, 618 1104" stroke={RIB} strokeWidth={30} fill="none" strokeLinecap="round" />
+        {/* rayos X del cuello */}
+        <g mask="url(#mascaraCuelloP)">
+          <rect x={470} y={960} width={140} height={180} fill="url(#rayosXP)" opacity={0.86} />
+          {[0, 1, 2, 3, 4, 5].map((i) => {
+            const y = 992 + i * 24, w = 50 - i, rojo = i === 2;
+            return (
+              <g key={i}>
+                <rect x={540 - w * 0.9} y={y - 4} width={w * 1.8} height={9} rx={4.5} fill={rojo ? "#F48A8A" : "#CFE4F7"} />
+                <rect x={540 - w / 2} y={y - 10} width={w} height={20} rx={8} fill={rojo ? "#FFD2D2" : "#FFFFFF"} />
+                {i < 5 && <rect x={540 - w / 2 + 4} y={y + 10} width={w - 8} height={5} rx={2.5} fill={rojo ? C.rojo : C.celeste} />}
+              </g>
+            );
+          })}
+        </g>
+        <ellipse cx={cuello[0]} cy={cuello[1]} rx={90} ry={50} fill="url(#ardorP)" opacity={dolor} style={{ mixBlendMode: "screen" }} />
+        <g filter="url(#brilloP)" opacity={dolor}>
+          <circle cx={cuello[0]} cy={cuello[1]} r={9} fill="none" stroke={C.blanco} strokeWidth={2.5} />
+          <circle cx={cuello[0] - 3} cy={cuello[1] - 3} r={3} fill={C.blanco} />
+        </g>
+
+        {/* mangas por detrás de la cabeza */}
+        <Manga d={dI} puno={punoI} />
+        <Manga d={dD} puno={punoD} />
+
+        {/* la cabeza */}
+        <g transform={`rotate(${g} 540 990)`}>
+          <ellipse cx={420} cy={846} rx={24} ry={34} fill={PIEL_S} />
+          <ellipse cx={660} cy={846} rx={24} ry={34} fill={PIEL_S} />
+          <path d="M540 688 C 626 688, 664 756, 662 840 C 660 920, 610 978, 540 978 C 470 978, 420 920, 418 840 C 416 756, 454 688, 540 688 Z" fill={PIEL} />
+          <path d="M662 840 C 660 920, 610 978, 540 978 C 590 950, 628 900, 636 830 Z" fill={PIEL_S} opacity={0.55} />
+          {/* pelo */}
+          <path d="M418 830 C 404 730, 450 660, 540 656 C 636 652, 680 722, 662 828 C 652 780, 632 752, 606 744 C 570 760, 500 762, 470 748 C 446 760, 428 790, 418 830 Z" fill={PELO} />
+          {/* cejas */}
+          <path d="M464 796 C 484 792, 506 798, 524 812" stroke={PELO} strokeWidth={11} fill="none" strokeLinecap="round" />
+          <path d="M616 796 C 596 792, 574 798, 556 812" stroke={PELO} strokeWidth={11} fill="none" strokeLinecap="round" />
+          {/* ojos cerrados con fuerza */}
+          <path d="M470 832 L 514 846 L 472 858" stroke="#2A1810" strokeWidth={8} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M610 832 L 566 846 L 608 858" stroke="#2A1810" strokeWidth={8} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+          {/* nariz */}
+          <path d="M540 856 C 552 880, 556 896, 540 902" stroke={PIEL_S} strokeWidth={9} fill="none" strokeLinecap="round" />
+          {/* boca apretada */}
+          <path d="M494 936 C 520 926, 560 926, 586 936 L 582 954 C 560 960, 520 960, 498 954 Z" fill="#7A2E22" />
+          <rect x={504} y={934} width={72} height={18} rx={6} fill="#FFFFFF" />
+          <line x1={504} y1={943} x2={576} y2={943} stroke="#C9B3AA" strokeWidth={2.5} />
+          {/* mejillas */}
+          <ellipse cx={474} cy={890} rx={26} ry={15} fill="#F28B82" opacity={0.45} />
+          <ellipse cx={606} cy={890} rx={26} ry={15} fill="#F28B82" opacity={0.45} />
+        </g>
+
+        {/* manos: una sobre el pelo y la otra en la mandíbula */}
+        <ManoPlana x={munI[0] + 62} y={munI[1] - 26} angulo={-24 + g} lado={1} escala={1.45} />
+        <ManoPlana x={munD[0] - 12} y={munD[1] - 66} angulo={-100 + g} lado={-1} escala={1.45} />
+
+        {pop > 0 && pop < 1 && (
+          <g style={{ mixBlendMode: "screen" }}>
+            <circle cx={cuello[0]} cy={cuello[1]} r={20 + pop * 150} fill="none" stroke={C.amarillo} strokeWidth={10 * (1 - pop)} opacity={1 - pop} />
+            <circle cx={cuello[0]} cy={cuello[1]} r={10 + pop * 90} fill="none" stroke={C.blanco} strokeWidth={6 * (1 - pop)} opacity={1 - pop} />
+            <circle cx={cuello[0]} cy={cuello[1]} r={50 * (1 - pop)} fill={C.blanco} opacity={(1 - pop) * 0.8} filter="url(#brilloP)" />
+          </g>
+        )}
+      </g>
+    </svg>
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------
 // movimiento
 
 const suave = Easing.bezier(0.45, 0, 0.2, 1);
@@ -669,7 +825,7 @@ export default function Video() {
       <Fondo tinte={verJunta > 0.5 ? C.marino : C.azul} />
       {verPersonaje > 0 && (
         <AbsoluteFill style={{ opacity: verPersonaje, transform: `translateX(${temblor}px) scale(${zoom})`, transformOrigin: "540px 1175px", filter: `blur(${(zoom - 1) * 1.2 * (1 - verPersonaje)}px)` }}>
-          <PersonajeReal giro={giro * 0.5} dolor={1} pop={pop} respira={respira} />
+          <PersonajePlano giro={giro * 0.5} dolor={1} pop={pop} respira={respira} />
         </AbsoluteFill>
       )}
       {verJunta > 0 && (
