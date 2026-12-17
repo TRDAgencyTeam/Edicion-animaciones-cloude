@@ -79,8 +79,13 @@ const PlanoApoyo: React.FC<{ a: ApoyoPlano }> = ({ a }) => {
     dentro = <Img src={staticFile(a.src)} style={{ position: "absolute", height: H, width: ancho, left: 0, transform: `translateX(${x}px)` }} />;
   } else {
     // vertical: llena la pantalla y se acerca despacio; apaisada: llena el alto y recorre de lado
-    const apaisada = /foto[456]\.jpg$/.test(a.src);
-    dentro = apaisada ? (
+    const apaisada = /foto[46]\.jpg$/.test(a.src);
+    // el hombre que habla (foto5): llena el alto, centrado en él, y se acerca despacio
+    const enfoque = a.src.endsWith("foto5.jpg");
+    const anchoF = (H / 1501) * 2000, cx = 0.67 * anchoF, cy = 0.42 * H;
+    dentro = enfoque ? (
+      <Img src={staticFile(a.src)} style={{ position: "absolute", height: H, width: anchoF, left: W / 2 - cx, transformOrigin: `${cx}px ${cy}px`, transform: `scale(${1.02 + 0.3 * Easing.inOut(Easing.sin)(p)})` }} />
+    ) : apaisada ? (
       <Img src={staticFile(a.src)} style={{ position: "absolute", height: H, left: "50%", transform: `translateX(calc(-50% + ${a.sentido * (220 - 440 * p)}px)) scale(1.04)` }} />
     ) : (
       <Img src={staticFile(a.src)} style={{ position: "absolute", width: W, height: H, objectFit: "cover", objectPosition: "50% 35%", transform: `scale(${a.sentido > 0 ? 1.04 + 0.07 * p : 1.11 - 0.07 * p})` }} />
@@ -107,10 +112,10 @@ const Degradado: React.FC = () => (
 );
 
 /** las dos franjas diagonales de la marca (naranja gruesa + fina), como en el manual */
-const Franjas: React.FC<{ x: number; color?: string; fina?: string; alto?: number; grosor?: number }> = ({ x, color = C.naranja, fina = C.naranja, alto = 2600, grosor = 34 }) => (
+const Franjas: React.FC<{ x: number; color?: string; fina?: string; alto?: number; grosor?: number; arriba?: number }> = ({ x, color = C.naranja, fina = C.naranja, alto = 2600, grosor = 34, arriba = -340 }) => (
   <>
-    <div style={{ position: "absolute", left: x, top: -340, width: grosor, height: alto, background: color, transform: "rotate(25deg)", transformOrigin: "50% 50%" }} />
-    <div style={{ position: "absolute", left: x + grosor + 26, top: -340, width: grosor * 0.45, height: alto, background: fina, transform: "rotate(25deg)", transformOrigin: "50% 50%" }} />
+    <div style={{ position: "absolute", left: x, top: arriba, width: grosor, height: alto, background: color, transform: "rotate(25deg)", transformOrigin: "50% 50%" }} />
+    <div style={{ position: "absolute", left: x + grosor + 26, top: arriba, width: grosor * 0.45, height: alto, background: fina, transform: "rotate(25deg)", transformOrigin: "50% 50%" }} />
   </>
 );
 
@@ -222,13 +227,22 @@ const Cierre: React.FC = () => {
     <AbsoluteFill style={{ overflow: "hidden" }}>
       <AbsoluteFill style={{ background: C.noche, clipPath: `polygon(0 0, ${fondo * 160}% 0, ${fondo * 160 - 60}% 100%, 0 100%)` }} />
       <div style={{ position: "absolute", inset: 0, transform: `translateY(${(1 - fr) * 1600}px)` }}>
-        <Franjas x={690} grosor={40} />
+        {/* naranja: en la esquina de abajo a la derecha, lejos del logo */}
+        <Franjas x={930} grosor={40} alto={1100} arriba={1230} />
       </div>
       <div style={{ position: "absolute", inset: 0, transform: `translateY(${(1 - fr) * -1600}px)` }}>
-        <Franjas x={170} grosor={22} color={C.morado} fina={C.morado} />
+        {/* morada: en la esquina de arriba a la izquierda */}
+        <Franjas x={110} grosor={22} color={C.morado} fina={C.morado} alto={1100} arriba={-420} />
       </div>
+      {/* el logo con el eslogan de la marca debajo, alineado a la derecha como en la marca */}
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
-        <Img src={staticFile("ascend_blanco.png")} style={{ width: 640, opacity: logo, transform: `scale(${0.85 + 0.15 * logo}) translateY(${(1 - logo) * 30}px)` }} />
+        <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", opacity: logo, transform: `scale(${0.85 + 0.15 * logo}) translateY(${(1 - logo) * 30}px)` }}>
+          <Img src={staticFile("ascend_blanco.png")} style={{ width: 500 }} />
+          <div style={{ fontFamily: UBUNTU, fontWeight: 500, fontSize: 40, color: "#fff", marginTop: 14, marginRight: 4, letterSpacing: 0.5,
+            opacity: interpolate(f, [a + 18, a + 30], [0, 1], clamp), transform: `translateY(${interpolate(f, [a + 18, a + 30], [10, 0], { ...clamp, easing: suave })}px)` }}>
+            Dream it, we BIM it
+          </div>
+        </div>
       </AbsoluteFill>
     </AbsoluteFill>
   );

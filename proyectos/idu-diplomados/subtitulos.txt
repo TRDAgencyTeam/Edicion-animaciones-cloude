@@ -55,9 +55,9 @@ Cómo va el
 y la centralización
 de la información
 en el *CDE*.
-Que no importa:
-no son arquitectos
-y no son ingenieros.
+Que no importa
+si no son arquitectos,
+si no son ingenieros.
 Nosotros, como entidad,
 vamos a manejar
 todos nuestros
@@ -68,16 +68,15 @@ Entonces, es
 importante que
 esas habilidades ya
 adquiridas a través
-de estos *diplomados*,
-pues, se empiecen
-a aplicar
+de estos *diplomados*
+se empiecen a aplicar
 en la gestión
-de información dentro
-de esos
+de información
+dentro de esos
 *centros* *comunes* *de* *datos*.
 También, habilidades que,
-a través del
-otro curso,
+a través
+del otro curso,
 que fue el de
 *Inteligencia* *Artificial*,
 obviamente conectado con

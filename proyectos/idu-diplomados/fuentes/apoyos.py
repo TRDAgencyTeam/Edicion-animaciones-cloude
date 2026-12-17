@@ -11,10 +11,13 @@ fin_m = lambda m: inicio_m.get(m + 1, DUR)
 PLANOS = {
     1: [("v", "apoyo2.mp4", 3.2)],
     2: [("v", "somos.mp4", 6.5), ("f", "foto4.jpg", 4.5)],
-    3: [("v", "apoyo3.mp4", 6.5), ("f", "foto5.jpg", 4.5), ("f", "foto6.jpg", 4.5)],
+    3: [("v", "apoyo3.mp4", 6.5), ("f", "foto5.jpg", 7.5), ("f", "foto6.jpg", 4.5), ("f", "foto10.jpg", 4)],
     4: [("v", "beneficios.mp4", 6.5), ("f", "foto11.jpg", 4)],
-    5: [("f", "foto3.jpg", 5.5), ("f", "foto2.jpg", 4), ("f", "foto7.jpg", 4), ("f", "foto8.jpg", 4), ("f", "foto9.jpg", 4), ("f", "foto10.jpg", 4)],
+    5: [("f", "foto3.jpg", 5.5), ("f", "foto2.jpg", 4), ("f", "foto7.jpg", 4), ("f", "foto8.jpg", 4), ("f", "foto9.jpg", 4)],
 }
+# ventanas fijadas a mano: la foto del hombre hablando, donde la vio el cliente (≈1:30), alargada para tapar los cortes
+# seguidos de después («…gestionar eficientemente todos nuestros procesos»)
+FIJAS = {"foto5.jpg": (90.20, 97.17)}
 DURA_CLIP = {"apoyo2.mp4": 2.43, "apoyo3.mp4": 9.7, "beneficios.mp4": 11.8, "somos.mp4": 82.0}
 ventanas = []
 for m, planos in PLANOS.items():
@@ -30,6 +33,8 @@ for m, planos in PLANOS.items():
         return all(b <= x or a >= y for x, y in caras) and b <= fin_m(m) - 0.3
     elegidas = []
     for tipo, src, largo in sorted(planos, key=lambda p: -p[2]):  # los más largos primero
+        if src in FIJAS:
+            elegidas.append(FIJAS[src]); continue
         mejor = None
         for s, a in [(s, s - d) for s in saltos for d in (ANTES, 0.35, 0.15)]:
             minimo = 4.5 if src == "foto3.jpg" else 2.4

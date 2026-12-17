@@ -24,7 +24,12 @@ TRAMOS = [
 ARREGLOS = {"asen": "Ascend", "ascend": "Ascend", "ascent": "Ascend", "ce": "CDE", "compiar": "confiar"}
 MULETILLAS = {"bueno", "pues", "eh", "em", "mmm", "ya"}
 # frases sobrantes (repeticiones), por fuente y tiempo de inicio de su primera palabra
-QUITAR = [("V3", 27.09, 28.47, "o les sirve mucho"), ("V3", 48.54, 48.81, "pues ya"), ("V3", 45.69, 46.47, "con estos (se repite)"), ("A", 0.25, 0.72, "hola (repetido)")]  # tiempos de Vosk
+QUITAR = [("V3", 27.09, 28.47, "o les sirve mucho"), ("V3", 48.54, 48.81, "pues ya"), ("V3", 45.69, 46.47, "con estos (se repite)"), ("A", 0.25, 0.72, "hola (repetido)"),
+          # ronda 4: muletillas y tartamudeos que quedaban (los «eh» sin palabra los encontró la energía de la voz)
+          ("V3", 25.55, 26.10, "eh"), ("V3", 37.72, 38.08, "e"), ("V3", 40.93, 41.42, "eh"), ("V3", 76.90, 77.40, "eh"),
+          ("V3", 85.20, 85.60, "eh"), ("V3", 86.74, 87.20, "a (al distrito)"), ("V4", 5.42, 5.82, "eh"), ("V4", 37.51, 37.91, "pues ya"),
+          ("V4", 44.84, 45.43, "del, del"), ("V1", 1.55, 2.22, "eh"), ("V1", 7.10, 7.36, "eh"), ("V1", 24.44, 24.70, "de (de los cursos)"),
+          ("V2", 5.47, 5.92, "eh"), ("V2", 21.50, 22.62, "y")]  # tiempos de Vosk
 HUECO = 0.0    # (sin uso: el silencio entre trozos es MARGEN×2) que se deja entre palabras dentro de un trozo
 PEGA = 0.22    # dos palabras con menos hueco que esto van en el mismo trozo
 MARGEN = 0.07  # aire antes y después de cada trozo
@@ -65,6 +70,13 @@ def palabras(f):
         if j not in usado and normal(x["text"]) in MULETILLAS:
             w.append({"text": x["text"], "start": x["start"], "end": x["end"], "vosk": True, "solo_vosk": True})
     w.sort(key=lambda x: x["start"])
+    # tartamudeo quitado («del, del, del otro»): si la palabra quedó pegada a una repetición que se quita, pasa a la que queda
+    for qf, q0, q1, _ in QUITAR:
+        if qf != f: continue
+        for x in w:
+            if q0 - 0.05 <= (x["start"] + x["end"]) / 2 <= q1 + 0.05:
+                sig = next((y for y in v if normal(y["text"]) == normal(x["text"]) and q1 - 0.05 <= y["start"] <= q1 + 0.8), None)
+                if sig: x["start"], x["end"], x["vosk"] = sig["start"], sig["end"], True
     if f == "V3":  # «BIM manager»: la transcripción se comió «BIM»
         i = next(k for k, x in enumerate(w) if normal(x["text"]) == "manager")
         w.insert(i, {"text": "BIM", "start": 3.30, "end": 3.52})
@@ -217,6 +229,17 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", base_cruda, "-an", "-c:v", "copy", os.path.join(MED, "base.mp4")], check=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", base_cruda, "-vn", "-af", "loudnorm=I=-16:TP=-1.5:LRA=9", "-ar", "48000", "-ac", "2", "-c:a", "libmp3lame", "-b:a", "256k", os.path.join(MED, "voz.mp3")], check=True)
 
+# «que no importa si no son arquitectos, si no son ingenieros»: así lo dice; la transcripción oyó «no son… y no son»
+for i in range(len(pal_out) - 7):
+    if [normal(x["texto"]) for x in pal_out[i:i + 7]] == ["importa", "no", "son", "arquitectos", "y", "no", "son"]:
+        no = pal_out[i + 1]; mid = round((no["inicio"] + no["fin"]) / 2, 3)
+        pal_out[i + 1:i + 2] = [{"texto": "si", "inicio": no["inicio"], "fin": mid}, {"texto": "no", "inicio": mid, "fin": no["fin"]}]
+        pal_out[i + 5]["texto"] = "si"
+        break
+# «estos diplomados pues ya se empiecen»: se quita «pues ya» y la palabra que queda en el audio es «se»
+for i in range(len(pal_out) - 2):
+    if [normal(x["texto"]) for x in pal_out[i:i + 3]] == ["diplomados", "pues", "empiecen"]:
+        pal_out[i + 1]["texto"] = "se"
 json.dump({"duracion": round(t, 3), "palabras": pal_out}, open(os.path.join(PROY, "palabras.json"), "w"), ensure_ascii=False, indent=0)
 json.dump(cortes, open(os.path.join(PROY, "cortes.json"), "w"), indent=0)
 orig = sum(b - a for _, a, b, _ in TRAMOS)

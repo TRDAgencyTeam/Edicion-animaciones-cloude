@@ -33,346 +33,376 @@
 "t": 20.5,
 "fuente": "V3",
 "momento": 2,
-"desde": 25.49
+"desde": 26.11
 },
 {
-"t": 22.1667,
+"t": 21.5333,
 "fuente": "V3",
 "momento": 2,
 "desde": 28.86
 },
 {
-"t": 26.4333,
+"t": 25.8,
 "fuente": "V3",
 "momento": 2,
 "desde": 33.46
 },
 {
-"t": 30.2,
+"t": 29.5667,
 "fuente": "V3",
 "momento": 2,
-"desde": 37.73
+"desde": 38.08
 },
 {
-"t": 31.3333,
+"t": 30.3333,
 "fuente": "V3",
 "momento": 2,
 "desde": 39.79
 },
 {
-"t": 32.2,
+"t": 31.2,
 "fuente": "V3",
 "momento": 2,
-"desde": 40.88
+"desde": 41.43
 },
 {
-"t": 33.6333,
+"t": 32.0667,
 "fuente": "V3",
 "momento": 2,
 "desde": 42.46
 },
 {
-"t": 34.5667,
+"t": 33.0,
 "fuente": "V3",
 "momento": 2,
 "desde": 43.48
 },
 {
-"t": 35.7,
+"t": 34.1333,
 "fuente": "V3",
 "momento": 2,
 "desde": 45.1
 },
 {
-"t": 35.9333,
+"t": 34.3667,
 "fuente": "V3",
 "momento": 2,
 "desde": 46.47
 },
 {
-"t": 38.0667,
+"t": 36.5,
 "fuente": "V3",
 "momento": 2,
 "desde": 48.75
 },
 {
-"t": 39.6667,
+"t": 38.1,
 "fuente": "V3",
 "momento": 2,
 "desde": 51.59
 },
 {
-"t": 40.8667,
+"t": 39.3,
 "fuente": "V3",
 "momento": 2,
 "desde": 53.11
 },
 {
-"t": 42.9333,
+"t": 41.3667,
 "fuente": "V4",
 "momento": 3,
 "desde": 0.93
 },
 {
-"t": 46.8,
+"t": 45.2333,
 "fuente": "V4",
 "momento": 3,
-"desde": 5.38
+"desde": 5.84
 },
 {
-"t": 48.1333,
+"t": 46.1,
 "fuente": "V4",
 "momento": 3,
 "desde": 7.48
 },
 {
-"t": 50.3,
+"t": 48.2667,
 "fuente": "V4",
 "momento": 3,
 "desde": 10.19
 },
 {
-"t": 52.4333,
+"t": 50.4,
 "fuente": "V4",
 "momento": 3,
 "desde": 12.66
 },
 {
-"t": 54.6667,
+"t": 52.6333,
 "fuente": "V4",
 "momento": 3,
 "desde": 15.42
 },
 {
-"t": 55.9667,
+"t": 53.9333,
 "fuente": "V4",
 "momento": 3,
 "desde": 18.24
 },
 {
-"t": 60.2,
+"t": 58.1667,
 "fuente": "V4",
 "momento": 3,
 "desde": 22.98
 },
 {
-"t": 62.3333,
+"t": 60.3,
 "fuente": "V4",
 "momento": 3,
 "desde": 25.55
 },
 {
-"t": 69.1667,
+"t": 67.1333,
 "fuente": "V4",
 "momento": 3,
 "desde": 32.47
 },
 {
-"t": 70.3,
+"t": 68.2667,
 "fuente": "V4",
 "momento": 3,
 "desde": 33.71
 },
 {
-"t": 73.8,
+"t": 71.7667,
 "fuente": "V4",
 "momento": 3,
-"desde": 37.53
+"desde": 37.92
 },
 {
-"t": 78.2667,
+"t": 75.8667,
 "fuente": "V4",
 "momento": 3,
 "desde": 42.48
 },
 {
-"t": 79.9333,
+"t": 77.5333,
 "fuente": "V4",
 "momento": 3,
 "desde": 44.46
 },
 {
-"t": 84.9333,
+"t": 77.9333,
+"fuente": "V4",
+"momento": 3,
+"desde": 45.37
+},
+{
+"t": 82.0333,
 "fuente": "V4",
 "momento": 3,
 "desde": 49.96
 },
 {
-"t": 90.3,
+"t": 87.4,
 "fuente": "V4",
 "momento": 3,
 "desde": 56.98
 },
 {
-"t": 93.1333,
+"t": 90.2333,
 "fuente": "V4",
 "momento": 3,
 "desde": 60.43
 },
 {
-"t": 93.7,
+"t": 90.8,
 "fuente": "V4",
 "momento": 3,
 "desde": 61.61
 },
 {
-"t": 96.5667,
+"t": 93.6667,
 "fuente": "V4",
 "momento": 3,
 "desde": 64.87
 },
 {
-"t": 100.0667,
+"t": 97.1667,
 "fuente": "V4",
 "momento": 3,
 "desde": 68.98
 },
 {
-"t": 101.9,
+"t": 99.0,
 "fuente": "V1",
 "momento": 4,
 "desde": 0.35
 },
 {
-"t": 107.8333,
+"t": 100.2333,
 "fuente": "V1",
 "momento": 4,
-"desde": 7.08
+"desde": 2.24
 },
 {
-"t": 110.7667,
+"t": 104.3,
+"fuente": "V1",
+"momento": 4,
+"desde": 7.38
+},
+{
+"t": 106.9333,
 "fuente": "V1",
 "momento": 4,
 "desde": 10.47
 },
 {
-"t": 115.4,
+"t": 111.5667,
 "fuente": "V1",
 "momento": 4,
 "desde": 15.52
 },
 {
-"t": 117.7333,
+"t": 113.9,
 "fuente": "V1",
 "momento": 4,
 "desde": 18.29
 },
 {
-"t": 119.2667,
+"t": 115.4333,
 "fuente": "V1",
 "momento": 4,
 "desde": 20.29
 },
 {
-"t": 123.6333,
+"t": 119.6333,
 "fuente": "V1",
 "momento": 4,
 "desde": 25.27
 },
 {
-"t": 125.3,
+"t": 121.3,
 "fuente": "V2",
 "momento": 5,
 "desde": 0.84
 },
 {
-"t": 128.1667,
+"t": 124.1667,
 "fuente": "V2",
 "momento": 5,
 "desde": 4.43
 },
 {
-"t": 131.3667,
+"t": 125.2,
+"fuente": "V2",
+"momento": 5,
+"desde": 5.86
+},
+{
+"t": 126.9667,
 "fuente": "V2",
 "momento": 5,
 "desde": 8.47
 },
 {
-"t": 133.5,
+"t": 129.1,
 "fuente": "V2",
 "momento": 5,
 "desde": 10.82
 },
 {
-"t": 138.2667,
+"t": 133.8667,
 "fuente": "V2",
 "momento": 5,
 "desde": 16.14
 },
 {
-"t": 139.1667,
+"t": 134.7667,
 "fuente": "V2",
 "momento": 5,
 "desde": 17.66
 },
 {
-"t": 143.0667,
+"t": 138.6667,
 "fuente": "V2",
 "momento": 5,
-"desde": 22.03
+"desde": 22.64
 },
 {
-"t": 146.8,
+"t": 141.8,
 "fuente": "V3",
 "momento": 5,
 "desde": 73.33
 },
 {
-"t": 147.1333,
+"t": 142.1333,
 "fuente": "V3",
 "momento": 5,
 "desde": 73.74
 },
 {
-"t": 151.6,
+"t": 145.3,
+"fuente": "V3",
+"momento": 5,
+"desde": 77.42
+},
+{
+"t": 146.1,
 "fuente": "V3",
 "momento": 5,
 "desde": 78.31
 },
 {
-"t": 152.8667,
+"t": 147.3667,
 "fuente": "V3",
 "momento": 5,
 "desde": 79.95
 },
 {
-"t": 154.5,
+"t": 149.0,
 "fuente": "V3",
 "momento": 5,
 "desde": 82.15
 },
 {
-"t": 155.3,
+"t": 149.8,
 "fuente": "V3",
 "momento": 5,
 "desde": 83.11
 },
 {
-"t": 155.8333,
+"t": 150.3333,
 "fuente": "V3",
 "momento": 5,
 "desde": 83.74
 },
 {
-"t": 158.6,
+"t": 151.8,
 "fuente": "V3",
 "momento": 5,
-"desde": 86.67
+"desde": 85.62
 },
 {
-"t": 159.9333,
+"t": 152.6667,
+"fuente": "V3",
+"momento": 5,
+"desde": 87.22
+},
+{
+"t": 153.4667,
 "fuente": "V3",
 "momento": 5,
 "desde": 88.47
 },
 {
-"t": 160.2667,
+"t": 153.8,
 "fuente": "V3",
 "momento": 5,
 "desde": 88.96
 },
 {
-"t": 164.1,
+"t": 157.6333,
 "fuente": "V3",
 "momento": 5,
 "desde": 93.12

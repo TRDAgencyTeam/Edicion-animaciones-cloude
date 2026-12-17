@@ -39,7 +39,7 @@ for f in frases:
     if j and len(j[-1]) == 1 and not re.search(r"[.?!]$", txt[j[-1][-1]]): j[-1] = j[-1] + f
     else: j.append(f)
 frases = j
-CORTAS = {"de", "la", "el", "y", "en", "a", "que", "los", "las", "con", "del", "al", "por", "su", "se", "un", "una", "o", "es", "lo", "como", "para", "sus", "nuestro", "nuestros", "esa", "ese", "esos", "esas", "estos", "todo", "todos", "muy", "mas"}
+CORTAS = {"de", "la", "el", "y", "en", "a", "que", "los", "las", "con", "del", "al", "por", "su", "se", "un", "una", "o", "es", "lo", "como", "para", "sus", "nuestro", "nuestros", "esa", "ese", "esos", "esas", "estos", "todo", "todos", "muy", "mas", "si"}
 def coste(b):
     if concepto[b[0]] and concepto[b[0]][0] < b[0]: return 1e6  # parte un concepto
     if concepto[b[-1]] and concepto[b[-1]][1] > b[-1] + 1: return 1e6

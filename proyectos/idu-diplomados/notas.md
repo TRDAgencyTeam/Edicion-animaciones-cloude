@@ -50,3 +50,15 @@
 - Conceptos enteros resaltados y sin partir: Inteligencia Artificial, metodología BIM, transformación digital, flujo
   de trabajo, centro común de datos…
 - Foto de grupo: llena la pantalla y se recorre de lado a lado.
+
+## Ronda 4
+- Más muletillas fuera (QUITAR en montar.py): los «eh» sin palabra se encontraron buscando voz con energía que Vosk no
+  reconoce sobre medios/voz.mp3; tartamudeos «del, del, del», «de de», «a al»; «pues ya». Si una palabra de Whisper
+  cae en un tartamudeo quitado, pasa a la repetición que queda. 160,5 s de voz.
+- «Que no importa si no son arquitectos, si no son ingenieros» (así lo dice; arreglado en montar.py y puntuado.txt).
+- foto5 fijada a ≈1:30 (donde la vio el cliente) y alargada hasta el corte siguiente; se acerca al hombre que habla en
+  vez de recorrerse. foto10 pasa al momento 3 para que todo apoyo salga una vez.
+- Cierre: misma transición; franjas morada arriba a la izquierda y naranja abajo a la derecha, lejos del logo; logo
+  más pequeño (500 px) con el eslogan «Dream it, we BIM it» debajo, en Ubuntu (el manual no trae el archivo del logo
+  con eslogan: se compuso como en el stand del manual).
+- Exportes: el render sale yuvj420p (rango completo) y algunos móviles no lo abren: reexportar a yuv420p.
