@@ -689,7 +689,7 @@ function Articulacion({ hueco = 0, burbuja = 0, popB = 0, presion = 1, aguja = 1
   const cy = 1010;
   const ondas = Math.sin(f / 9) * 6;
   return (
-    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0, overflow: "visible" }}>
       <defs>
         <linearGradient id="carilla" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#FFFFFF" />
@@ -732,26 +732,26 @@ function Articulacion({ hueco = 0, burbuja = 0, popB = 0, presion = 1, aguja = 1
           <stop offset="0" stopColor="#fff" stopOpacity="0" />
           <stop offset="0.55" stopColor="#fff" stopOpacity="1" />
         </linearGradient>
-        <mask id="mArriba"><rect x={0} y={cy - g - 300} width={1080} height={300} fill="url(#fundeArriba)" /></mask>
-        <mask id="mAbajo"><rect x={0} y={cy + g} width={1080} height={300} fill="url(#fundeAbajo)" /></mask>
+        <mask id="mArriba"><rect x={-500} y={cy - g - 300} width={2080} height={300} fill="url(#fundeArriba)" /></mask>
+        <mask id="mAbajo"><rect x={-500} y={cy + g} width={2080} height={300} fill="url(#fundeAbajo)" /></mask>
       </defs>
       {/* cápsula */}
       {/* líquido */}
-      <path d={`M40 ${cy - g - 70} C 180 ${cy - g + 4}, 900 ${cy - g + 4}, 1040 ${cy - g - 70} L 1040 ${cy + g + 70} C 900 ${cy + g - 4}, 180 ${cy + g - 4}, 40 ${cy + g + 70} Z`} fill="url(#liquido)" />
-      <path d={`M150 ${cy + ondas} C 350 ${cy - 14 - ondas}, 730 ${cy + 14 + ondas}, 930 ${cy - ondas}`} stroke={C.blanco} strokeWidth={2} opacity={0.25} fill="none" />
+      <path d={`M-420 ${cy - g - 70} C -20 ${cy - g + 4}, 1100 ${cy - g + 4}, 1500 ${cy - g - 70} L 1500 ${cy + g + 70} C 1100 ${cy + g - 4}, -20 ${cy + g - 4}, -420 ${cy + g + 70} Z`} fill="url(#liquido)" />
+      <path d={`M-300 ${cy + ondas} C 250 ${cy - 14 - ondas}, 830 ${cy + 14 + ondas}, 1380 ${cy - ondas}`} stroke={C.blanco} strokeWidth={2} opacity={0.25} fill="none" />
       {/* carillas: dos extremos de hueso, redondeados, que se funden con el fondo */}
       <g mask="url(#mArriba)">
-        <path d={`M40 ${cy - g - 300} L 1040 ${cy - g - 300} L 1040 ${cy - g - 70} C 900 ${cy - g + 4}, 180 ${cy - g + 4}, 40 ${cy - g - 70} Z`} fill="url(#carilla)" />
-        <path d={`M40 ${cy - g - 300} L 1040 ${cy - g - 300} L 1040 ${cy - g - 70} C 900 ${cy - g + 4}, 180 ${cy - g + 4}, 40 ${cy - g - 70} Z`} fill="url(#trabecula)" />
-        <path d={`M40 ${cy - g - 300} L 1040 ${cy - g - 300} L 1040 ${cy - g - 70} C 900 ${cy - g + 4}, 180 ${cy - g + 4}, 40 ${cy - g - 70} Z`} fill="url(#volArriba)" />
+        <path d={`M-420 ${cy - g - 300} L 1500 ${cy - g - 300} L 1500 ${cy - g - 70} C 1100 ${cy - g + 4}, -20 ${cy - g + 4}, -420 ${cy - g - 70} Z`} fill="url(#carilla)" />
+        <path d={`M-420 ${cy - g - 300} L 1500 ${cy - g - 300} L 1500 ${cy - g - 70} C 1100 ${cy - g + 4}, -20 ${cy - g + 4}, -420 ${cy - g - 70} Z`} fill="url(#trabecula)" />
+        <path d={`M-420 ${cy - g - 300} L 1500 ${cy - g - 300} L 1500 ${cy - g - 70} C 1100 ${cy - g + 4}, -20 ${cy - g + 4}, -420 ${cy - g - 70} Z`} fill="url(#volArriba)" />
       </g>
       <g mask="url(#mAbajo)">
-        <path d={`M40 ${cy + g + 300} L 1040 ${cy + g + 300} L 1040 ${cy + g + 70} C 900 ${cy + g - 4}, 180 ${cy + g - 4}, 40 ${cy + g + 70} Z`} fill="url(#carilla2)" />
-        <path d={`M40 ${cy + g + 300} L 1040 ${cy + g + 300} L 1040 ${cy + g + 70} C 900 ${cy + g - 4}, 180 ${cy + g - 4}, 40 ${cy + g + 70} Z`} fill="url(#trabecula)" />
+        <path d={`M-420 ${cy + g + 300} L 1500 ${cy + g + 300} L 1500 ${cy + g + 70} C 1100 ${cy + g - 4}, -20 ${cy + g - 4}, -420 ${cy + g + 70} Z`} fill="url(#carilla2)" />
+        <path d={`M-420 ${cy + g + 300} L 1500 ${cy + g + 300} L 1500 ${cy + g + 70} C 1100 ${cy + g - 4}, -20 ${cy + g - 4}, -420 ${cy + g + 70} Z`} fill="url(#trabecula)" />
       </g>
       {/* cartílago */}
-      <path d={`M40 ${cy - g - 70} C 180 ${cy - g + 4}, 900 ${cy - g + 4}, 1040 ${cy - g - 70}`} stroke={C.celeste} strokeWidth={14} fill="none" opacity={0.9} filter="url(#brilloA)" />
-      <path d={`M40 ${cy + g + 70} C 180 ${cy + g - 4}, 900 ${cy + g - 4}, 1040 ${cy + g + 70}`} stroke={C.celeste} strokeWidth={14} fill="none" opacity={0.9} filter="url(#brilloA)" />
+      <path d={`M-420 ${cy - g - 70} C -20 ${cy - g + 4}, 1100 ${cy - g + 4}, 1500 ${cy - g - 70}`} stroke={C.celeste} strokeWidth={14} fill="none" opacity={0.9} filter="url(#brilloA)" />
+      <path d={`M-420 ${cy + g + 70} C -20 ${cy + g - 4}, 1100 ${cy + g - 4}, 1500 ${cy + g + 70}`} stroke={C.celeste} strokeWidth={14} fill="none" opacity={0.9} filter="url(#brilloA)" />
       {/* burbuja */}
       {burbuja > 0.01 && (
         <g filter="url(#brilloA)">
