@@ -1,13 +1,7 @@
 {
-  "titulo": "AndreaHidalgo_Tradition_Guion 1: Andrea a cámara, casas en Port St. Lucie frente a precios de Miami",
-  "voz": {
-    "id": "851ejYcv2BoNPjrkw93G",
-    "nombre": "Tony (ElevenLabs, voz de España, expresiva y rápida)",
-    "modelo": "eleven_v4",
-    "estabilidad": 0.35,
-    "similitud": 0.7,
-    "estilo": 0,
-    "velocidad": 1,
-    "pausa": 0.2
-  }
+  "titulo": "AndreaHidalgo_Tradition_Guion 1",
+  "fps": 30,
+  "subtitulo": false,
+  "duracion": 81.16,
+  "adelanto": 0.05
 }

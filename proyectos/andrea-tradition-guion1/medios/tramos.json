@@ -1,0 +1,55 @@
+{
+ "duracion": 81.16,
+ "tramos": [
+  {
+   "escena": "E1",
+   "fuente": "cam",
+   "desde": 0.0,
+   "dur": 14.59,
+   "en": 0
+  },
+  {
+   "escena": "E2a",
+   "fuente": "e2",
+   "desde": 14.59,
+   "dur": 10.81,
+   "en": 1.04
+  },
+  {
+   "escena": "E2cta",
+   "fuente": "cam",
+   "desde": 25.4,
+   "dur": 8.79,
+   "en": 16.02
+  },
+  {
+   "escena": "E3",
+   "fuente": "cam",
+   "desde": 34.19,
+   "dur": 13.05,
+   "en": 25.92
+  },
+  {
+   "escena": "E4",
+   "fuente": "cam",
+   "desde": 47.24,
+   "dur": 21.67,
+   "en": 40.6
+  },
+  {
+   "escena": "E5",
+   "fuente": "cam",
+   "desde": 68.91,
+   "dur": 12.25,
+   "en": 63.44
+  }
+ ],
+ "escenas": {
+  "E1": null,
+  "E2a": null,
+  "E2cta": null,
+  "E3": null,
+  "E4": null,
+  "E5": null
+ }
+}

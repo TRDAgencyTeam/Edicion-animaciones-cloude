@@ -28,3 +28,14 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 
 ## Dudas
 - «el HE» en el audio = HOA → subtítulo «HOA».
+
+## Stock (Freepik vía Magnific, licencia free: pide atribución «Imagen de Freepik»; 80 créditos, aprobado por la editora)
+- stock/miami-brickell.jpg: «Cityscape with a bridge and skylines in Brickell Key Park Miami USA»
+- stock/hospital.jpg: «Hospital building» (genérico; encima va el título Hospital Cleveland Clinic)
+- Casa nueva: se usan las tomas de interior de la casa modelo (no hay stock parecido a Port St. Lucie).
+- Openverse y Wikimedia devolvían 429 desde aquí.
+
+## Montaje v0 (primeros 25 s, para aprobar)
+- Montaje armado con /tmp script (montaje.py): tramos.json + voz.mp3 + palabras.json; 81.2 s en total.
+- Letras Poppins locales (medios/letra): el navegador del render no llega a Google Fonts.
+- Pendiente: el subtítulo blanco no se lee sobre el mapa crema → darle borde oscuro o tinta oscura en el mapa.

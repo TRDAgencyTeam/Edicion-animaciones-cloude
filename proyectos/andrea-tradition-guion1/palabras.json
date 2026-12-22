@@ -1,0 +1,1035 @@
+{
+ "duracion": 81.16,
+ "palabras": [
+  {
+   "texto": "Llevas",
+   "inicio": 0.0,
+   "fin": 0.9
+  },
+  {
+   "texto": "meses",
+   "inicio": 0.9,
+   "fin": 1.2
+  },
+  {
+   "texto": "buscando",
+   "inicio": 1.2,
+   "fin": 1.66
+  },
+  {
+   "texto": "casa",
+   "inicio": 1.66,
+   "fin": 2.0
+  },
+  {
+   "texto": "en",
+   "inicio": 2.0,
+   "fin": 2.32
+  },
+  {
+   "texto": "el",
+   "inicio": 2.32,
+   "fin": 2.46
+  },
+  {
+   "texto": "sur",
+   "inicio": 2.46,
+   "fin": 2.62
+  },
+  {
+   "texto": "de",
+   "inicio": 2.62,
+   "fin": 2.78
+  },
+  {
+   "texto": "la",
+   "inicio": 2.78,
+   "fin": 2.96
+  },
+  {
+   "texto": "Florida",
+   "inicio": 2.96,
+   "fin": 3.2
+  },
+  {
+   "texto": "y",
+   "inicio": 3.2,
+   "fin": 3.66
+  },
+  {
+   "texto": "ninguna",
+   "inicio": 3.66,
+   "fin": 4.14
+  },
+  {
+   "texto": "cumple",
+   "inicio": 4.14,
+   "fin": 4.56
+  },
+  {
+   "texto": "con",
+   "inicio": 4.56,
+   "fin": 4.74
+  },
+  {
+   "texto": "lo",
+   "inicio": 4.74,
+   "fin": 4.9
+  },
+  {
+   "texto": "que",
+   "inicio": 4.9,
+   "fin": 5.1
+  },
+  {
+   "texto": "necesitas",
+   "inicio": 5.1,
+   "fin": 5.68
+  },
+  {
+   "texto": "sin",
+   "inicio": 5.68,
+   "fin": 5.98
+  },
+  {
+   "texto": "salir",
+   "inicio": 5.98,
+   "fin": 6.24
+  },
+  {
+   "texto": "de",
+   "inicio": 6.24,
+   "fin": 6.38
+  },
+  {
+   "texto": "tu",
+   "inicio": 6.38,
+   "fin": 6.54
+  },
+  {
+   "texto": "presupuesto.",
+   "inicio": 6.54,
+   "fin": 7.34
+  },
+  {
+   "texto": "Quizás",
+   "inicio": 7.92,
+   "fin": 8.52
+  },
+  {
+   "texto": "no",
+   "inicio": 8.52,
+   "fin": 8.76
+  },
+  {
+   "texto": "necesitas",
+   "inicio": 8.76,
+   "fin": 9.22
+  },
+  {
+   "texto": "cambiar",
+   "inicio": 9.22,
+   "fin": 9.58
+  },
+  {
+   "texto": "lo",
+   "inicio": 9.58,
+   "fin": 9.8
+  },
+  {
+   "texto": "que",
+   "inicio": 9.8,
+   "fin": 9.9
+  },
+  {
+   "texto": "estás",
+   "inicio": 9.9,
+   "fin": 10.04
+  },
+  {
+   "texto": "buscando,",
+   "inicio": 10.04,
+   "fin": 10.62
+  },
+  {
+   "texto": "sino",
+   "inicio": 11.2,
+   "fin": 11.52
+  },
+  {
+   "texto": "ampliar",
+   "inicio": 11.52,
+   "fin": 12.22
+  },
+  {
+   "texto": "la",
+   "inicio": 12.22,
+   "fin": 12.38
+  },
+  {
+   "texto": "zona",
+   "inicio": 12.38,
+   "fin": 12.78
+  },
+  {
+   "texto": "donde",
+   "inicio": 12.78,
+   "fin": 13.34
+  },
+  {
+   "texto": "la",
+   "inicio": 13.34,
+   "fin": 13.62
+  },
+  {
+   "texto": "estás",
+   "inicio": 13.62,
+   "fin": 13.74
+  },
+  {
+   "texto": "buscando.",
+   "inicio": 13.74,
+   "fin": 14.34
+  },
+  {
+   "texto": "Por",
+   "inicio": 14.71,
+   "fin": 15.25
+  },
+  {
+   "texto": "lo",
+   "inicio": 15.25,
+   "fin": 15.41
+  },
+  {
+   "texto": "que",
+   "inicio": 15.41,
+   "fin": 15.55
+  },
+  {
+   "texto": "cuesta",
+   "inicio": 15.55,
+   "fin": 15.79
+  },
+  {
+   "texto": "un",
+   "inicio": 15.79,
+   "fin": 15.99
+  },
+  {
+   "texto": "condo",
+   "inicio": 15.99,
+   "fin": 16.35
+  },
+  {
+   "texto": "típico",
+   "inicio": 16.35,
+   "fin": 16.87
+  },
+  {
+   "texto": "en",
+   "inicio": 16.87,
+   "fin": 17.07
+  },
+  {
+   "texto": "Miami-Dade,",
+   "inicio": 17.07,
+   "fin": 17.71
+  },
+  {
+   "texto": "en",
+   "inicio": 17.95,
+   "fin": 18.11
+  },
+  {
+   "texto": "Port",
+   "inicio": 18.11,
+   "fin": 18.31
+  },
+  {
+   "texto": "St.",
+   "inicio": 18.31,
+   "fin": 18.51
+  },
+  {
+   "texto": "Lucie",
+   "inicio": 18.51,
+   "fin": 18.77
+  },
+  {
+   "texto": "puedes",
+   "inicio": 18.77,
+   "fin": 19.13
+  },
+  {
+   "texto": "encontrar",
+   "inicio": 19.13,
+   "fin": 19.69
+  },
+  {
+   "texto": "una",
+   "inicio": 19.69,
+   "fin": 19.97
+  },
+  {
+   "texto": "casa",
+   "inicio": 19.97,
+   "fin": 20.23
+  },
+  {
+   "texto": "completamente",
+   "inicio": 20.23,
+   "fin": 21.01
+  },
+  {
+   "texto": "nueva",
+   "inicio": 21.01,
+   "fin": 21.35
+  },
+  {
+   "texto": "con",
+   "inicio": 21.35,
+   "fin": 21.75
+  },
+  {
+   "texto": "3",
+   "inicio": 21.75,
+   "fin": 21.97
+  },
+  {
+   "texto": "habitaciones,",
+   "inicio": 21.97,
+   "fin": 22.61
+  },
+  {
+   "texto": "2",
+   "inicio": 22.81,
+   "fin": 23.05
+  },
+  {
+   "texto": "baños",
+   "inicio": 23.05,
+   "fin": 23.31
+  },
+  {
+   "texto": "y",
+   "inicio": 23.31,
+   "fin": 23.59
+  },
+  {
+   "texto": "un",
+   "inicio": 23.59,
+   "fin": 23.63
+  },
+  {
+   "texto": "garaje",
+   "inicio": 23.63,
+   "fin": 24.09
+  },
+  {
+   "texto": "para",
+   "inicio": 24.09,
+   "fin": 24.39
+  },
+  {
+   "texto": "2",
+   "inicio": 24.39,
+   "fin": 24.65
+  },
+  {
+   "texto": "carros.",
+   "inicio": 24.65,
+   "fin": 25.15
+  },
+  {
+   "texto": "Si",
+   "inicio": 25.52,
+   "fin": 25.74
+  },
+  {
+   "texto": "estás",
+   "inicio": 25.74,
+   "fin": 26.0
+  },
+  {
+   "texto": "explorando",
+   "inicio": 26.0,
+   "fin": 26.62
+  },
+  {
+   "texto": "opciones",
+   "inicio": 26.62,
+   "fin": 27.06
+  },
+  {
+   "texto": "para",
+   "inicio": 27.06,
+   "fin": 27.38
+  },
+  {
+   "texto": "comprar",
+   "inicio": 27.38,
+   "fin": 27.74
+  },
+  {
+   "texto": "una",
+   "inicio": 27.74,
+   "fin": 28.08
+  },
+  {
+   "texto": "casa",
+   "inicio": 28.08,
+   "fin": 28.32
+  },
+  {
+   "texto": "en",
+   "inicio": 28.32,
+   "fin": 28.66
+  },
+  {
+   "texto": "Florida,",
+   "inicio": 28.66,
+   "fin": 28.98
+  },
+  {
+   "texto": "agenda",
+   "inicio": 29.36,
+   "fin": 29.54
+  },
+  {
+   "texto": "una",
+   "inicio": 29.54,
+   "fin": 29.76
+  },
+  {
+   "texto": "llamada",
+   "inicio": 29.76,
+   "fin": 30.04
+  },
+  {
+   "texto": "conmigo",
+   "inicio": 30.04,
+   "fin": 30.5
+  },
+  {
+   "texto": "y",
+   "inicio": 30.5,
+   "fin": 30.78
+  },
+  {
+   "texto": "revisamos",
+   "inicio": 30.78,
+   "fin": 31.38
+  },
+  {
+   "texto": "qué",
+   "inicio": 31.38,
+   "fin": 31.6
+  },
+  {
+   "texto": "puedes",
+   "inicio": 31.6,
+   "fin": 31.9
+  },
+  {
+   "texto": "conseguir",
+   "inicio": 31.9,
+   "fin": 32.36
+  },
+  {
+   "texto": "con",
+   "inicio": 32.36,
+   "fin": 32.7
+  },
+  {
+   "texto": "tu",
+   "inicio": 32.7,
+   "fin": 32.92
+  },
+  {
+   "texto": "presupuesto.",
+   "inicio": 32.92,
+   "fin": 33.94
+  },
+  {
+   "texto": "De",
+   "inicio": 34.31,
+   "fin": 34.33
+  },
+  {
+   "texto": "hecho,",
+   "inicio": 34.33,
+   "fin": 34.83
+  },
+  {
+   "texto": "tengo",
+   "inicio": 34.95,
+   "fin": 35.27
+  },
+  {
+   "texto": "varias",
+   "inicio": 35.27,
+   "fin": 35.77
+  },
+  {
+   "texto": "propiedades",
+   "inicio": 35.77,
+   "fin": 36.39
+  },
+  {
+   "texto": "en",
+   "inicio": 36.39,
+   "fin": 36.65
+  },
+  {
+   "texto": "una",
+   "inicio": 36.65,
+   "fin": 36.91
+  },
+  {
+   "texto": "zona",
+   "inicio": 36.91,
+   "fin": 37.21
+  },
+  {
+   "texto": "que",
+   "inicio": 37.21,
+   "fin": 37.49
+  },
+  {
+   "texto": "además",
+   "inicio": 37.49,
+   "fin": 37.83
+  },
+  {
+   "texto": "de",
+   "inicio": 37.83,
+   "fin": 38.11
+  },
+  {
+   "texto": "tener",
+   "inicio": 38.11,
+   "fin": 38.45
+  },
+  {
+   "texto": "precios",
+   "inicio": 38.45,
+   "fin": 38.81
+  },
+  {
+   "texto": "muy",
+   "inicio": 38.81,
+   "fin": 39.17
+  },
+  {
+   "texto": "atractivos,",
+   "inicio": 39.17,
+   "fin": 39.89
+  },
+  {
+   "texto": "cuentan",
+   "inicio": 39.99,
+   "fin": 40.39
+  },
+  {
+   "texto": "con",
+   "inicio": 40.39,
+   "fin": 40.67
+  },
+  {
+   "texto": "un",
+   "inicio": 40.67,
+   "fin": 40.91
+  },
+  {
+   "texto": "hospital",
+   "inicio": 40.91,
+   "fin": 41.33
+  },
+  {
+   "texto": "del",
+   "inicio": 41.33,
+   "fin": 41.63
+  },
+  {
+   "texto": "Cleveland",
+   "inicio": 41.63,
+   "fin": 41.91
+  },
+  {
+   "texto": "Clinic,",
+   "inicio": 41.91,
+   "fin": 42.39
+  },
+  {
+   "texto": "escuelas",
+   "inicio": 42.67,
+   "fin": 43.03
+  },
+  {
+   "texto": "públicas",
+   "inicio": 43.03,
+   "fin": 43.53
+  },
+  {
+   "texto": "y",
+   "inicio": 43.53,
+   "fin": 43.79
+  },
+  {
+   "texto": "actividades",
+   "inicio": 43.79,
+   "fin": 44.43
+  },
+  {
+   "texto": "para",
+   "inicio": 44.43,
+   "fin": 44.99
+  },
+  {
+   "texto": "todos",
+   "inicio": 44.99,
+   "fin": 45.21
+  },
+  {
+   "texto": "sus",
+   "inicio": 45.21,
+   "fin": 45.45
+  },
+  {
+   "texto": "residentes",
+   "inicio": 45.45,
+   "fin": 46.21
+  },
+  {
+   "texto": "muy",
+   "inicio": 46.21,
+   "fin": 46.57
+  },
+  {
+   "texto": "cerca.",
+   "inicio": 46.57,
+   "fin": 46.99
+  },
+  {
+   "texto": "Como",
+   "inicio": 47.36,
+   "fin": 47.6
+  },
+  {
+   "texto": "Realtor,",
+   "inicio": 47.6,
+   "fin": 48.18
+  },
+  {
+   "texto": "no",
+   "inicio": 48.32,
+   "fin": 48.6
+  },
+  {
+   "texto": "solo",
+   "inicio": 48.6,
+   "fin": 48.86
+  },
+  {
+   "texto": "quiero",
+   "inicio": 48.86,
+   "fin": 49.12
+  },
+  {
+   "texto": "ayudarte",
+   "inicio": 49.12,
+   "fin": 49.64
+  },
+  {
+   "texto": "a",
+   "inicio": 49.64,
+   "fin": 49.9
+  },
+  {
+   "texto": "encontrar",
+   "inicio": 49.9,
+   "fin": 50.12
+  },
+  {
+   "texto": "una",
+   "inicio": 50.12,
+   "fin": 50.38
+  },
+  {
+   "texto": "casa",
+   "inicio": 50.38,
+   "fin": 50.7
+  },
+  {
+   "texto": "que",
+   "inicio": 50.7,
+   "fin": 51.08
+  },
+  {
+   "texto": "te",
+   "inicio": 51.08,
+   "fin": 51.3
+  },
+  {
+   "texto": "encante,",
+   "inicio": 51.3,
+   "fin": 51.72
+  },
+  {
+   "texto": "sino",
+   "inicio": 51.94,
+   "fin": 52.16
+  },
+  {
+   "texto": "una",
+   "inicio": 52.16,
+   "fin": 52.5
+  },
+  {
+   "texto": "que",
+   "inicio": 52.5,
+   "fin": 52.64
+  },
+  {
+   "texto": "puedas",
+   "inicio": 52.64,
+   "fin": 53.0
+  },
+  {
+   "texto": "pagar",
+   "inicio": 53.0,
+   "fin": 53.32
+  },
+  {
+   "texto": "con",
+   "inicio": 53.32,
+   "fin": 53.86
+  },
+  {
+   "texto": "toda",
+   "inicio": 53.86,
+   "fin": 54.1
+  },
+  {
+   "texto": "tranquilidad.",
+   "inicio": 54.1,
+   "fin": 54.92
+  },
+  {
+   "texto": "Por",
+   "inicio": 55.56,
+   "fin": 55.9
+  },
+  {
+   "texto": "eso,",
+   "inicio": 55.9,
+   "fin": 56.4
+  },
+  {
+   "texto": "revisamos",
+   "inicio": 56.6,
+   "fin": 57.5
+  },
+  {
+   "texto": "todo,",
+   "inicio": 57.5,
+   "fin": 57.84
+  },
+  {
+   "texto": "la",
+   "inicio": 58.1,
+   "fin": 58.26
+  },
+  {
+   "texto": "hipoteca,",
+   "inicio": 58.26,
+   "fin": 58.92
+  },
+  {
+   "texto": "los",
+   "inicio": 58.92,
+   "fin": 59.24
+  },
+  {
+   "texto": "impuestos,",
+   "inicio": 59.24,
+   "fin": 59.74
+  },
+  {
+   "texto": "el",
+   "inicio": 59.96,
+   "fin": 60.14
+  },
+  {
+   "texto": "seguro,",
+   "inicio": 60.14,
+   "fin": 60.36
+  },
+  {
+   "texto": "el",
+   "inicio": 60.66,
+   "fin": 60.74
+  },
+  {
+   "texto": "HOA",
+   "inicio": 60.74,
+   "fin": 61.1
+  },
+  {
+   "texto": "y",
+   "inicio": 61.1,
+   "fin": 61.4
+  },
+  {
+   "texto": "el",
+   "inicio": 61.4,
+   "fin": 61.74
+  },
+  {
+   "texto": "CDD",
+   "inicio": 61.74,
+   "fin": 62.34
+  },
+  {
+   "texto": "si",
+   "inicio": 62.34,
+   "fin": 62.58
+  },
+  {
+   "texto": "aplican.",
+   "inicio": 62.58,
+   "fin": 63.3
+  },
+  {
+   "texto": "Así",
+   "inicio": 63.52,
+   "fin": 64.06
+  },
+  {
+   "texto": "puedes",
+   "inicio": 64.06,
+   "fin": 64.4
+  },
+  {
+   "texto": "tener",
+   "inicio": 64.4,
+   "fin": 65.04
+  },
+  {
+   "texto": "claridad",
+   "inicio": 65.04,
+   "fin": 65.66
+  },
+  {
+   "texto": "sobre",
+   "inicio": 65.66,
+   "fin": 65.98
+  },
+  {
+   "texto": "cuánto",
+   "inicio": 65.98,
+   "fin": 66.36
+  },
+  {
+   "texto": "pagarías",
+   "inicio": 66.36,
+   "fin": 66.88
+  },
+  {
+   "texto": "realmente",
+   "inicio": 66.88,
+   "fin": 67.7
+  },
+  {
+   "texto": "cada",
+   "inicio": 67.7,
+   "fin": 68.14
+  },
+  {
+   "texto": "mes.",
+   "inicio": 68.14,
+   "fin": 68.66
+  },
+  {
+   "texto": "Antes",
+   "inicio": 69.03,
+   "fin": 69.23
+  },
+  {
+   "texto": "de",
+   "inicio": 69.23,
+   "fin": 69.45
+  },
+  {
+   "texto": "renunciar",
+   "inicio": 69.45,
+   "fin": 70.07
+  },
+  {
+   "texto": "a",
+   "inicio": 70.07,
+   "fin": 70.17
+  },
+  {
+   "texto": "lo",
+   "inicio": 70.17,
+   "fin": 70.29
+  },
+  {
+   "texto": "que",
+   "inicio": 70.29,
+   "fin": 70.47
+  },
+  {
+   "texto": "buscas",
+   "inicio": 70.47,
+   "fin": 70.87
+  },
+  {
+   "texto": "en",
+   "inicio": 70.87,
+   "fin": 71.09
+  },
+  {
+   "texto": "una",
+   "inicio": 71.09,
+   "fin": 71.33
+  },
+  {
+   "texto": "casa,",
+   "inicio": 71.33,
+   "fin": 71.67
+  },
+  {
+   "texto": "conoce",
+   "inicio": 72.05,
+   "fin": 72.31
+  },
+  {
+   "texto": "las",
+   "inicio": 72.31,
+   "fin": 72.55
+  },
+  {
+   "texto": "alternativas",
+   "inicio": 72.55,
+   "fin": 73.23
+  },
+  {
+   "texto": "que",
+   "inicio": 73.23,
+   "fin": 73.69
+  },
+  {
+   "texto": "tienes.",
+   "inicio": 73.69,
+   "fin": 74.05
+  },
+  {
+   "texto": "Toca",
+   "inicio": 74.45,
+   "fin": 74.61
+  },
+  {
+   "texto": "el",
+   "inicio": 74.61,
+   "fin": 74.71
+  },
+  {
+   "texto": "botón",
+   "inicio": 74.71,
+   "fin": 74.95
+  },
+  {
+   "texto": "de",
+   "inicio": 74.95,
+   "fin": 75.13
+  },
+  {
+   "texto": "abajo,",
+   "inicio": 75.13,
+   "fin": 75.41
+  },
+  {
+   "texto": "agenda",
+   "inicio": 75.93,
+   "fin": 75.93
+  },
+  {
+   "texto": "una",
+   "inicio": 75.93,
+   "fin": 76.17
+  },
+  {
+   "texto": "llamada",
+   "inicio": 76.17,
+   "fin": 76.51
+  },
+  {
+   "texto": "conmigo",
+   "inicio": 76.51,
+   "fin": 76.97
+  },
+  {
+   "texto": "y",
+   "inicio": 76.97,
+   "fin": 77.17
+  },
+  {
+   "texto": "te",
+   "inicio": 77.17,
+   "fin": 77.37
+  },
+  {
+   "texto": "muestro",
+   "inicio": 77.37,
+   "fin": 77.65
+  },
+  {
+   "texto": "las",
+   "inicio": 77.65,
+   "fin": 77.89
+  },
+  {
+   "texto": "propiedades",
+   "inicio": 77.89,
+   "fin": 78.45
+  },
+  {
+   "texto": "disponibles",
+   "inicio": 78.45,
+   "fin": 79.05
+  },
+  {
+   "texto": "que",
+   "inicio": 79.05,
+   "fin": 79.31
+  },
+  {
+   "texto": "se",
+   "inicio": 79.31,
+   "fin": 79.53
+  },
+  {
+   "texto": "ajustan",
+   "inicio": 79.53,
+   "fin": 79.99
+  },
+  {
+   "texto": "a",
+   "inicio": 79.99,
+   "fin": 80.17
+  },
+  {
+   "texto": "tu",
+   "inicio": 80.17,
+   "fin": 80.29
+  },
+  {
+   "texto": "presupuesto.",
+   "inicio": 80.29,
+   "fin": 80.91
+  }
+ ]
+}
