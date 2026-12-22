@@ -2,7 +2,7 @@
 // fondo crema con aros naranjas, título fijo arriba en cajas blancas, Andrea en tarjeta con borde naranja desplazado,
 // cifras y pastillas naranjas, subtítulo blanco en cursiva palabra a palabra.
 import React from "react";
-import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, interpolate, spring, Easing, delayRender, continueRender } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, interpolate, spring, Easing, delayRender, continueRender, useVideoConfig } from "remotion";
 import { useVoz } from "@motor";
 import montaje from "./medios/tramos.json";
 
@@ -91,7 +91,7 @@ const Titulo: React.FC<{ f: number }> = ({ f }) => {
 };
 
 /** subtítulo: blanco en cursiva, palabra a palabra, con sombra para que se lea sobre cualquier fondo */
-const Subtitulo: React.FC<{ y: number }> = ({ y }) => {
+const Subtitulo: React.FC<{ y: number; claro?: boolean }> = ({ y, claro }) => {
   const { f, palabras, bloques } = useVoz();
   const b = bloques.find((x) => f >= x.desde && f < x.hasta);
   if (!b) return null;
@@ -99,8 +99,8 @@ const Subtitulo: React.FC<{ y: number }> = ({ y }) => {
     <div
       style={{
         position: "absolute", top: y, left: 120, right: 120, textAlign: "center", fontFamily: POP, fontStyle: "italic",
-        fontWeight: 600, fontSize: 50, lineHeight: 1.2, color: "#FFFFFF",
-        textShadow: "0 2px 6px rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.35)",
+        fontWeight: 600, fontSize: 50, lineHeight: 1.2, color: claro ? TINTA : "#FFFFFF",
+        textShadow: claro ? "0 0 12px rgba(255,255,255,0.9)" : "0 2px 6px rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.35)",
       }}
     >
       {b.palabras.map((i) => {
@@ -308,13 +308,293 @@ const IconoCarro = () => (
   <svg {...ico}><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3zM5 11h14" /><circle cx="7.5" cy="13.5" r="0.8" fill="#FFF" /><circle cx="16.5" cy="13.5" r="0.8" fill="#FFF" /></svg>
 );
 
+
+// ───────────────────────── piezas de la segunda mitad ─────────────────────────
+
+/** Andrea dentro de una tarjeta blanca con el borde naranja desplazado (como en el Guion 2) */
+const Tarjeta: React.FC<{ t: Tramo; f: number; a: number; top?: number; alto?: number; pos?: string; zoom?: number }> = ({ t, f, a, top = 720, alto = 700, pos = "50% 35%", zoom = 1 }) => {
+  const p = muelle(f, a, 15);
+  if (useVideoConfig().height === 1080) alto = Math.min(alto, 1300 - top);
+  return (
+    <div style={{ position: "absolute", left: 110, width: 860, top, height: alto, transform: `translateY(${(1 - p) * 140}px) scale(${interpolate(p, [0, 1], [0.92, 1])})`, opacity: Math.min(1, p * 1.5) }}>
+      <div style={{ position: "absolute", inset: 0, transform: "translate(18px, 18px)", borderRadius: 34, border: `6px solid ${NARANJA}` }} />
+      <div style={{ position: "absolute", inset: 0, borderRadius: 34, overflow: "hidden", border: "8px solid #FFF", boxShadow: "0 24px 50px rgba(0,0,0,0.25)", background: "#FFF" }}>
+        <Toma t={t} zoom={zoom} style={{ objectPosition: pos }} />
+      </div>
+    </div>
+  );
+};
+
+/** icono redondo naranja con aros que laten */
+const IconoAros: React.FC<{ f: number; a: number; size?: number; children: React.ReactNode }> = ({ f, a, size = 170, children }) => {
+  const p = muelle(f, a, 10);
+  const pulso = ((f - a) % 45) / 45;
+  return (
+    <div style={{ position: "relative", width: size, height: size, margin: "0 auto", transform: `scale(${p})` }}>
+      {[0, 0.5].map((d) => {
+        const q = (pulso + d) % 1;
+        return <div key={d} style={{ position: "absolute", inset: 0, borderRadius: "50%", border: `3px solid ${NARANJA}`, transform: `scale(${1 + q * 0.6})`, opacity: (1 - q) * 0.6 }} />;
+      })}
+      <div style={{ position: "absolute", inset: 0, borderRadius: "50%", background: `radial-gradient(circle at 35% 30%, #F28A45, ${NARANJA})`, boxShadow: `0 10px 30px rgba(226,102,27,0.45)`, display: "flex", alignItems: "center", justifyContent: "center" }}>
+        {children}
+      </div>
+    </div>
+  );
+};
+
+const icoG = (s: number) => ({ width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: "#FFF", strokeWidth: 2, strokeLinecap: "round" as const, strokeLinejoin: "round" as const });
+const IconoMovil = ({ s = 80 }: { s?: number }) => <svg {...icoG(s)}><rect x="6" y="2" width="12" height="20" rx="2.5" /><path d="M10.5 18.5h3" /></svg>;
+const IconoCalendario = ({ s = 44, c = NARANJA }: { s?: number; c?: string }) => <svg {...icoG(s)} stroke={c}><rect x="3" y="5" width="18" height="16" rx="2.5" /><path d="M3 10h18M8 3v4M16 3v4" /><path d="M8 14h3v3H8z" /></svg>;
+const IconoHospital = () => <svg {...icoG(52)}><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M12 7v6M9 10h6M10 21v-4h4v4" /></svg>;
+const IconoEscuela = () => <svg {...icoG(52)}><path d="M2 9l10-5 10 5-10 5z" /><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5" /></svg>;
+const IconoActividad = () => <svg {...icoG(52)}><circle cx="12" cy="12" r="9" /><path d="M5 6c3 2 4 6 3 12M19 6c-3 2-4 6-3 12M3 12h18" /></svg>;
+const Check: React.FC<{ p: number; s?: number }> = ({ p, s = 44 }) => (
+  <svg width={s} height={s} viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="11" fill={NARANJA} />
+    <path d="M6.5 12.5l3.5 3.5 7.5-8" fill="none" stroke="#FFF" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="20" strokeDashoffset={20 * (1 - p)} />
+  </svg>
+);
+
+/** «conmigo» en cursiva sobre una etiqueta naranja clara, como en la referencia */
+const Etiqueta: React.FC<{ f: number; a: number; children: React.ReactNode; size?: number }> = ({ f, a, children, size = 54 }) => {
+  const p = muelle(f, a, 12);
+  return (
+    <div style={{ display: "inline-block", background: "#F2A774", color: "#FFF", fontFamily: POP, fontStyle: "italic", fontWeight: 600, fontSize: size, padding: `0 ${size * 0.4}px`, transform: `rotate(-3deg) scale(${p})`, boxShadow: `4px 4px 0 ${NARANJA}` }}>
+      {children}
+    </div>
+  );
+};
+
+// ───────────────────────── escenas de la segunda mitad ─────────────────────────
+
+/** E2, llamada a la acción a mitad: fondo crema, Andrea en tarjeta, el móvil y «Agenda una llamada conmigo» */
+const E2cta: React.FC = () => {
+  const { f, cue } = useVoz();
+  const t = tramo("E2cta");
+  const d = fr(t.desde);
+  const ag = cue("agenda", 1, d);
+  const rev = cue("revisamos", 1, d);
+  return (
+    <AbsoluteFill>
+      <Fondo f={f} />
+      <div style={{ position: "absolute", top: 462, width: "100%", textAlign: "center" }}>
+        {f < ag - 3 ? (
+          <div style={{ opacity: interpolate(f, [ag - 8, ag - 3], [1, 0], clamp) }}>
+            <Grande f={f} a={d + 4} size={74} color={TINTA}>¿Explorando</Grande>
+            <Grande f={f} a={cue("opciones", 1, d) - 2} size={74} color={NARANJA}>opciones?</Grande>
+          </div>
+        ) : f < rev - 2 ? (
+          <div>
+            <IconoAros f={f} a={ag - 4} size={104}><IconoMovil s={52} /></IconoAros>
+            <Grande f={f} a={ag - 2} size={64} color={TINTA} style={{ marginTop: 18 }}>Agenda una llamada</Grande>
+            <div style={{ marginTop: 4 }}><Etiqueta f={f} a={cue("conmigo", 1, d) - 2} size={50}>conmigo</Etiqueta></div>
+          </div>
+        ) : (
+          <div>
+            <Pastilla f={f} a={rev - 2} size={44}>Revisamos qué puedes conseguir</Pastilla>
+            <Grande f={f} a={cue("presupuesto", 1, d) - 3} size={84} color={TINTA} style={{ marginTop: 22 }}>Con tu presupuesto</Grande>
+          </div>
+        )}
+      </div>
+      <Tarjeta t={t} f={f} a={d} top={760} alto={660} pos="50% 30%" zoom={1.35} />
+    </AbsoluteFill>
+  );
+};
+
+/** E3, el carrito de golf: «precios muy atractivos» y lo que hay muy cerca (hospital, escuelas, actividades) */
+const E3: React.FC = () => {
+  const { f, cue } = useVoz();
+  const t = tramo("E3");
+  const d = fr(t.desde);
+  const hosp = cue("hospital", 1, d) - 3;
+  const esc = cue("escuelas", 1, d) - 3;
+  const zoom = interpolate(f, [d, cue("precios", 1, d), cue("precios", 1, d) + 8], [1.08, 1.12, 1.2], clamp);
+  const items = [
+    { txt: "Hospital Cleveland Clinic", ico: <IconoHospital />, c: hosp },
+    { txt: "Escuelas públicas", ico: <IconoEscuela />, c: esc },
+    { txt: "Actividades para residentes", ico: <IconoActividad />, c: cue("actividades", 1, d) - 3 },
+  ];
+  return (
+    <AbsoluteFill>
+      {f < hosp + 6 && (
+        <AbsoluteFill>
+          <Toma t={t} zoom={zoom} style={{ transformOrigin: "50% 45%" }} />
+          <Velo />
+          {f < cue("precios", 1, d) - 3 ? (
+            <div style={{ position: "absolute", top: 930, width: "100%", textAlign: "center" }}>
+              <Pastilla f={f} a={cue("varias", 1, d) - 2} size={50}>Varias propiedades</Pastilla>
+            </div>
+          ) : (
+            <div style={{ position: "absolute", top: 880, width: "100%", textAlign: "center" }}>
+              <Grande f={f} a={cue("precios", 1, d) - 3} size={130}>Precios</Grande>
+              <div style={{ marginTop: 12 }}><Pastilla f={f} a={cue("atractivos", 1, d) - 3} size={58}>muy atractivos</Pastilla></div>
+            </div>
+          )}
+        </AbsoluteFill>
+      )}
+      {f >= hosp && f < esc + 6 && (
+        <AbsoluteFill style={{ opacity: entra(f, hosp, 6) * interpolate(f, [esc, esc + 6], [1, 0], clamp) }}>
+          <Img src={staticFile("stock/hospital.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "70% 50%", transform: `scale(${interpolate(f, [hosp, esc], [1.05, 1.15], clamp)})` }} />
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.6) 100%)" }} />
+          <div style={{ position: "absolute", top: 560, width: "100%", textAlign: "center" }}>
+            <Grande f={f} a={hosp + 2} size={140}>Hospital</Grande>
+            <div style={{ marginTop: 8 }}><Etiqueta f={f} a={cue("cleveland", 1, d) - 2} size={64}>Cleveland Clinic</Etiqueta></div>
+          </div>
+        </AbsoluteFill>
+      )}
+      {f >= esc && (
+        <AbsoluteFill style={{ opacity: entra(f, esc, 6) }}>
+          <Fondo f={f} />
+          <div style={{ position: "absolute", top: 520, left: 100, right: 100, display: "flex", flexDirection: "column", gap: 30 }}>
+            {items.map((it) => {
+              const q = muelle(f, it.c, 13);
+              return (
+                <div key={it.txt} style={{ display: "flex", alignItems: "center", gap: 26, background: "#FFF", borderRadius: 30, padding: "20px 28px", boxShadow: "0 12px 30px rgba(0,0,0,0.12)", transform: `translateX(${(1 - q) * 160}px)`, opacity: Math.min(1, q * 1.5) }}>
+                  <div style={{ width: 96, height: 96, borderRadius: 48, background: NARANJA, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{it.ico}</div>
+                  <div style={{ fontFamily: POP, fontWeight: 700, fontSize: 46, color: TINTA, lineHeight: 1.1, flex: 1 }}>{it.txt}</div>
+                  <Check p={entra(f, it.c + 6, 8)} s={52} />
+                </div>
+              );
+            })}
+          </div>
+          <div style={{ position: "absolute", top: 1100, width: "100%", textAlign: "center" }}>
+            <Pastilla f={f} a={cue("cerca", 1, d) - 3} size={64}>Muy cerca</Pastilla>
+          </div>
+        </AbsoluteFill>
+      )}
+    </AbsoluteFill>
+  );
+};
+
+/** E4, la mesa del ajedrez: una casa que puedas pagar, y todo lo que se revisa para saber cuánto pagarías al mes */
+const E4: React.FC = () => {
+  const { f, cue } = useVoz();
+  const t = tramo("E4");
+  const d = fr(t.desde);
+  const pagar = cue("pagar", 1, d) - 3;
+  const todo = cue("revisamos", 1, d) - 3;
+  const cuanto = cue("cuanto", 1, d) - 3;
+  const cosas = [
+    { txt: "Hipoteca", c: cue("hipoteca", 1, d) },
+    { txt: "Impuestos", c: cue("impuestos", 1, d) },
+    { txt: "Seguro", c: cue("seguro", 1, d) },
+    { txt: "HOA", c: cue("hoa", 1, d) },
+    { txt: "CDD", c: cue("cdd", 1, d) },
+  ];
+  return (
+    <AbsoluteFill>
+      <Fondo f={f} />
+      <div style={{ position: "absolute", top: 465, width: "100%", textAlign: "center" }}>
+        {f < cue("encontrar", 1, d) - 3 ? (
+          <div>
+            <Grande f={f} a={d + 3} size={92} color={TINTA}>Como</Grande>
+            <Grande f={f} a={cue("realtor", 1, d) - 3} size={92} color={NARANJA}>Realtor</Grande>
+          </div>
+        ) : f < pagar ? (
+          <div>
+            <Pastilla f={f} a={cue("encontrar", 1, d) - 3} size={42}>Una casa que te</Pastilla>
+            <Grande f={f} a={cue("encante", 1, d) - 3} size={110} color={NARANJA} style={{ marginTop: 14 }}>Encante</Grande>
+          </div>
+        ) : f < todo ? (
+          <div>
+            <Pastilla f={f} a={pagar} size={42}>Y que puedas</Pastilla>
+            <Grande f={f} a={pagar + 2} size={110} color={TINTA} style={{ marginTop: 14 }}>Pagar</Grande>
+            <div style={{ marginTop: 6 }}><Etiqueta f={f} a={cue("tranquilidad", 1, d) - 3} size={50}>con tranquilidad</Etiqueta></div>
+          </div>
+        ) : f < cuanto ? (
+          <div>
+            <Grande f={f} a={todo} size={70} color={TINTA}>Revisamos todo</Grande>
+            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 16, margin: "24px 70px 0" }}>
+              {cosas.map((c) => {
+                const q = muelle(f, c.c - 3, 12);
+                return (
+                  <div key={c.txt} style={{ display: "flex", alignItems: "center", gap: 12, background: "#FFF", borderRadius: 40, padding: "10px 24px 10px 12px", boxShadow: "0 8px 20px rgba(0,0,0,0.12)", transform: `scale(${q})`, opacity: Math.min(1, q * 1.5) }}>
+                    <Check p={entra(f, c.c, 8)} s={44} />
+                    <span style={{ fontFamily: POP, fontWeight: 700, fontSize: 40, color: TINTA, textTransform: "uppercase" }}>{c.txt}</span>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        ) : (
+          <div>
+            <Grande f={f} a={cuanto} size={78} color={TINTA}>¿Cuánto pagarías</Grande>
+            <div style={{ marginTop: 10 }}><Pastilla f={f} a={cue("realmente", 1, d) - 3} size={54}>realmente cada mes?</Pastilla></div>
+          </div>
+        )}
+      </div>
+      <Tarjeta t={t} f={f} a={d} top={800} alto={620} pos="50% 32%" zoom={1.3} />
+    </AbsoluteFill>
+  );
+};
+
+/** E5, el cierre: Andrea en el salón, «antes de renunciar», y la llamada a la acción con las flechas hacia abajo */
+const E5: React.FC = () => {
+  const { f, cue } = useVoz();
+  const t = tramo("E5");
+  const d = fr(t.desde);
+  const toca = cue("toca", 1, d) - 3;
+  const zoom = interpolate(f, [d, toca, toca + 10], [1.12, 1.16, 1.24], clamp);
+  return (
+    <AbsoluteFill>
+      <Toma t={t} zoom={zoom} style={{ transformOrigin: "50% 35%" }} />
+      <Velo />
+      {f < toca ? (
+        <div style={{ position: "absolute", top: 900, width: "100%", textAlign: "center" }}>
+          {f < cue("conoce", 1, d) - 3 ? (
+            <>
+              <Pastilla f={f} a={d + 3} size={46}>Antes de</Pastilla>
+              <Grande f={f} a={cue("renunciar", 1, d) - 3} size={124} style={{ marginTop: 12 }}>Renunciar</Grande>
+            </>
+          ) : (
+            <>
+              <Pastilla f={f} a={cue("conoce", 1, d) - 3} size={46}>Conoce las</Pastilla>
+              <Grande f={f} a={cue("alternativas", 1, d) - 3} size={110} style={{ marginTop: 12 }}>Alternativas</Grande>
+            </>
+          )}
+        </div>
+      ) : (
+        <>
+          <div style={{ position: "absolute", top: 470, right: 120 }}>
+            <IconoAros f={f} a={toca} size={130}><IconoMovil s={64} /></IconoAros>
+          </div>
+          <div style={{ position: "absolute", top: 1010, width: "100%", display: "flex", justifyContent: "center" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: 18, background: "#FFF", borderRadius: 60, padding: "18px 40px 18px 24px", boxShadow: "0 14px 34px rgba(0,0,0,0.3)", transform: `scale(${muelle(f, cue("agenda", 1, d) - 3, 11)})` }}>
+              <IconoCalendario s={56} />
+              <span style={{ fontFamily: POP, fontWeight: 800, fontSize: 50, color: TINTA, textTransform: "uppercase" }}>Agenda una llamada</span>
+            </div>
+          </div>
+          <div style={{ position: "absolute", top: 1130, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", opacity: entra(f, toca, 8) }}>
+            {[0, 1, 2].map((i) => {
+              const ola = (Math.sin((f - toca) / 5 - i * 0.9) + 1) / 2;
+              return (
+                <svg key={i} width="90" height="40" viewBox="0 0 24 10" style={{ marginTop: -8, opacity: 0.45 + ola * 0.55, transform: `translateY(${ola * 8}px)` }}>
+                  <path d="M3 2l9 6 9-6" fill="none" stroke="#FFF" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              );
+            })}
+          </div>
+        </>
+      )}
+    </AbsoluteFill>
+  );
+};
+
 // ───────────────────────── el vídeo ─────────────────────────
 
 export default function Video() {
-  const { f } = useVoz();
-  const escenas: Record<string, React.FC> = { E1, E2a };
+  const { f, cue } = useVoz();
+  // 1:1 (1080×1080): el mismo vídeo, recortado de y 250 a 1330 del vertical, con el subtítulo más arriba
+  const cuadrado = useVideoConfig().height === 1080;
+  // fondo claro detrás del subtítulo: el mapa de E2 y la lista de E3
+  const e2 = fr(tramo("E2a").desde), e3 = fr(tramo("E3").desde);
+  const mapa = [cue("en", 1, cue("miami-dade", 1, e2) + 1) - 3, cue("casa", 1, cue("en", 1, cue("miami-dade", 1, e2) + 1)) - 3];
+  const lista = [cue("escuelas", 1, e3) - 3, fr(tramo("E3").desde + tramo("E3").dur)];
+  const claro = (f >= mapa[0] && f < mapa[1]) || (f >= lista[0] && f < lista[1]);
+  const escenas: Record<string, React.FC> = { E1, E2a, E2cta, E3, E4, E5 };
   return (
     <AbsoluteFill style={{ background: CREMA }}>
+     <div style={{ position: "absolute", left: 0, top: cuadrado ? -250 : 0, width: 1080, height: 1920 }}>
       {TRAMOS.map((t) => {
         const C = escenas[t.escena];
         return (
@@ -324,7 +604,8 @@ export default function Video() {
         );
       })}
       <Titulo f={f} />
-      <Subtitulo y={1280} />
+      <Subtitulo y={cuadrado ? 1205 : 1280} claro={claro} />
+     </div>
     </AbsoluteFill>
   );
 }

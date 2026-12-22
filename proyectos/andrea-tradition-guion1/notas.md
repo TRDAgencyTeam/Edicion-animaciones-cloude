@@ -45,3 +45,9 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
   Cocina: curvas que bajan medios y negros (YAVG 162→144, negros 93→68), saturación ×1.18, un poco menos amarillo.
   Resto: contraste suave y saturación ×1.1 (carrito ×1.22) para que todas casen.
 - video.tsx usa camara-color.mp4. Antes/después: revision/color-antes-despues.jpg.
+
+## v1 completa
+- E2cta, E3, E4, E5 animados (tarjeta con borde naranja, móvil con aros, lista con checks, CTA final con flechas).
+- Subtítulo oscuro sobre fondos claros (mapa, lista de E3).
+- 1:1 en ../andrea-tradition-guion1-cuadrado (recorte y 250-1330; tarjeta más baja; subtítulo en 1205).
+- Sin efectos de sonido ni música: no se pidieron; la voz es el audio del micro.
