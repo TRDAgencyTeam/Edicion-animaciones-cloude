@@ -1,0 +1,30 @@
+# AndreaHidalgo_Tradition_Guion 1: Andrea a cámara, casas en Port St. Lucie frente a precios de Miami
+
+Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus palabras.
+
+## Encargo (ClickUp: AndreaHidalgo_Tradition_Guion 1)
+Grabado: Andrea a cámara + apoyos MG. 9:16 y 1:1, ~80-90 s. Título superior fijo:
+«¿Buscas casa en el sur de Florida, pero los precios de Miami te limitan?»
+CTA a mitad (E2) y al final, sin tarjeta extra ni datos de contacto. Mayúscula inicial en títulos.
+Entrega: AndreaHidalgo_Tradition_Guion 1_v1.mp4 (carpeta Tradition en Drive).
+
+## Material (medios/crudo)
+- camara.mp4: 1080x1920 30fps, 75.8 s. El audio del micro (mic.aac) es el mismo (correlación 0.99), desfase 23 ms.
+- e2-parte1.m4a: 13.9 s, solo audio (habla de 1.16 a 11.6 s).
+- Transcripción local (faster-whisper; ElevenLabs sin créditos): mic.palabras.json, e2.palabras.json.
+- Drive no accesible desde la cuenta conectada; el material lo subió la editora.
+
+## Tomas del vídeo
+- 0-14.6 cocina (E1) · 16.1-23.9 comedor (CTA E2) · 26.0-38.6 carrito de golf con papeles (E3, NO hay tablet)
+- 40.7-61.6 mesa con ajedrez (E4) · 63.5-75.4 salón (E5 CTA)
+- Silencios entre escenas se recortan.
+
+## Estilo (referencia: AndreaHidalgo_Tradition_Guion 2_v1.mp4)
+Fondo crema con puntos y aros naranjas suaves; naranja quemado; tipografía sans negrita (tipo Poppins);
+título fijo en negro sobre cajas blancas arriba; subtítulo blanco cursiva pequeño palabra a palabra;
+Andrea recortada saliendo de una tarjeta con borde naranja desplazado; cifras grandes con pastilla naranja;
+mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA final: pastilla blanca
+«AGENDA UNA LLAMADA» con icono calendario + icono móvil naranja + flechas hacia abajo.
+
+## Dudas
+- «el HE» en el audio = HOA → subtítulo «HOA».
