@@ -59,7 +59,7 @@ const Fondo: React.FC<{ f: number }> = ({ f }) => (
 /** la toma de Andrea, desde el punto del crudo que toca a este tramo */
 const Toma: React.FC<{ t: Tramo; style?: React.CSSProperties; zoom?: number }> = ({ t, style, zoom = 1 }) => (
   <OffthreadVideo
-    src={staticFile("crudo/camara.mp4")}
+    src={staticFile("crudo/camara-color.mp4")}
     startFrom={fr(t.en)}
     muted
     style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})`, ...style }}
@@ -273,7 +273,7 @@ const CasaNueva: React.FC<{ f: number; a: number }> = ({ f, a }) => {
   return (
     <AbsoluteFill style={{ opacity: p }}>
       {/* el comedor de la casa modelo, sin Andrea en primer plano: un trozo de la toma del comedor */}
-      <OffthreadVideo src={staticFile("crudo/camara.mp4")} startFrom={fr(14.3)} muted style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [a, a + 150], [1.15, 1.28], clamp)})`, filter: "brightness(0.9)" }} />
+      <OffthreadVideo src={staticFile("crudo/camara-color.mp4")} startFrom={fr(15.2)} muted style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [a, a + 150], [1.15, 1.28], clamp)})`, filter: "brightness(0.95)" }} />
       <Velo />
       <div style={{ position: "absolute", top: 470, width: "100%", textAlign: "center" }}>
         <Pastilla f={f} a={a + 2} size={44}>Casa completamente</Pastilla>

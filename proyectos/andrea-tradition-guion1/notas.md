@@ -39,3 +39,9 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 - Montaje armado con /tmp script (montaje.py): tramos.json + voz.mp3 + palabras.json; 81.2 s en total.
 - Letras Poppins locales (medios/letra): el navegador del render no llega a Google Fonts.
 - Pendiente: el subtítulo blanco no se lee sobre el mapa crema → darle borde oscuro o tinta oscura en el mapa.
+
+## Color (pedido por la editora: «el primer video lo veo muy iluminado», corrección de color natural)
+- medios/crudo/camara-color.mp4: corrección por toma (cortes en 15.1, 24.7, 39.03, 62.53 s).
+  Cocina: curvas que bajan medios y negros (YAVG 162→144, negros 93→68), saturación ×1.18, un poco menos amarillo.
+  Resto: contraste suave y saturación ×1.1 (carrito ×1.22) para que todas casen.
+- video.tsx usa camara-color.mp4. Antes/después: revision/color-antes-despues.jpg.
