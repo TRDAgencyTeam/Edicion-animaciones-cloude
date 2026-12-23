@@ -9,41 +9,41 @@
   "por": "música movida de fondo (Werq, Kevin MacLeod), elegida por la editora"
  },
  {
-  "sonido": "foto1",
+  "sonido": "shutter-modern",
   "en": 14.67,
   "parte": "ataque",
-  "db": -16,
+  "db": -15,
   "por": "cae la foto 1 de Miami-Dade"
  },
  {
-  "sonido": "foto2",
+  "sonido": "shutter-modern",
   "en": 15.3,
   "parte": "ataque",
-  "db": -16,
+  "db": -15,
   "por": "cae la foto 2 de Miami-Dade",
   "semitonos": 1
  },
  {
-  "sonido": "foto3",
+  "sonido": "shutter-modern",
   "en": 15.94,
   "parte": "ataque",
-  "db": -16,
+  "db": -15,
   "por": "cae la foto 3 de Miami-Dade",
   "semitonos": -1
  },
  {
-  "sonido": "foto1",
+  "sonido": "shutter-modern",
   "en": 16.57,
   "parte": "ataque",
-  "db": -16,
+  "db": -15,
   "por": "cae la foto 4 de Miami-Dade",
   "semitonos": 2
  },
  {
-  "sonido": "foto2",
+  "sonido": "shutter-modern",
   "en": 17.2,
   "parte": "ataque",
-  "db": -16,
+  "db": -15,
   "por": "cae la foto 5 de Miami-Dade"
  },
  {
@@ -54,71 +54,71 @@
   "por": "la ruta naranja sube de Miami-Dade a Port St. Lucie"
  },
  {
-  "sonido": "pop1",
+  "sonido": "whip",
   "en": 21.68,
   "parte": "ataque",
-  "db": -19,
+  "db": -13,
   "por": "entra la tarjeta 3 habitaciones"
  },
  {
-  "sonido": "pop1",
+  "sonido": "whip",
   "en": 22.74,
   "parte": "ataque",
-  "db": -19,
+  "db": -13,
   "por": "entra la tarjeta 2 baños",
   "semitonos": 2
  },
  {
-  "sonido": "pop1",
+  "sonido": "whip",
   "en": 24.32,
   "parte": "ataque",
-  "db": -19,
+  "db": -13,
   "por": "entra la tarjeta 2 carros",
   "semitonos": 4
  },
  {
-  "sonido": "foto3",
+  "sonido": "shutter-modern",
   "en": 41.64,
   "parte": "ataque",
-  "db": -16,
+  "db": -15,
   "por": "cae la foto de hospital 2",
   "semitonos": 1
  },
  {
-  "sonido": "foto3",
+  "sonido": "shutter-modern",
   "en": 46.45,
   "parte": "ataque",
-  "db": -16,
+  "db": -15,
   "por": "cae la foto de actividades 2"
  },
  {
-  "sonido": "foto2",
+  "sonido": "shutter-modern",
   "en": 49.93,
   "parte": "ataque",
-  "db": -17,
+  "db": -15,
   "por": "cae la foto 1 del collage de casas"
  },
  {
-  "sonido": "foto1",
+  "sonido": "shutter-modern",
   "en": 50.16,
   "parte": "ataque",
-  "db": -17,
+  "db": -15,
   "por": "cae la foto 2 del collage de casas",
   "semitonos": 2
  },
  {
-  "sonido": "foto3",
+  "sonido": "shutter-modern",
   "en": 50.39,
   "parte": "ataque",
-  "db": -17,
+  "db": -15,
   "por": "cae la foto 3 del collage de casas",
   "semitonos": -1
  },
  {
-  "sonido": "foto2",
+  "sonido": "shutter-modern",
   "en": 50.63,
   "parte": "ataque",
-  "db": -17,
+  "db": -15,
   "por": "cae la foto 4 del collage de casas",
   "semitonos": 1
  },
@@ -162,259 +162,124 @@
   "semitonos": 4
  },
  {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 2.31,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 0,
   "por": "entra «Sur de Florida»"
  },
  {
-  "sonido": "golpe",
-  "en": 2.36,
-  "parte": "ataque",
-  "db": -7,
-  "semitonos": 0,
-  "limpio": false,
-  "por": "golpe al aparecer «Sur de Florida»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 11.37,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": -1,
   "por": "entra «Amplía la zona»"
  },
  {
-  "sonido": "golpe",
-  "en": 11.42,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -1,
-  "limpio": false,
-  "por": "golpe al aparecer «Amplía la zona»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 16.92,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 1,
   "por": "entra «Miami-Dade»"
  },
  {
-  "sonido": "golpe",
-  "en": 16.97,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 1,
-  "limpio": false,
-  "por": "golpe al aparecer «Miami-Dade»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 20.86,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 0,
   "por": "entra «Nueva»"
  },
  {
-  "sonido": "golpe",
-  "en": 20.91,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 0,
-  "limpio": false,
-  "por": "golpe al aparecer «Nueva»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 29.21,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": -2,
   "por": "entra «Agenda una llamada»"
  },
  {
-  "sonido": "golpe",
-  "en": 29.26,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -2,
-  "limpio": false,
-  "por": "golpe al aparecer «Agenda una llamada»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 35.12,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 1,
   "por": "entra «Varias propiedades»"
  },
  {
-  "sonido": "golpe",
-  "en": 35.17,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 1,
-  "limpio": false,
-  "por": "golpe al aparecer «Varias propiedades»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 38.3,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 0,
   "por": "entra «Precios muy atractivos»"
  },
  {
-  "sonido": "golpe",
-  "en": 38.35,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 0,
-  "limpio": false,
-  "por": "golpe al aparecer «Precios muy atractivos»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 40.82,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": -1,
   "por": "entra «Hospital»"
  },
  {
-  "sonido": "golpe",
-  "en": 40.87,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -1,
-  "limpio": false,
-  "por": "golpe al aparecer «Hospital»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 42.59,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 1,
   "por": "entra «Escuelas»"
  },
  {
-  "sonido": "golpe",
-  "en": 42.64,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 1,
-  "limpio": false,
-  "por": "golpe al aparecer «Escuelas»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 43.71,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 2,
   "por": "entra «Actividades»"
  },
  {
-  "sonido": "golpe",
-  "en": 43.76,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 2,
-  "limpio": false,
-  "por": "golpe al aparecer «Actividades»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 51.15,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 0,
   "por": "entra «Encante»"
  },
  {
-  "sonido": "golpe",
-  "en": 51.2,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 0,
-  "limpio": false,
-  "por": "golpe al aparecer «Encante»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 56.45,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": -1,
   "por": "entra «Revisamos todo»"
  },
  {
-  "sonido": "golpe",
-  "en": 56.5,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -1,
-  "limpio": false,
-  "por": "golpe al aparecer «Revisamos todo»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 65.83,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 1,
   "por": "entra «¿Cuánto pagarías?»"
  },
  {
-  "sonido": "golpe",
-  "en": 65.88,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 1,
-  "limpio": false,
-  "por": "golpe al aparecer «¿Cuánto pagarías?»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 68.88,
   "parte": "pico",
-  "db": -11,
+  "db": -9,
   "semitonos": 0,
   "por": "entra «Antes de renunciar»"
  },
  {
-  "sonido": "golpe",
-  "en": 68.93,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 0,
-  "limpio": false,
-  "por": "golpe al aparecer «Antes de renunciar»"
- },
- {
-  "sonido": "whoosh",
+  "sonido": "whip",
   "en": 72.4,
   "parte": "pico",
-  "db": -11,
-  "semitonos": -2,
-  "por": "entra «Conoce las alternativas»"
- },
- {
-  "sonido": "golpe",
-  "en": 72.45,
-  "parte": "ataque",
   "db": -9,
   "semitonos": -2,
-  "limpio": false,
-  "por": "golpe al aparecer «Conoce las alternativas»"
+  "por": "entra «Conoce las alternativas»"
  },
  {
   "sonido": "whoosh",
@@ -423,14 +288,5 @@
   "db": -11,
   "semitonos": 0,
   "por": "entra el botón «Agenda una llamada»"
- },
- {
-  "sonido": "golpe",
-  "en": 74.35,
-  "parte": "ataque",
-  "db": -7,
-  "semitonos": 0,
-  "limpio": false,
-  "por": "golpe al aparecer el botón «Agenda una llamada»"
  }
 ]

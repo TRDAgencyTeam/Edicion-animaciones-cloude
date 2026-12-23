@@ -1,53 +1,37 @@
   0.00 s  musica-werq   música movida de fondo (Werq, Kevin MacLeod), elegida por la editora
-  2.26 s  whoosh        entra «Sur de Florida»
-  2.35 s  golpe         golpe al aparecer «Sur de Florida»
- 11.32 s  whoosh        entra «Amplía la zona»
- 11.41 s  golpe         golpe al aparecer «Amplía la zona»
- 14.66 s  foto1         cae la foto 1 de Miami-Dade
- 15.29 s  foto2         cae la foto 2 de Miami-Dade
- 15.93 s  foto3         cae la foto 3 de Miami-Dade
- 16.56 s  foto1         cae la foto 4 de Miami-Dade
- 16.87 s  whoosh        entra «Miami-Dade»
- 16.96 s  golpe         golpe al aparecer «Miami-Dade»
- 17.19 s  foto2         cae la foto 5 de Miami-Dade
+  2.26 s  whip          entra «Sur de Florida»
+ 11.31 s  whip          entra «Amplía la zona»
+ 14.66 s  shutter-modern  cae la foto 1 de Miami-Dade
+ 15.29 s  shutter-modern  cae la foto 2 de Miami-Dade
+ 15.93 s  shutter-modern  cae la foto 3 de Miami-Dade
+ 16.56 s  shutter-modern  cae la foto 4 de Miami-Dade
+ 16.87 s  whip          entra «Miami-Dade»
+ 17.19 s  shutter-modern  cae la foto 5 de Miami-Dade
  18.25 s  whoosh        la ruta naranja sube de Miami-Dade a Port St. Lucie
- 20.81 s  whoosh        entra «Nueva»
- 20.90 s  golpe         golpe al aparecer «Nueva»
- 21.67 s  pop1          entra la tarjeta 3 habitaciones
- 22.73 s  pop1          entra la tarjeta 2 baños
- 24.31 s  pop1          entra la tarjeta 2 carros
- 29.15 s  whoosh        entra «Agenda una llamada»
- 29.25 s  golpe         golpe al aparecer «Agenda una llamada»
- 35.07 s  whoosh        entra «Varias propiedades»
- 35.16 s  golpe         golpe al aparecer «Varias propiedades»
- 38.25 s  whoosh        entra «Precios muy atractivos»
- 38.34 s  golpe         golpe al aparecer «Precios muy atractivos»
- 40.77 s  whoosh        entra «Hospital»
- 40.86 s  golpe         golpe al aparecer «Hospital»
- 41.63 s  foto3         cae la foto de hospital 2
- 42.54 s  whoosh        entra «Escuelas»
- 42.63 s  golpe         golpe al aparecer «Escuelas»
- 43.66 s  whoosh        entra «Actividades»
- 43.75 s  golpe         golpe al aparecer «Actividades»
- 46.44 s  foto3         cae la foto de actividades 2
- 49.92 s  foto2         cae la foto 1 del collage de casas
- 50.15 s  foto1         cae la foto 2 del collage de casas
- 50.38 s  foto3         cae la foto 3 del collage de casas
- 50.62 s  foto2         cae la foto 4 del collage de casas
- 51.10 s  whoosh        entra «Encante»
- 51.19 s  golpe         golpe al aparecer «Encante»
- 56.40 s  whoosh        entra «Revisamos todo»
- 56.49 s  golpe         golpe al aparecer «Revisamos todo»
+ 20.81 s  whip          entra «Nueva»
+ 21.67 s  whip          entra la tarjeta 3 habitaciones
+ 22.73 s  whip          entra la tarjeta 2 baños
+ 24.31 s  whip          entra la tarjeta 2 carros
+ 29.15 s  whip          entra «Agenda una llamada»
+ 35.07 s  whip          entra «Varias propiedades»
+ 38.25 s  whip          entra «Precios muy atractivos»
+ 40.76 s  whip          entra «Hospital»
+ 41.63 s  shutter-modern  cae la foto de hospital 2
+ 42.54 s  whip          entra «Escuelas»
+ 43.66 s  whip          entra «Actividades»
+ 46.44 s  shutter-modern  cae la foto de actividades 2
+ 49.92 s  shutter-modern  cae la foto 1 del collage de casas
+ 50.15 s  shutter-modern  cae la foto 2 del collage de casas
+ 50.38 s  shutter-modern  cae la foto 3 del collage de casas
+ 50.62 s  shutter-modern  cae la foto 4 del collage de casas
+ 51.10 s  whip          entra «Encante»
+ 56.39 s  whip          entra «Revisamos todo»
  58.25 s  ding2         check de hipoteca
  59.23 s  ding2         check de impuestos
  60.13 s  ding2         check de seguro
  60.73 s  ding2         check de HOA
  61.73 s  ding2         check de CDD
- 65.78 s  whoosh        entra «¿Cuánto pagarías?»
- 65.87 s  golpe         golpe al aparecer «¿Cuánto pagarías?»
- 68.83 s  whoosh        entra «Antes de renunciar»
- 68.92 s  golpe         golpe al aparecer «Antes de renunciar»
- 72.34 s  whoosh        entra «Conoce las alternativas»
- 72.44 s  golpe         golpe al aparecer «Conoce las alternativas»
+ 65.78 s  whip          entra «¿Cuánto pagarías?»
+ 68.83 s  whip          entra «Antes de renunciar»
+ 72.34 s  whip          entra «Conoce las alternativas»
  74.25 s  whoosh        entra el botón «Agenda una llamada»
- 74.34 s  golpe         golpe al aparecer el botón «Agenda una llamada»
