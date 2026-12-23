@@ -235,7 +235,7 @@ const PilaFotos: React.FC<{ f: number; ini: number; fin: number; zoom: number }>
         if (f < a || i < actual - 2) return null;
         const p = muelle(f, a, 14);
         return (
-          <div key={foto.src} style={{ position: "absolute", left: 90, top: 400, width: 900, height: 1180, background: "#FFF", padding: 18, boxShadow: "0 24px 60px rgba(0,0,0,0.45)",
+          <div key={foto.src} style={{ position: "absolute", left: 90, top: 560, width: 900, height: 1100, background: "#FFF", padding: 18, boxShadow: "0 24px 60px rgba(0,0,0,0.45)",
             transform: `translateY(${(1 - p) * 260}px) rotate(${foto.giro + (1 - p) * foto.giro * 3}deg) scale(${1.25 - 0.25 * p})`, opacity: Math.min(1, p * 2) }}>
             <Img src={staticFile(foto.src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: foto.pos, transform: `scale(${i === actual ? zoom : 1})` }} />
           </div>
@@ -258,7 +258,7 @@ const E2a: React.FC = () => {
         <AbsoluteFill style={{ opacity: interpolate(f, [aMapa, aMapa + 8], [1, 0], clamp) }}>
           <PilaFotos f={f} ini={ini} fin={aMapa} zoom={fotoZoom} />
           <Velo />
-          <div style={{ position: "absolute", top: 860, width: "100%", textAlign: "center" }}>
+          <div style={{ position: "absolute", top: 290, width: "100%", textAlign: "center" }}>
             <Pastilla f={f} a={cue("condo") - 3} size={44}>Un condo típico en</Pastilla>
             <Grande f={f} a={cue("miami-dade") - 3} size={128} style={{ marginTop: 18 }}>Miami-Dade</Grande>
           </div>
