@@ -482,7 +482,7 @@ const E3: React.FC = () => {
                   <Collage f={f} fotos={["exterior-2pisos", "exterior-riviera", "exterior-verde"]} en={[cue("varias", 1, d) - 3, cue("varias", 1, d) + 3, cue("varias", 1, d) + 9]} oscuro={0.12} />
                 </AbsoluteFill>
               )}
-              <div style={{ position: "absolute", top: 860, width: "100%", textAlign: "center" }}>
+              <div style={{ position: "absolute", top: 1150, width: "100%", textAlign: "center" }}>
                 <Pastilla f={f} a={cue("varias", 1, d) - 2} size={54}>Varias propiedades</Pastilla>
               </div>
             </>
