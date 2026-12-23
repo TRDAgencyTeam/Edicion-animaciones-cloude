@@ -494,58 +494,45 @@ const E3: React.FC = () => {
           )}
         </AbsoluteFill>
       )}
-      {f >= hosp && f < esc + 6 && (
-        <AbsoluteFill style={{ opacity: entra(f, hosp, 6) * interpolate(f, [esc, esc + 6], [1, 0], clamp) }}>
-          {/* fotos del Cleveland Clinic que mandó la editora: pequeñas, así que van como fotos impresas sobre la misma foto desenfocada */}
-          <AbsoluteFill style={{ background: TINTA }}>
-            <Img src={staticFile("stock/hospital-cc-2.jpg")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(30px) brightness(0.6)", transform: "scale(1.25)" }} />
-          </AbsoluteFill>
-          {[
-            { src: "stock/hospital-cc-1.jpg", a: hosp, giro: -4 },
-            { src: "stock/hospital-cc-2.jpg", a: Math.max(hosp + 14, cue("cleveland", 1, d) - 2), giro: 3 },
-          ].map((foto) => {
-            if (f < foto.a) return null;
-            const p = muelle(f, foto.a, 14);
-            return (
-              <div key={foto.src} style={{ position: "absolute", left: 90, top: 610, width: 900, height: 600, background: "#FFF", padding: 16, boxShadow: "0 24px 60px rgba(0,0,0,0.45)",
-                transform: `translateY(${(1 - p) * 240}px) rotate(${foto.giro * (1 + (1 - p) * 3)}deg) scale(${1.2 - 0.2 * p})`, opacity: Math.min(1, p * 2) }}>
-                <Img src={staticFile(foto.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [foto.a, esc], [1, 1.08], clamp)})` }} />
-              </div>
-            );
-          })}
-          <div style={{ position: "absolute", top: 330, width: "100%", textAlign: "center" }}>
-            <Grande f={f} a={hosp + 2} size={140}>Hospital</Grande>
-            <div style={{ marginTop: 8 }}><Etiqueta f={f} a={cue("cleveland", 1, d) - 2} size={64}>Cleveland Clinic</Etiqueta></div>
-          </div>
+      {f >= hosp && (
+        <AbsoluteFill style={{ opacity: entra(f, hosp, 6) }}>
+          <CarruselZona f={f} hosp={hosp} esc={esc} act={act} cle={Math.max(hosp + 14, cue("cleveland", 1, d) - 2)} cerca={cue("cerca", 1, d) - 3} fin={fr(t.desde + t.dur)} />
         </AbsoluteFill>
       )}
-      {f >= esc && (
-        <AbsoluteFill style={{ opacity: entra(f, esc, 6) }}>
-          <Fondo f={f} />
-          <div style={{ position: "absolute", top: 520, left: 100, right: 100, display: "flex", flexDirection: "column", gap: 30 }}>
-            {items.map((it) => {
-              const q = muelle(f, it.c, 13);
-              return (
-                <div key={it.txt} style={{ display: "flex", alignItems: "center", gap: 26, background: "#FFF", borderRadius: 30, padding: "20px 28px", boxShadow: "0 12px 30px rgba(0,0,0,0.12)", transform: `translateX(${(1 - q) * 160}px)`, opacity: Math.min(1, q * 1.5) }}>
-                  <div style={{ width: 96, height: 96, borderRadius: 48, background: NARANJA, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{it.ico}</div>
-                  <div style={{ fontFamily: POP, fontWeight: 700, fontSize: 46, color: TINTA, lineHeight: 1.1, flex: 1 }}>{it.txt}</div>
-                  <Check p={entra(f, it.c + 6, 8)} s={52} />
-                </div>
-              );
-            })}
+    </AbsoluteFill>
+  );
+};
+
+/** hospital, escuelas y actividades: el mismo carrusel de fotos impresas del segundo 15, con el título de cada cosa encima */
+const CarruselZona: React.FC<{ f: number; hosp: number; esc: number; act: number; cle: number; cerca: number; fin: number }> = ({ f, hosp, esc, act, cle, cerca, fin }) => {
+  const fotos = [
+    { src: "stock/hospital-cc-1.jpg", a: hosp, giro: -4, pos: "50% 50%" },
+    { src: "stock/hospital-cc-2.jpg", a: cle, giro: 3, pos: "50% 50%" },
+    { src: "stock/escuela.jpg", a: esc, giro: -3, pos: "45% 50%" },
+    { src: "lennar/amenidades-piscina.jpg", a: act, giro: 4, pos: "45% 50%" },
+    { src: "lennar/club-piscina.jpg", a: Math.max(act + 14, cerca - 6), giro: -3, pos: "55% 60%" },
+  ];
+  const actual = fotos.reduce((k, x, i) => (f >= x.a ? i : k), 0);
+  const titulo = f < esc ? 0 : f < act ? 1 : 2;
+  const desde = [hosp, esc, act][titulo];
+  return (
+    <AbsoluteFill style={{ background: TINTA }}>
+      <Img src={staticFile(fotos[actual].src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(30px) brightness(0.6)", transform: "scale(1.25)" }} />
+      {fotos.map((foto, i) => {
+        if (f < foto.a || i < actual - 2) return null;
+        const p = muelle(f, foto.a, 14);
+        return (
+          <div key={foto.src} style={{ position: "absolute", left: 90, top: 610, width: 900, height: 600, background: "#FFF", padding: 16, boxShadow: "0 24px 60px rgba(0,0,0,0.45)",
+            transform: `translateY(${(1 - p) * 240}px) rotate(${foto.giro * (1 + (1 - p) * 3)}deg) scale(${1.2 - 0.2 * p})`, opacity: Math.min(1, p * 2) }}>
+            <Img src={staticFile(foto.src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: foto.pos, transform: `scale(${interpolate(f, [foto.a, fin], [1, 1.1], clamp)})` }} />
           </div>
-        </AbsoluteFill>
-      )}
-      {f >= act && (
-        <AbsoluteFill>
-          <Foto f={f} a={act} src="lennar/amenidades-piscina.jpg" pos="45% 50%" />
-          <div style={{ position: "absolute", top: 820, width: "100%", textAlign: "center" }}>
-            <div style={{ display: "inline-flex", width: 120, height: 120, borderRadius: 60, background: NARANJA, alignItems: "center", justifyContent: "center", transform: `scale(${muelle(f, act, 11)})` }}><IconoActividad /></div>
-            <Grande f={f} a={act + 2} size={110} style={{ marginTop: 14 }}>Actividades</Grande>
-            <div style={{ marginTop: 10 }}><Pastilla f={f} a={cue("cerca", 1, d) - 3} size={60}>Muy cerca</Pastilla></div>
-          </div>
-        </AbsoluteFill>
-      )}
+        );
+      })}
+      <div key={titulo} style={{ position: "absolute", top: 330, width: "100%", textAlign: "center" }}>
+        {titulo === 0 && (<><Grande f={f} a={desde + 2} size={140}>Hospital</Grande><div style={{ marginTop: 8 }}><Etiqueta f={f} a={cle} size={64}>Cleveland Clinic</Etiqueta></div></>)}
+        {titulo === 1 && (<><Grande f={f} a={desde + 2} size={140}>Escuelas</Grande><div style={{ marginTop: 8 }}><Etiqueta f={f} a={desde + 6} size={64}>públicas</Etiqueta></div></>)}
+        {titulo === 2 && (<><Grande f={f} a={desde + 2} size={120}>Actividades</Grande><div style={{ marginTop: 8 }}><Pastilla f={f} a={cerca} size={60}>Muy cerca</Pastilla></div></>)}
+      </div>
     </AbsoluteFill>
   );
 };
@@ -681,11 +668,10 @@ export default function Video() {
   const { f, cue } = useVoz();
   // 1:1 (1080×1080): el mismo vídeo, recortado de y 250 a 1330 del vertical, con el subtítulo más arriba
   const cuadrado = useVideoConfig().height === 1080;
-  // fondo claro detrás del subtítulo: el mapa de E2 y la lista de E3
+  // fondo claro detrás del subtítulo: el mapa de E2
   const e2 = fr(tramo("E2a").desde), e3 = fr(tramo("E3").desde);
   const mapa = [cue("en", 1, cue("miami-dade", 1, e2) + 1) - 3, cue("casa", 1, cue("en", 1, cue("miami-dade", 1, e2) + 1)) - 3];
-  const lista = [cue("escuelas", 1, e3) - 3, cue("actividades", 1, e3) - 3];
-  const claro = (f >= mapa[0] && f < mapa[1]) || (f >= lista[0] && f < lista[1]);
+  const claro = f >= mapa[0] && f < mapa[1];
   const escenas: Record<string, React.FC> = { E1, E2a, E2cta, E3, E4, E5 };
   return (
     <AbsoluteFill style={{ background: CREMA }}>
