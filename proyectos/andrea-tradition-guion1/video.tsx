@@ -216,6 +216,35 @@ const E1: React.FC = () => {
 };
 
 /** E2 (audio aparte): condo de Miami → mapa hasta Port St. Lucie → casa nueva con 3 hab · 2 baños · garaje 2 carros */
+/** fotos impresas de Miami que caen una sobre otra, rápido, sobre la misma foto desenfocada (referencia de la editora) */
+const FOTOS_MIAMI = [
+  { src: "stock/miami-brickell.jpg", pos: "62% 50%", giro: -4 },
+  { src: "stock/miami-condo-playa.jpg", pos: "50% 40%", giro: 5 },
+  { src: "stock/miami-downtown.jpg", pos: "50% 45%", giro: -6 },
+  { src: "stock/miami-paseo.jpg", pos: "70% 50%", giro: 4 },
+  { src: "stock/miami-noche.jpg", pos: "50% 50%", giro: -3 },
+];
+const PilaFotos: React.FC<{ f: number; ini: number; fin: number; zoom: number }> = ({ f, ini, fin, zoom }) => {
+  const paso = Math.max(9, Math.floor((fin - ini) / FOTOS_MIAMI.length));
+  const actual = Math.min(FOTOS_MIAMI.length - 1, Math.max(0, Math.floor((f - ini) / paso)));
+  return (
+    <AbsoluteFill style={{ background: TINTA }}>
+      <Img src={staticFile(FOTOS_MIAMI[actual].src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(28px) brightness(0.7)", transform: "scale(1.2)" }} />
+      {FOTOS_MIAMI.map((foto, i) => {
+        const a = ini + i * paso;
+        if (f < a || i < actual - 2) return null;
+        const p = muelle(f, a, 14);
+        return (
+          <div key={foto.src} style={{ position: "absolute", left: 90, top: 400, width: 900, height: 1180, background: "#FFF", padding: 18, boxShadow: "0 24px 60px rgba(0,0,0,0.45)",
+            transform: `translateY(${(1 - p) * 260}px) rotate(${foto.giro + (1 - p) * foto.giro * 3}deg) scale(${1.25 - 0.25 * p})`, opacity: Math.min(1, p * 2) }}>
+            <Img src={staticFile(foto.src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: foto.pos, transform: `scale(${i === actual ? zoom : 1})` }} />
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
 const E2a: React.FC = () => {
   const { f, cue } = useVoz();
   const t = tramo("E2a");
@@ -227,7 +256,7 @@ const E2a: React.FC = () => {
     <AbsoluteFill>
       {f < aMapa + 8 && (
         <AbsoluteFill style={{ opacity: interpolate(f, [aMapa, aMapa + 8], [1, 0], clamp) }}>
-          <Img src={staticFile("stock/miami-brickell.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "62% 50%", transform: `scale(${fotoZoom})` }} />
+          <PilaFotos f={f} ini={ini} fin={aMapa} zoom={fotoZoom} />
           <Velo />
           <div style={{ position: "absolute", top: 860, width: "100%", textAlign: "center" }}>
             <Pastilla f={f} a={cue("condo") - 3} size={44}>Un condo típico en</Pastilla>

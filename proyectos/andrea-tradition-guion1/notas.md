@@ -58,3 +58,5 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
   Collage de 3 fotos apiladas (estilo de su referencia) en «casa completamente nueva» y «varias propiedades»;
   piscina/amenidades en «actividades»; sala en «una casa que te encante». «Como Realtor» al empezar E4.
 - Las fotos de Lennar son del constructor: confirmar con el cliente que se pueden usar.
+- Título de arriba solo hasta 0:14 (pedido de la editora).
+- «Condo típico en Miami-Dade»: 5 fotos impresas que caen rápido una sobre otra (Brickell, condo en la playa, downtown, paseo en Brickell, South Beach de noche). Freepik, 4 más = 160 créditos con permiso. Atribución «Imagen de Freepik».
