@@ -70,7 +70,8 @@ const Toma: React.FC<{ t: Tramo; style?: React.CSSProperties; zoom?: number }> =
 const Titulo: React.FC<{ f: number }> = ({ f }) => {
   const lineas = ["¿Buscas casa en el sur de Florida,", "pero los precios de Miami te limitan?"];
   return (
-    <div style={{ position: "absolute", top: 286, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
+    // la editora: el título solo hasta 0:14, luego se va
+    <div style={{ position: "absolute", top: 286, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 6, opacity: interpolate(f, [fr(14) - 6, fr(14)], [1, 0], clamp), transform: `translateY(${interpolate(f, [fr(14) - 6, fr(14)], [0, -30], clamp)}px)` }}>
       {lineas.map((l, i) => {
         const p = entra(f, i * 4, 12);
         return (
@@ -653,7 +654,7 @@ export default function Video() {
           </Sequence>
         );
       })}
-      <Titulo f={f} />
+      {f < fr(14) && <Titulo f={f} />}
       <Subtitulo y={cuadrado ? 1205 : 1280} claro={claro} />
      </div>
     </AbsoluteFill>
