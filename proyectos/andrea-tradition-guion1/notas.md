@@ -73,3 +73,4 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 - Contraste en las tomas dentro de la casa (fuente 15.2–25.6 s y desde 40 s): curves S suave + eq contrast 1.06, saturation 1.04, gamma 0.97. Cocina del inicio y carrito sin tocar.
 - 1:1: fotos de Miami (0.56), hospital/escuela/actividades (0.85) y casas de E4 (0.6) encogidas; pastillas y botón final subidos, para no tapar el subtítulo. La vertical no cambia.
 - 1:1 adaptado (no recortado): collages de 3 casas pasan a 2 fotos; tarjetas de vídeo más arriba y cortas, enteras; subtítulo oscuro bajo ellas sobre el crema.
+- 1:1: títulos de E2cta/E4 y de casa nueva subidos (top 300-320), bloques casa nueva a 590, tarjetas a top 610 alto 520: todo visible y lejos del subtítulo.

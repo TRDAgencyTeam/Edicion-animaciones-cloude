@@ -331,6 +331,7 @@ const Pin: React.FC<{ x: number; y: number; f: number; a: number; texto: string;
 /** casa nueva: la casa modelo donde grabó Andrea, y lo que trae, contado en su palabra */
 const CasaNueva: React.FC<{ f: number; a: number }> = ({ f, a }) => {
   const { cue } = useVoz();
+  const cuad = useCuad();
   const p = entra(f, a, 10);
   const datos = [
     { n: "3", txt: "habitaciones", icono: <IconoCama />, c: cue("habitaciones") },
@@ -342,11 +343,11 @@ const CasaNueva: React.FC<{ f: number; a: number }> = ({ f, a }) => {
       {/* casas nuevas de Port St. Lucie (Lennar): por fuera con su garaje, y por dentro */}
       <Collage f={f} fotos={["exterior-garaje", "sala-1", "sala-comedor"]} en={[a, a + 6, a + 12]} oscuro={0.18} />
       <Velo />
-      <div style={{ position: "absolute", top: 470, width: "100%", textAlign: "center" }}>
+      <div style={{ position: "absolute", top: cuad ? 320 : 470, width: "100%", textAlign: "center" }}>
         <Pastilla f={f} a={a + 2} size={44}>Casa completamente</Pastilla>
         <Grande f={f} a={cue("nueva") - 3} size={150} style={{ marginTop: 14 }}>Nueva</Grande>
       </div>
-      <div style={{ position: "absolute", top: 770, left: 90, right: 90, display: "flex", flexDirection: "column", gap: 22 }}>
+      <div style={{ position: "absolute", top: cuad ? 590 : 770, left: 90, right: 90, display: "flex", flexDirection: "column", gap: cuad ? 16 : 22 }}>
         {datos.map((d) => {
           const q = muelle(f, d.c - 3, 13);
           return (
@@ -382,7 +383,7 @@ const IconoCarro = () => (
 const Tarjeta: React.FC<{ t: Tramo; f: number; a: number; top?: number; alto?: number; pos?: string; zoom?: number }> = ({ t, f, a, top = 720, alto = 700, pos = "50% 35%", zoom = 1 }) => {
   const p = muelle(f, a, 15);
   // 1:1: la tarjeta sube un poco y se acorta para que se vea entera, con su borde naranja
-  if (useVideoConfig().height === 1080) { top -= 80; alto = Math.min(alto, 1165 - top); }
+  if (useVideoConfig().height === 1080) { top = 610; alto = 520; } // 1:1: entre el título (arriba) y el subtítulo
   return (
     <div style={{ position: "absolute", left: 110, width: 860, top, height: alto, transform: `translateY(${(1 - p) * 140}px) scale(${interpolate(p, [0, 1], [0.92, 1])})`, opacity: Math.min(1, p * 1.5) }}>
       <div style={{ position: "absolute", inset: 0, transform: "translate(18px, 18px)", borderRadius: 34, border: `6px solid ${NARANJA}` }} />
@@ -438,6 +439,7 @@ const Etiqueta: React.FC<{ f: number; a: number; children: React.ReactNode; size
 /** E2, llamada a la acción a mitad: fondo crema, Andrea en tarjeta, el móvil y «Agenda una llamada conmigo» */
 const E2cta: React.FC = () => {
   const { f, cue } = useVoz();
+  const cuad = useCuad();
   const t = tramo("E2cta");
   const d = fr(t.desde);
   const ag = cue("agenda", 1, d);
@@ -445,7 +447,7 @@ const E2cta: React.FC = () => {
   return (
     <AbsoluteFill>
       <Fondo f={f} />
-      <div style={{ position: "absolute", top: 462, width: "100%", textAlign: "center" }}>
+      <div style={{ position: "absolute", top: cuad ? 300 : 462, width: "100%", textAlign: "center" }}>
         {f < ag - 3 ? (
           <div style={{ opacity: interpolate(f, [ag - 8, ag - 3], [1, 0], clamp) }}>
             <Grande f={f} a={d + 4} size={74} color={TINTA}>¿Explorando</Grande>
@@ -605,7 +607,7 @@ const E4: React.FC = () => {
   return (
     <AbsoluteFill>
       <Fondo f={f} />
-      <div style={{ position: "absolute", top: 465, width: "100%", textAlign: "center" }}>
+      <div style={{ position: "absolute", top: cuad ? 300 : 465, width: "100%", textAlign: "center" }}>
         {f < cue("encontrar", 1, d) - 3 ? (
           <div>
             <Grande f={f} a={d + 3} size={92} color={TINTA}>Como</Grande>
