@@ -556,10 +556,29 @@ const E4: React.FC = () => {
   if (f >= enc && f < pagar)
     return (
       <AbsoluteFill>
-        <Foto f={f} a={enc} src="lennar/sala-2.jpg" pos="40% 50%" />
-        <div style={{ position: "absolute", top: 860, width: "100%", textAlign: "center" }}>
+        {/* cuatro casas de Lennar superpuestas como fotos con marco negro (referencia de la editora) */}
+        <AbsoluteFill style={{ background: "#16120F" }}>
+          <Img src={staticFile("lennar/sala-2.jpg")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(36px) brightness(0.32)", transform: "scale(1.25)" }} />
+        </AbsoluteFill>
+        {[
+          { src: "sala-2", x: 130, y: 730, w: 440, h: 430 },
+          { src: "exterior-riviera", x: 420, y: 570, w: 470, h: 450 },
+          { src: "comedor-sala", x: 470, y: 920, w: 470, h: 460 },
+          { src: "sala-1", x: 230, y: 1120, w: 510, h: 500 },
+        ].map((c, i) => {
+          const a = enc + 2 + i * 7;
+          if (f < a) return null;
+          const p = muelle(f, a, 13);
+          return (
+            <div key={c.src} style={{ position: "absolute", left: c.x, top: c.y, width: c.w, height: c.h, background: "#0B0B0B", padding: 14, boxShadow: "0 18px 50px rgba(0,0,0,0.6)",
+              transform: `translateY(${(1 - p) * 120}px) scale(${1.15 - 0.15 * p})`, opacity: Math.min(1, p * 2) }}>
+              <Img src={staticFile(`lennar/${c.src}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [a, pagar], [1, 1.1], clamp)})` }} />
+            </div>
+          );
+        })}
+        <div style={{ position: "absolute", top: 290, width: "100%", textAlign: "center" }}>
           <Pastilla f={f} a={enc + 2} size={46}>Una casa que te</Pastilla>
-          <Grande f={f} a={cue("encante", 1, d) - 3} size={140} style={{ marginTop: 14 }}>Encante</Grande>
+          <Grande f={f} a={cue("encante", 1, d) - 3} size={130} style={{ marginTop: 10 }}>Encante</Grande>
         </div>
       </AbsoluteFill>
     );
@@ -640,13 +659,13 @@ const E5: React.FC = () => {
           <div style={{ position: "absolute", top: 470, right: 120 }}>
             <IconoAros f={f} a={toca} size={130}><IconoMovil s={64} /></IconoAros>
           </div>
-          <div style={{ position: "absolute", top: 1010, width: "100%", display: "flex", justifyContent: "center" }}>
+          <div style={{ position: "absolute", top: 1135, width: "100%", display: "flex", justifyContent: "center" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 18, background: "#FFF", borderRadius: 60, padding: "18px 40px 18px 24px", boxShadow: "0 14px 34px rgba(0,0,0,0.3)", transform: `scale(${muelle(f, cue("agenda", 1, d) - 3, 11)})` }}>
               <IconoCalendario s={56} />
               <span style={{ fontFamily: POP, fontWeight: 800, fontSize: 50, color: TINTA, textTransform: "uppercase" }}>Agenda una llamada</span>
             </div>
           </div>
-          <div style={{ position: "absolute", top: 1130, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", opacity: entra(f, toca, 8) }}>
+          <div style={{ position: "absolute", top: 945, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", opacity: entra(f, toca, 8) }}>
             {[0, 1, 2].map((i) => {
               const ola = (Math.sin((f - toca) / 5 - i * 0.9) + 1) / 2;
               return (

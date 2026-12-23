@@ -62,3 +62,5 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 - «Condo típico en Miami-Dade»: 5 fotos impresas que caen rápido una sobre otra (Brickell, condo en la playa, downtown, paseo en Brickell, South Beach de noche). Freepik, 4 más = 160 créditos con permiso. Atribución «Imagen de Freepik».
 - Hospital: fotos del Cleveland Clinic que mandó la editora (pequeñas, 515 y 679 px de ancho) como fotos impresas sobre fondo desenfocado. Ojo: parecen del campus principal en Cleveland (Ohio), no del de Tradition.
 - Hospital, escuelas y actividades: un solo carrusel de fotos impresas como el del segundo 15 (hospital: fotos de la editora; escuela: foto de la editora; actividades: Lennar).
+- «Una casa que te encante»: texto arriba y 4 fotos de Lennar superpuestas con marco negro (referencia de la editora).
+- Cierre: flechas arriba y botón «Agenda una llamada» debajo (Andrea dice «toca el botón de abajo»).
