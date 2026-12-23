@@ -1,0 +1,32 @@
+  0.00 s  musica        música de fondo muy bajita, pedida por la editora
+  2.37 s  pop2          sale la pastilla «Sur de Florida»
+ 11.44 s  pop1          «Amplía la zona»
+ 14.66 s  foto1         cae la foto 1 de Miami-Dade
+ 15.29 s  foto2         cae la foto 2 de Miami-Dade
+ 15.93 s  foto3         cae la foto 3 de Miami-Dade
+ 16.56 s  foto1         cae la foto 4 de Miami-Dade
+ 17.19 s  foto2         cae la foto 5 de Miami-Dade
+ 18.25 s  whoosh        la ruta naranja sube de Miami-Dade a Port St. Lucie
+ 20.92 s  pop2          «Nueva»
+ 21.67 s  pop1          entra la tarjeta 3 habitaciones
+ 22.73 s  pop1          entra la tarjeta 2 baños
+ 24.31 s  pop1          entra la tarjeta 2 carros
+ 29.29 s  ding1         «Agenda una llamada» con el móvil
+ 35.24 s  foto2         collage de varias propiedades
+ 40.88 s  foto1         cae la foto de hospital 1
+ 41.63 s  foto3         cae la foto de hospital 2
+ 42.64 s  foto2         cae la foto de escuela
+ 43.76 s  foto1         cae la foto de actividades 1
+ 46.44 s  foto3         cae la foto de actividades 2
+ 49.92 s  foto2         cae la foto 1 del collage de casas
+ 50.15 s  foto1         cae la foto 2 del collage de casas
+ 50.38 s  foto3         cae la foto 3 del collage de casas
+ 50.62 s  foto2         cae la foto 4 del collage de casas
+ 58.25 s  ding2         check de hipoteca
+ 59.23 s  ding2         check de impuestos
+ 60.13 s  ding2         check de seguro
+ 60.73 s  ding2         check de HOA
+ 61.73 s  ding2         check de CDD
+ 65.89 s  pop2          «¿Cuánto pagarías?»
+ 68.95 s  pop1          «Antes de renunciar»
+ 74.39 s  clic          aparece el botón «Agenda una llamada»

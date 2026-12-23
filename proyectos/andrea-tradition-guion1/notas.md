@@ -64,3 +64,6 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 - Hospital, escuelas y actividades: un solo carrusel de fotos impresas como el del segundo 15 (hospital: fotos de la editora; escuela: foto de la editora; actividades: Lennar).
 - «Una casa que te encante»: texto arriba y 4 fotos de Lennar superpuestas con marco negro (referencia de la editora).
 - Cierre: flechas arriba y botón «Agenda una llamada» debajo (Andrea dice «toca el botón de abajo»).
+
+## Sonido
+- Música: Magnific (Lyria 3 Pro, 160 créditos), a -24 dB respecto a la voz. Efectos: Magnific (ElevenLabs, 5 créditos cada uno) + whoosh de Remotion. Lista y porqué en efectos.json / efectos.txt.

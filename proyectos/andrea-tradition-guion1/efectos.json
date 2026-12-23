@@ -1,0 +1,244 @@
+[
+ {
+  "sonido": "musica",
+  "en": 0,
+  "parte": "ataque",
+  "db": -24,
+  "por": "música de fondo muy bajita, pedida por la editora",
+  "dura": 81.2,
+  "limpio": false
+ },
+ {
+  "sonido": "pop2",
+  "en": 2.38,
+  "parte": "ataque",
+  "db": -16,
+  "por": "sale la pastilla «Sur de Florida»"
+ },
+ {
+  "sonido": "pop1",
+  "en": 11.45,
+  "parte": "ataque",
+  "db": -15,
+  "por": "«Amplía la zona»",
+  "semitonos": 1
+ },
+ {
+  "sonido": "foto1",
+  "en": 14.67,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto 1 de Miami-Dade"
+ },
+ {
+  "sonido": "foto2",
+  "en": 15.3,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto 2 de Miami-Dade",
+  "semitonos": 1
+ },
+ {
+  "sonido": "foto3",
+  "en": 15.94,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto 3 de Miami-Dade",
+  "semitonos": -1
+ },
+ {
+  "sonido": "foto1",
+  "en": 16.57,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto 4 de Miami-Dade",
+  "semitonos": 2
+ },
+ {
+  "sonido": "foto2",
+  "en": 17.2,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto 5 de Miami-Dade"
+ },
+ {
+  "sonido": "whoosh",
+  "en": 18.3,
+  "parte": "pico",
+  "db": -18,
+  "por": "la ruta naranja sube de Miami-Dade a Port St. Lucie"
+ },
+ {
+  "sonido": "pop2",
+  "en": 20.93,
+  "parte": "ataque",
+  "db": -16,
+  "por": "«Nueva»"
+ },
+ {
+  "sonido": "pop1",
+  "en": 21.68,
+  "parte": "ataque",
+  "db": -17,
+  "por": "entra la tarjeta 3 habitaciones"
+ },
+ {
+  "sonido": "pop1",
+  "en": 22.74,
+  "parte": "ataque",
+  "db": -17,
+  "por": "entra la tarjeta 2 baños",
+  "semitonos": 2
+ },
+ {
+  "sonido": "pop1",
+  "en": 24.32,
+  "parte": "ataque",
+  "db": -17,
+  "por": "entra la tarjeta 2 carros",
+  "semitonos": 4
+ },
+ {
+  "sonido": "ding1",
+  "en": 29.3,
+  "parte": "ataque",
+  "db": -15,
+  "por": "«Agenda una llamada» con el móvil"
+ },
+ {
+  "sonido": "foto2",
+  "en": 35.25,
+  "parte": "ataque",
+  "db": -15,
+  "por": "collage de varias propiedades"
+ },
+ {
+  "sonido": "foto1",
+  "en": 40.89,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto de hospital 1"
+ },
+ {
+  "sonido": "foto3",
+  "en": 41.64,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto de hospital 2",
+  "semitonos": 1
+ },
+ {
+  "sonido": "foto2",
+  "en": 42.65,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto de escuela",
+  "semitonos": -1
+ },
+ {
+  "sonido": "foto1",
+  "en": 43.77,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto de actividades 1",
+  "semitonos": 2
+ },
+ {
+  "sonido": "foto3",
+  "en": 46.45,
+  "parte": "ataque",
+  "db": -14,
+  "por": "cae la foto de actividades 2"
+ },
+ {
+  "sonido": "foto2",
+  "en": 49.93,
+  "parte": "ataque",
+  "db": -15,
+  "por": "cae la foto 1 del collage de casas"
+ },
+ {
+  "sonido": "foto1",
+  "en": 50.16,
+  "parte": "ataque",
+  "db": -15,
+  "por": "cae la foto 2 del collage de casas",
+  "semitonos": 2
+ },
+ {
+  "sonido": "foto3",
+  "en": 50.39,
+  "parte": "ataque",
+  "db": -15,
+  "por": "cae la foto 3 del collage de casas",
+  "semitonos": -1
+ },
+ {
+  "sonido": "foto2",
+  "en": 50.63,
+  "parte": "ataque",
+  "db": -15,
+  "por": "cae la foto 4 del collage de casas",
+  "semitonos": 1
+ },
+ {
+  "sonido": "ding2",
+  "en": 58.26,
+  "parte": "ataque",
+  "db": -17,
+  "por": "check de hipoteca"
+ },
+ {
+  "sonido": "ding2",
+  "en": 59.24,
+  "parte": "ataque",
+  "db": -17,
+  "por": "check de impuestos",
+  "semitonos": 1
+ },
+ {
+  "sonido": "ding2",
+  "en": 60.14,
+  "parte": "ataque",
+  "db": -17,
+  "por": "check de seguro",
+  "semitonos": 2
+ },
+ {
+  "sonido": "ding2",
+  "en": 60.74,
+  "parte": "ataque",
+  "db": -17,
+  "por": "check de HOA",
+  "semitonos": 3
+ },
+ {
+  "sonido": "ding2",
+  "en": 61.74,
+  "parte": "ataque",
+  "db": -17,
+  "por": "check de CDD",
+  "semitonos": 4
+ },
+ {
+  "sonido": "pop2",
+  "en": 65.9,
+  "parte": "ataque",
+  "db": -16,
+  "por": "«¿Cuánto pagarías?»"
+ },
+ {
+  "sonido": "pop1",
+  "en": 68.96,
+  "parte": "ataque",
+  "db": -16,
+  "por": "«Antes de renunciar»"
+ },
+ {
+  "sonido": "clic",
+  "en": 74.4,
+  "parte": "ataque",
+  "db": -12,
+  "por": "aparece el botón «Agenda una llamada»"
+ }
+]
