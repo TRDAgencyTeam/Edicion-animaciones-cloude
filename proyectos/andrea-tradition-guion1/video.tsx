@@ -160,21 +160,26 @@ const Velo: React.FC = () => (
 );
 
 /** collage vertical de tres fotos a lo ancho, que entran una a una (estilo de la referencia que mandó la editora) */
-const Collage: React.FC<{ f: number; fotos: string[]; en: number[]; oscuro?: number }> = ({ f, fotos, en, oscuro = 0 }) => (
+const Collage: React.FC<{ f: number; fotos: string[]; en: number[]; oscuro?: number }> = ({ f, fotos: todas, en, oscuro = 0 }) => {
+  // 1:1 (la editora): no recortar la tercera casa; solo dos fotos que llenan lo que se ve (y 250 a 1330)
+  const cuad = useCuad();
+  const fotos = cuad ? todas.slice(0, 2) : todas;
+  const [y0, paso, alto] = cuad ? [250, 544, 536] : [0, 643, 634];
+  return (
   <AbsoluteFill style={{ background: "#FFF" }}>
     <Img src={staticFile(`lennar/${fotos[0]}.jpg`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(30px) brightness(0.8)", transform: "scale(1.2)" }} />
     {fotos.map((foto, i) => {
       const p = muelle(f, en[i], 16);
       const lado = i % 2 === 0 ? -1 : 1;
       return (
-        <div key={foto} style={{ position: "absolute", left: 0, top: i * 643, width: 1080, height: 634, overflow: "hidden", opacity: Math.min(1, p * 1.6), transform: `translateX(${(1 - p) * lado * 160}px)` }}>
+        <div key={foto} style={{ position: "absolute", left: 0, top: y0 + i * paso, width: 1080, height: alto, overflow: "hidden", opacity: Math.min(1, p * 1.6), transform: `translateX(${(1 - p) * lado * 160}px)` }}>
           <Img src={staticFile(`lennar/${foto}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [en[i], en[i] + 180], [1.04, 1.14], clamp)})` }} />
         </div>
       );
     })}
     {oscuro > 0 && <AbsoluteFill style={{ background: `rgba(0,0,0,${oscuro})` }} />}
-  </AbsoluteFill>
-);
+  </AbsoluteFill>);
+};
 
 /** foto a pantalla completa que entra con un fundido y se acerca despacio */
 const Foto: React.FC<{ f: number; a: number; src: string; pos?: string }> = ({ f, a, src, pos = "50% 50%" }) => (
@@ -376,7 +381,8 @@ const IconoCarro = () => (
 /** Andrea dentro de una tarjeta blanca con el borde naranja desplazado (como en el Guion 2) */
 const Tarjeta: React.FC<{ t: Tramo; f: number; a: number; top?: number; alto?: number; pos?: string; zoom?: number }> = ({ t, f, a, top = 720, alto = 700, pos = "50% 35%", zoom = 1 }) => {
   const p = muelle(f, a, 15);
-  if (useVideoConfig().height === 1080) alto = Math.min(alto, 1300 - top);
+  // 1:1: la tarjeta sube un poco y se acorta para que se vea entera, con su borde naranja
+  if (useVideoConfig().height === 1080) { top -= 80; alto = Math.min(alto, 1165 - top); }
   return (
     <div style={{ position: "absolute", left: 110, width: 860, top, height: alto, transform: `translateY(${(1 - p) * 140}px) scale(${interpolate(p, [0, 1], [0.92, 1])})`, opacity: Math.min(1, p * 1.5) }}>
       <div style={{ position: "absolute", inset: 0, transform: "translate(18px, 18px)", borderRadius: 34, border: `6px solid ${NARANJA}` }} />
@@ -702,7 +708,10 @@ export default function Video() {
   // fondo claro detrás del subtítulo: el mapa de E2
   const e2 = fr(tramo("E2a").desde), e3 = fr(tramo("E3").desde);
   const mapa = [cue("en", 1, cue("miami-dade", 1, e2) + 1) - 3, cue("casa", 1, cue("en", 1, cue("miami-dade", 1, e2) + 1)) - 3];
-  const claro = f >= mapa[0] && f < mapa[1];
+  // 1:1: el subtítulo queda debajo de la tarjeta, sobre el fondo crema, así que va oscuro
+  const t2 = tramo("E2cta"), t4 = tramo("E4"), e4 = fr(t4.desde);
+  const enTarjeta = (f >= fr(t2.desde) && f < fr(t2.desde + t2.dur)) || (f >= e4 && f < fr(t4.desde + t4.dur) && !(f >= cue("encontrar", 1, e4) - 3 && f < cue("pagar", 1, e4) - 3));
+  const claro = (f >= mapa[0] && f < mapa[1]) || (cuadrado && enTarjeta);
   const escenas: Record<string, React.FC> = { E1, E2a, E2cta, E3, E4, E5 };
   return (
     <AbsoluteFill style={{ background: CREMA }}>
