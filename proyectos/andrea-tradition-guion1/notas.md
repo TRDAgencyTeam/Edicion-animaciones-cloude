@@ -69,3 +69,4 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 - Música: Magnific (Lyria 3 Pro, 160 créditos), a -24 dB respecto a la voz. Efectos: Magnific (ElevenLabs, 5 créditos cada uno) + whoosh de Remotion. Lista y porqué en efectos.json / efectos.txt.
 - Sonido v2: la editora no quiso la música ni los efectos de Magnific. Música gratis «Werq» de Kevin MacLeod (CC BY 4.0, incompetech.com; hay que nombrarlo), desde su segundo 20. Golpe sintetizado con ffmpeg + whoosh de Remotion en cada texto importante.
 - Sonido v3: fotos con obturador moderno (Remotion), textos importantes y botones con látigo (whip, Remotion). Elegido por la editora.
+- Ronda: subtítulos en letra normal (no cursiva), cortos de una línea (subtitulos.txt); quitado el icono del móvil en 1:16; fundido de 14 fotogramas entre E2cta y E3 (0:33); obturador también en hospital, escuela y actividades.

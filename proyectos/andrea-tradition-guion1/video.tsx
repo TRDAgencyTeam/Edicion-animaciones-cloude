@@ -19,6 +19,7 @@ const NARANJA_OSC = "#C4520F";
 const CREMA = "#F7F3EE";
 const TINTA = "#1A1A1A";
 const FPS = 30;
+const FUNDE = 14; // fotogramas del fundido entre E2cta y E3
 
 type Tramo = { escena: string; fuente: string; desde: number; dur: number; en: number };
 const TRAMOS = (montaje as { tramos: Tramo[] }).tramos;
@@ -91,7 +92,7 @@ const Titulo: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-/** subtítulo: blanco en cursiva, palabra a palabra, con sombra para que se lea sobre cualquier fondo */
+/** subtítulo: blanco en letra normal (no cursiva), un bloque corto por línea, palabra a palabra, con sombra para que se lea sobre cualquier fondo */
 const Subtitulo: React.FC<{ y: number; claro?: boolean }> = ({ y, claro }) => {
   const { f, palabras, bloques } = useVoz();
   const b = bloques.find((x) => f >= x.desde && f < x.hasta);
@@ -99,8 +100,8 @@ const Subtitulo: React.FC<{ y: number; claro?: boolean }> = ({ y, claro }) => {
   return (
     <div
       style={{
-        position: "absolute", top: y, left: 120, right: 120, textAlign: "center", fontFamily: POP, fontStyle: "italic",
-        fontWeight: 600, fontSize: 50, lineHeight: 1.2, color: claro ? TINTA : "#FFFFFF",
+        position: "absolute", top: y, left: 90, right: 90, textAlign: "center", fontFamily: POP, fontStyle: "normal",
+        fontWeight: 500, fontSize: 50, lineHeight: 1.2, color: claro ? TINTA : "#FFFFFF",
         textShadow: claro ? "0 0 12px rgba(255,255,255,0.9)" : "0 2px 6px rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.35)",
       }}
     >
@@ -656,9 +657,6 @@ const E5: React.FC = () => {
         </div>
       ) : (
         <>
-          <div style={{ position: "absolute", top: 470, right: 120 }}>
-            <IconoAros f={f} a={toca} size={130}><IconoMovil s={64} /></IconoAros>
-          </div>
           <div style={{ position: "absolute", top: 1135, width: "100%", display: "flex", justifyContent: "center" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 18, background: "#FFF", borderRadius: 60, padding: "18px 40px 18px 24px", boxShadow: "0 14px 34px rgba(0,0,0,0.3)", transform: `scale(${muelle(f, cue("agenda", 1, d) - 3, 11)})` }}>
               <IconoCalendario s={56} />
@@ -697,9 +695,15 @@ export default function Video() {
      <div style={{ position: "absolute", left: 0, top: cuadrado ? -250 : 0, width: 1080, height: 1920 }}>
       {TRAMOS.map((t) => {
         const C = escenas[t.escena];
+        // la editora: el salto de 0:33 (E2cta → E3) muy brusco; E2cta sigue debajo y E3 entra con un fundido suave
+        const extra = t.escena === "E2cta" ? FUNDE : 0;
+        const funde = t.escena === "E3";
+        const a = fr(t.desde);
         return (
-          <Sequence key={t.escena} from={fr(t.desde)} durationInFrames={fr(t.dur)}>
-            {C ? <C /> : <Provisional t={t} />}
+          <Sequence key={t.escena} from={a} durationInFrames={fr(t.dur) + extra}>
+            <AbsoluteFill style={funde ? { opacity: interpolate(f, [a, a + FUNDE], [0, 1], clamp), filter: `blur(${interpolate(f, [a, a + FUNDE], [8, 0], clamp)}px)` } : undefined}>
+              {C ? <C /> : <Provisional t={t} />}
+            </AbsoluteFill>
           </Sequence>
         );
       })}

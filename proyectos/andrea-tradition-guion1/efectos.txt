@@ -16,9 +16,12 @@
  35.07 s  whip          entra «Varias propiedades»
  38.25 s  whip          entra «Precios muy atractivos»
  40.76 s  whip          entra «Hospital»
+ 40.87 s  shutter-modern  cae la foto de hospital 1 (como en 0:15)
  41.63 s  shutter-modern  cae la foto de hospital 2
  42.54 s  whip          entra «Escuelas»
+ 42.63 s  shutter-modern  cae la foto de escuela (como en 0:15)
  43.66 s  whip          entra «Actividades»
+ 43.75 s  shutter-modern  cae la foto de actividades 1 (como en 0:15)
  46.44 s  shutter-modern  cae la foto de actividades 2
  49.92 s  shutter-modern  cae la foto 1 del collage de casas
  50.15 s  shutter-modern  cae la foto 2 del collage de casas

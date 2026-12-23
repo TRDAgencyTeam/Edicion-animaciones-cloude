@@ -9,6 +9,22 @@
   "por": "música movida de fondo (Werq, Kevin MacLeod), elegida por la editora"
  },
  {
+  "sonido": "whip",
+  "en": 2.31,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": 0,
+  "por": "entra «Sur de Florida»"
+ },
+ {
+  "sonido": "whip",
+  "en": 11.37,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": -1,
+  "por": "entra «Amplía la zona»"
+ },
+ {
   "sonido": "shutter-modern",
   "en": 14.67,
   "parte": "ataque",
@@ -40,6 +56,14 @@
   "semitonos": 2
  },
  {
+  "sonido": "whip",
+  "en": 16.92,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": 1,
+  "por": "entra «Miami-Dade»"
+ },
+ {
   "sonido": "shutter-modern",
   "en": 17.2,
   "parte": "ataque",
@@ -52,6 +76,14 @@
   "parte": "pico",
   "db": -20,
   "por": "la ruta naranja sube de Miami-Dade a Port St. Lucie"
+ },
+ {
+  "sonido": "whip",
+  "en": 20.86,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": 0,
+  "por": "entra «Nueva»"
  },
  {
   "sonido": "whip",
@@ -77,12 +109,84 @@
   "semitonos": 4
  },
  {
+  "sonido": "whip",
+  "en": 29.21,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": -2,
+  "por": "entra «Agenda una llamada»"
+ },
+ {
+  "sonido": "whip",
+  "en": 35.12,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": 1,
+  "por": "entra «Varias propiedades»"
+ },
+ {
+  "sonido": "whip",
+  "en": 38.3,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": 0,
+  "por": "entra «Precios muy atractivos»"
+ },
+ {
+  "sonido": "whip",
+  "en": 40.82,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": -1,
+  "por": "entra «Hospital»"
+ },
+ {
+  "sonido": "shutter-modern",
+  "en": 40.88,
+  "parte": "ataque",
+  "db": -15,
+  "semitonos": -1,
+  "por": "cae la foto de hospital 1 (como en 0:15)"
+ },
+ {
   "sonido": "shutter-modern",
   "en": 41.64,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto de hospital 2",
   "semitonos": 1
+ },
+ {
+  "sonido": "whip",
+  "en": 42.59,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": 1,
+  "por": "entra «Escuelas»"
+ },
+ {
+  "sonido": "shutter-modern",
+  "en": 42.64,
+  "parte": "ataque",
+  "db": -15,
+  "semitonos": 1,
+  "por": "cae la foto de escuela (como en 0:15)"
+ },
+ {
+  "sonido": "whip",
+  "en": 43.71,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": 2,
+  "por": "entra «Actividades»"
+ },
+ {
+  "sonido": "shutter-modern",
+  "en": 43.76,
+  "parte": "ataque",
+  "db": -15,
+  "semitonos": 2,
+  "por": "cae la foto de actividades 1 (como en 0:15)"
  },
  {
   "sonido": "shutter-modern",
@@ -123,6 +227,22 @@
   "semitonos": 1
  },
  {
+  "sonido": "whip",
+  "en": 51.15,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": 0,
+  "por": "entra «Encante»"
+ },
+ {
+  "sonido": "whip",
+  "en": 56.45,
+  "parte": "pico",
+  "db": -9,
+  "semitonos": -1,
+  "por": "entra «Revisamos todo»"
+ },
+ {
   "sonido": "ding2",
   "en": 58.26,
   "parte": "ataque",
@@ -160,102 +280,6 @@
   "db": -19,
   "por": "check de CDD",
   "semitonos": 4
- },
- {
-  "sonido": "whip",
-  "en": 2.31,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": 0,
-  "por": "entra «Sur de Florida»"
- },
- {
-  "sonido": "whip",
-  "en": 11.37,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": -1,
-  "por": "entra «Amplía la zona»"
- },
- {
-  "sonido": "whip",
-  "en": 16.92,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": 1,
-  "por": "entra «Miami-Dade»"
- },
- {
-  "sonido": "whip",
-  "en": 20.86,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": 0,
-  "por": "entra «Nueva»"
- },
- {
-  "sonido": "whip",
-  "en": 29.21,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": -2,
-  "por": "entra «Agenda una llamada»"
- },
- {
-  "sonido": "whip",
-  "en": 35.12,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": 1,
-  "por": "entra «Varias propiedades»"
- },
- {
-  "sonido": "whip",
-  "en": 38.3,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": 0,
-  "por": "entra «Precios muy atractivos»"
- },
- {
-  "sonido": "whip",
-  "en": 40.82,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": -1,
-  "por": "entra «Hospital»"
- },
- {
-  "sonido": "whip",
-  "en": 42.59,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": 1,
-  "por": "entra «Escuelas»"
- },
- {
-  "sonido": "whip",
-  "en": 43.71,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": 2,
-  "por": "entra «Actividades»"
- },
- {
-  "sonido": "whip",
-  "en": 51.15,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": 0,
-  "por": "entra «Encante»"
- },
- {
-  "sonido": "whip",
-  "en": 56.45,
-  "parte": "pico",
-  "db": -9,
-  "semitonos": -1,
-  "por": "entra «Revisamos todo»"
  },
  {
   "sonido": "whip",
