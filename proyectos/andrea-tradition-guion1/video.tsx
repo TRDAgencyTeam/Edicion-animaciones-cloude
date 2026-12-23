@@ -19,6 +19,9 @@ const NARANJA_OSC = "#C4520F";
 const CREMA = "#F7F3EE";
 const TINTA = "#1A1A1A";
 const FPS = 30;
+// 1:1: el vídeo se recorta de y 250 a 1330; los grupos de fotos se encogen para no tapar el subtítulo
+const useCuad = () => useVideoConfig().height === 1080;
+const encoge = (cuad: boolean, s: number, y: number): React.CSSProperties | undefined => (cuad ? { transform: `scale(${s})`, transformOrigin: `540px ${y}px` } : undefined);
 const FUNDE = 14; // fotogramas del fundido entre E2cta y E3
 
 type Tramo = { escena: string; fuente: string; desde: number; dur: number; en: number };
@@ -228,9 +231,11 @@ const FOTOS_MIAMI = [
 const PilaFotos: React.FC<{ f: number; ini: number; fin: number; zoom: number }> = ({ f, ini, fin, zoom }) => {
   const paso = Math.max(9, Math.floor((fin - ini) / FOTOS_MIAMI.length));
   const actual = Math.min(FOTOS_MIAMI.length - 1, Math.max(0, Math.floor((f - ini) / paso)));
+  const cuad = useCuad();
   return (
     <AbsoluteFill style={{ background: TINTA }}>
       <Img src={staticFile(FOTOS_MIAMI[actual].src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(28px) brightness(0.7)", transform: "scale(1.2)" }} />
+      <AbsoluteFill style={encoge(cuad, 0.56, 560)}>
       {FOTOS_MIAMI.map((foto, i) => {
         const a = ini + i * paso;
         if (f < a || i < actual - 2) return null;
@@ -242,6 +247,7 @@ const PilaFotos: React.FC<{ f: number; ini: number; fin: number; zoom: number }>
           </div>
         );
       })}
+      </AbsoluteFill>
     </AbsoluteFill>
   );
 };
@@ -460,6 +466,7 @@ const E2cta: React.FC = () => {
 /** E3, el carrito de golf: «precios muy atractivos» y lo que hay muy cerca (hospital, escuelas, actividades) */
 const E3: React.FC = () => {
   const { f, cue } = useVoz();
+  const cuad = useCuad();
   const t = tramo("E3");
   const d = fr(t.desde);
   const hosp = cue("hospital", 1, d) - 3;
@@ -483,7 +490,7 @@ const E3: React.FC = () => {
                   <Collage f={f} fotos={["exterior-2pisos", "exterior-riviera", "exterior-verde"]} en={[cue("varias", 1, d) - 3, cue("varias", 1, d) + 3, cue("varias", 1, d) + 9]} oscuro={0.12} />
                 </AbsoluteFill>
               )}
-              <div style={{ position: "absolute", top: 1150, width: "100%", textAlign: "center" }}>
+              <div style={{ position: "absolute", top: cuad ? 1040 : 1150, width: "100%", textAlign: "center" }}>
                 <Pastilla f={f} a={cue("varias", 1, d) - 2} size={54}>Varias propiedades</Pastilla>
               </div>
             </>
@@ -516,9 +523,11 @@ const CarruselZona: React.FC<{ f: number; hosp: number; esc: number; act: number
   const actual = fotos.reduce((k, x, i) => (f >= x.a ? i : k), 0);
   const titulo = f < esc ? 0 : f < act ? 1 : 2;
   const desde = [hosp, esc, act][titulo];
+  const cuad = useCuad();
   return (
     <AbsoluteFill style={{ background: TINTA }}>
       <Img src={staticFile(fotos[actual].src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(30px) brightness(0.6)", transform: "scale(1.25)" }} />
+      <AbsoluteFill style={encoge(cuad, 0.85, 610)}>
       {fotos.map((foto, i) => {
         if (f < foto.a || i < actual - 2) return null;
         const p = muelle(f, foto.a, 14);
@@ -529,6 +538,7 @@ const CarruselZona: React.FC<{ f: number; hosp: number; esc: number; act: number
           </div>
         );
       })}
+      </AbsoluteFill>
       <div key={titulo} style={{ position: "absolute", top: 330, width: "100%", textAlign: "center" }}>
         {titulo === 0 && (<><Grande f={f} a={desde + 2} size={140}>Hospital</Grande><div style={{ marginTop: 8 }}><Etiqueta f={f} a={cle} size={64}>Cleveland Clinic</Etiqueta></div></>)}
         {titulo === 1 && (<><Grande f={f} a={desde + 2} size={140}>Escuelas</Grande><div style={{ marginTop: 8 }}><Etiqueta f={f} a={desde + 6} size={64}>públicas</Etiqueta></div></>)}
@@ -541,6 +551,7 @@ const CarruselZona: React.FC<{ f: number; hosp: number; esc: number; act: number
 /** E4, la mesa del ajedrez: una casa que puedas pagar, y todo lo que se revisa para saber cuánto pagarías al mes */
 const E4: React.FC = () => {
   const { f, cue } = useVoz();
+  const cuad = useCuad();
   const t = tramo("E4");
   const d = fr(t.desde);
   const pagar = cue("pagar", 1, d) - 3;
@@ -561,6 +572,7 @@ const E4: React.FC = () => {
         <AbsoluteFill style={{ background: "#16120F" }}>
           <Img src={staticFile("lennar/sala-2.jpg")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(36px) brightness(0.32)", transform: "scale(1.25)" }} />
         </AbsoluteFill>
+        <AbsoluteFill style={encoge(cuad, 0.6, 560)}>
         {[
           { src: "sala-2", x: 130, y: 730, w: 440, h: 430 },
           { src: "exterior-riviera", x: 420, y: 570, w: 470, h: 450 },
@@ -577,6 +589,7 @@ const E4: React.FC = () => {
             </div>
           );
         })}
+        </AbsoluteFill>
         <div style={{ position: "absolute", top: 290, width: "100%", textAlign: "center" }}>
           <Pastilla f={f} a={enc + 2} size={46}>Una casa que te</Pastilla>
           <Grande f={f} a={cue("encante", 1, d) - 3} size={130} style={{ marginTop: 10 }}>Encante</Grande>
@@ -633,6 +646,7 @@ const E4: React.FC = () => {
 /** E5, el cierre: Andrea en el salón, «antes de renunciar», y la llamada a la acción con las flechas hacia abajo */
 const E5: React.FC = () => {
   const { f, cue } = useVoz();
+  const cuad = useCuad();
   const t = tramo("E5");
   const d = fr(t.desde);
   const toca = cue("toca", 1, d) - 3;
@@ -657,13 +671,13 @@ const E5: React.FC = () => {
         </div>
       ) : (
         <>
-          <div style={{ position: "absolute", top: 1135, width: "100%", display: "flex", justifyContent: "center" }}>
+          <div style={{ position: "absolute", top: cuad ? 1040 : 1135, width: "100%", display: "flex", justifyContent: "center" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 18, background: "#FFF", borderRadius: 60, padding: "18px 40px 18px 24px", boxShadow: "0 14px 34px rgba(0,0,0,0.3)", transform: `scale(${muelle(f, cue("agenda", 1, d) - 3, 11)})` }}>
               <IconoCalendario s={56} />
               <span style={{ fontFamily: POP, fontWeight: 800, fontSize: 50, color: TINTA, textTransform: "uppercase" }}>Agenda una llamada</span>
             </div>
           </div>
-          <div style={{ position: "absolute", top: 945, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", opacity: entra(f, toca, 8) }}>
+          <div style={{ position: "absolute", top: cuad ? 850 : 945, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", opacity: entra(f, toca, 8) }}>
             {[0, 1, 2].map((i) => {
               const ola = (Math.sin((f - toca) / 5 - i * 0.9) + 1) / 2;
               return (

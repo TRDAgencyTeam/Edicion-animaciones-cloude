@@ -71,3 +71,4 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 - Sonido v3: fotos con obturador moderno (Remotion), textos importantes y botones con látigo (whip, Remotion). Elegido por la editora.
 - Ronda: subtítulos en letra normal (no cursiva), cortos de una línea (subtitulos.txt); quitado el icono del móvil en 1:16; fundido de 14 fotogramas entre E2cta y E3 (0:33); obturador también en hospital, escuela y actividades.
 - Contraste en las tomas dentro de la casa (fuente 15.2–25.6 s y desde 40 s): curves S suave + eq contrast 1.06, saturation 1.04, gamma 0.97. Cocina del inicio y carrito sin tocar.
+- 1:1: fotos de Miami (0.56), hospital/escuela/actividades (0.85) y casas de E4 (0.6) encogidas; pastillas y botón final subidos, para no tapar el subtítulo. La vertical no cambia.
