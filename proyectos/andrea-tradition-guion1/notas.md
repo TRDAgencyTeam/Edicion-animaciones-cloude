@@ -60,3 +60,4 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 - Las fotos de Lennar son del constructor: confirmar con el cliente que se pueden usar.
 - Título de arriba solo hasta 0:14 (pedido de la editora).
 - «Condo típico en Miami-Dade»: 5 fotos impresas que caen rápido una sobre otra (Brickell, condo en la playa, downtown, paseo en Brickell, South Beach de noche). Freepik, 4 más = 160 créditos con permiso. Atribución «Imagen de Freepik».
+- Hospital: fotos del Cleveland Clinic que mandó la editora (pequeñas, 515 y 679 px de ancho) como fotos impresas sobre fondo desenfocado. Ojo: parecen del campus principal en Cleveland (Ohio), no del de Tradition.

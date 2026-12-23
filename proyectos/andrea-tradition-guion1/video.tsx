@@ -496,9 +496,24 @@ const E3: React.FC = () => {
       )}
       {f >= hosp && f < esc + 6 && (
         <AbsoluteFill style={{ opacity: entra(f, hosp, 6) * interpolate(f, [esc, esc + 6], [1, 0], clamp) }}>
-          <Img src={staticFile("stock/hospital.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "70% 50%", transform: `scale(${interpolate(f, [hosp, esc], [1.05, 1.15], clamp)})` }} />
-          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.6) 100%)" }} />
-          <div style={{ position: "absolute", top: 560, width: "100%", textAlign: "center" }}>
+          {/* fotos del Cleveland Clinic que mandó la editora: pequeñas, así que van como fotos impresas sobre la misma foto desenfocada */}
+          <AbsoluteFill style={{ background: TINTA }}>
+            <Img src={staticFile("stock/hospital-cc-2.jpg")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(30px) brightness(0.6)", transform: "scale(1.25)" }} />
+          </AbsoluteFill>
+          {[
+            { src: "stock/hospital-cc-1.jpg", a: hosp, giro: -4 },
+            { src: "stock/hospital-cc-2.jpg", a: Math.max(hosp + 14, cue("cleveland", 1, d) - 2), giro: 3 },
+          ].map((foto) => {
+            if (f < foto.a) return null;
+            const p = muelle(f, foto.a, 14);
+            return (
+              <div key={foto.src} style={{ position: "absolute", left: 90, top: 610, width: 900, height: 600, background: "#FFF", padding: 16, boxShadow: "0 24px 60px rgba(0,0,0,0.45)",
+                transform: `translateY(${(1 - p) * 240}px) rotate(${foto.giro * (1 + (1 - p) * 3)}deg) scale(${1.2 - 0.2 * p})`, opacity: Math.min(1, p * 2) }}>
+                <Img src={staticFile(foto.src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [foto.a, esc], [1, 1.08], clamp)})` }} />
+              </div>
+            );
+          })}
+          <div style={{ position: "absolute", top: 330, width: "100%", textAlign: "center" }}>
             <Grande f={f} a={hosp + 2} size={140}>Hospital</Grande>
             <div style={{ marginTop: 8 }}><Etiqueta f={f} a={cue("cleveland", 1, d) - 2} size={64}>Cleveland Clinic</Etiqueta></div>
           </div>
