@@ -67,3 +67,4 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 
 ## Sonido
 - Música: Magnific (Lyria 3 Pro, 160 créditos), a -24 dB respecto a la voz. Efectos: Magnific (ElevenLabs, 5 créditos cada uno) + whoosh de Remotion. Lista y porqué en efectos.json / efectos.txt.
+- Sonido v2: la editora no quiso la música ni los efectos de Magnific. Música gratis «Werq» de Kevin MacLeod (CC BY 4.0, incompetech.com; hay que nombrarlo), desde su segundo 20. Golpe sintetizado con ffmpeg + whoosh de Remotion en cada texto importante.
