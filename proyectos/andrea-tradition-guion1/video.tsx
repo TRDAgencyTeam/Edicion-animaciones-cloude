@@ -154,6 +154,31 @@ const Velo: React.FC = () => (
   <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 48%, rgba(0,0,0,0.55) 100%)" }} />
 );
 
+/** collage vertical de tres fotos a lo ancho, que entran una a una (estilo de la referencia que mandó la editora) */
+const Collage: React.FC<{ f: number; fotos: string[]; en: number[]; oscuro?: number }> = ({ f, fotos, en, oscuro = 0 }) => (
+  <AbsoluteFill style={{ background: "#FFF" }}>
+    <Img src={staticFile(`lennar/${fotos[0]}.jpg`)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(30px) brightness(0.8)", transform: "scale(1.2)" }} />
+    {fotos.map((foto, i) => {
+      const p = muelle(f, en[i], 16);
+      const lado = i % 2 === 0 ? -1 : 1;
+      return (
+        <div key={foto} style={{ position: "absolute", left: 0, top: i * 643, width: 1080, height: 634, overflow: "hidden", opacity: Math.min(1, p * 1.6), transform: `translateX(${(1 - p) * lado * 160}px)` }}>
+          <Img src={staticFile(`lennar/${foto}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [en[i], en[i] + 180], [1.04, 1.14], clamp)})` }} />
+        </div>
+      );
+    })}
+    {oscuro > 0 && <AbsoluteFill style={{ background: `rgba(0,0,0,${oscuro})` }} />}
+  </AbsoluteFill>
+);
+
+/** foto a pantalla completa que entra con un fundido y se acerca despacio */
+const Foto: React.FC<{ f: number; a: number; src: string; pos?: string }> = ({ f, a, src, pos = "50% 50%" }) => (
+  <AbsoluteFill style={{ opacity: entra(f, a, 7) }}>
+    <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: pos, transform: `scale(${interpolate(f, [a, a + 200], [1.05, 1.16], clamp)})` }} />
+    <Velo />
+  </AbsoluteFill>
+);
+
 // ───────────────────────── escenas ─────────────────────────
 
 /** E1, el gancho: Andrea en la cocina; «sur de Florida», «presupuesto» y «amplía la zona» saltan en su palabra */
@@ -272,8 +297,8 @@ const CasaNueva: React.FC<{ f: number; a: number }> = ({ f, a }) => {
   ];
   return (
     <AbsoluteFill style={{ opacity: p }}>
-      {/* el comedor de la casa modelo, sin Andrea en primer plano: un trozo de la toma del comedor */}
-      <OffthreadVideo src={staticFile("crudo/camara-color.mp4")} startFrom={fr(15.2)} muted style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${interpolate(f, [a, a + 150], [1.15, 1.28], clamp)})`, filter: "brightness(0.95)" }} />
+      {/* casas nuevas de Port St. Lucie (Lennar): por fuera con su garaje, y por dentro */}
+      <Collage f={f} fotos={["exterior-garaje", "sala-1", "sala-comedor"]} en={[a, a + 6, a + 12]} oscuro={0.18} />
       <Velo />
       <div style={{ position: "absolute", top: 470, width: "100%", textAlign: "center" }}>
         <Pastilla f={f} a={a + 2} size={44}>Casa completamente</Pastilla>
@@ -412,8 +437,8 @@ const E3: React.FC = () => {
   const items = [
     { txt: "Hospital Cleveland Clinic", ico: <IconoHospital />, c: hosp },
     { txt: "Escuelas públicas", ico: <IconoEscuela />, c: esc },
-    { txt: "Actividades para residentes", ico: <IconoActividad />, c: cue("actividades", 1, d) - 3 },
   ];
+  const act = cue("actividades", 1, d) - 3;
   return (
     <AbsoluteFill>
       {f < hosp + 6 && (
@@ -421,9 +446,16 @@ const E3: React.FC = () => {
           <Toma t={t} zoom={zoom} style={{ transformOrigin: "50% 45%" }} />
           <Velo />
           {f < cue("precios", 1, d) - 3 ? (
-            <div style={{ position: "absolute", top: 930, width: "100%", textAlign: "center" }}>
-              <Pastilla f={f} a={cue("varias", 1, d) - 2} size={50}>Varias propiedades</Pastilla>
-            </div>
+            <>
+              {f >= cue("varias", 1, d) - 3 && (
+                <AbsoluteFill style={{ opacity: interpolate(f, [cue("precios", 1, d) - 9, cue("precios", 1, d) - 3], [1, 0], clamp) }}>
+                  <Collage f={f} fotos={["exterior-2pisos", "exterior-riviera", "exterior-verde"]} en={[cue("varias", 1, d) - 3, cue("varias", 1, d) + 3, cue("varias", 1, d) + 9]} oscuro={0.12} />
+                </AbsoluteFill>
+              )}
+              <div style={{ position: "absolute", top: 860, width: "100%", textAlign: "center" }}>
+                <Pastilla f={f} a={cue("varias", 1, d) - 2} size={54}>Varias propiedades</Pastilla>
+              </div>
+            </>
           ) : (
             <div style={{ position: "absolute", top: 880, width: "100%", textAlign: "center" }}>
               <Grande f={f} a={cue("precios", 1, d) - 3} size={130}>Precios</Grande>
@@ -457,8 +489,15 @@ const E3: React.FC = () => {
               );
             })}
           </div>
-          <div style={{ position: "absolute", top: 1100, width: "100%", textAlign: "center" }}>
-            <Pastilla f={f} a={cue("cerca", 1, d) - 3} size={64}>Muy cerca</Pastilla>
+        </AbsoluteFill>
+      )}
+      {f >= act && (
+        <AbsoluteFill>
+          <Foto f={f} a={act} src="lennar/amenidades-piscina.jpg" pos="45% 50%" />
+          <div style={{ position: "absolute", top: 820, width: "100%", textAlign: "center" }}>
+            <div style={{ display: "inline-flex", width: 120, height: 120, borderRadius: 60, background: NARANJA, alignItems: "center", justifyContent: "center", transform: `scale(${muelle(f, act, 11)})` }}><IconoActividad /></div>
+            <Grande f={f} a={act + 2} size={110} style={{ marginTop: 14 }}>Actividades</Grande>
+            <div style={{ marginTop: 10 }}><Pastilla f={f} a={cue("cerca", 1, d) - 3} size={60}>Muy cerca</Pastilla></div>
           </div>
         </AbsoluteFill>
       )}
@@ -481,6 +520,17 @@ const E4: React.FC = () => {
     { txt: "HOA", c: cue("hoa", 1, d) },
     { txt: "CDD", c: cue("cdd", 1, d) },
   ];
+  const enc = cue("encontrar", 1, d) - 3;
+  if (f >= enc && f < pagar)
+    return (
+      <AbsoluteFill>
+        <Foto f={f} a={enc} src="lennar/sala-2.jpg" pos="40% 50%" />
+        <div style={{ position: "absolute", top: 860, width: "100%", textAlign: "center" }}>
+          <Pastilla f={f} a={enc + 2} size={46}>Una casa que te</Pastilla>
+          <Grande f={f} a={cue("encante", 1, d) - 3} size={140} style={{ marginTop: 14 }}>Encante</Grande>
+        </div>
+      </AbsoluteFill>
+    );
   return (
     <AbsoluteFill>
       <Fondo f={f} />
@@ -589,7 +639,7 @@ export default function Video() {
   // fondo claro detrás del subtítulo: el mapa de E2 y la lista de E3
   const e2 = fr(tramo("E2a").desde), e3 = fr(tramo("E3").desde);
   const mapa = [cue("en", 1, cue("miami-dade", 1, e2) + 1) - 3, cue("casa", 1, cue("en", 1, cue("miami-dade", 1, e2) + 1)) - 3];
-  const lista = [cue("escuelas", 1, e3) - 3, fr(tramo("E3").desde + tramo("E3").dur)];
+  const lista = [cue("escuelas", 1, e3) - 3, cue("actividades", 1, e3) - 3];
   const claro = (f >= mapa[0] && f < mapa[1]) || (f >= lista[0] && f < lista[1]);
   const escenas: Record<string, React.FC> = { E1, E2a, E2cta, E3, E4, E5 };
   return (

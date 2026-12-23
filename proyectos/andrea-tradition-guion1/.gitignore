@@ -2,3 +2,4 @@ medios/crudo/*
 !medios/crudo/*.palabras.json
 medios/stock/
 medios/voz.mp3
+medios/lennar/

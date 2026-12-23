@@ -51,3 +51,10 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 - Subtítulo oscuro sobre fondos claros (mapa, lista de E3).
 - 1:1 en ../andrea-tradition-guion1-cuadrado (recorte y 250-1330; tarjeta más baja; subtítulo en 1205).
 - Sin efectos de sonido ni música: no se pidieron; la voz es el audio del micro.
+
+## v1.1 (pedido de la editora)
+- Cocina: quitado el amarillo. Pared de RGB 104/87/69 a 92/88/79 (casi neutra): colorchannelmixer rr0.93 bb1.11 + curvas + sat 1.08.
+- Fotos de Lennar Port St. Lucie (lennar.com, página que mandó la editora) en medios/lennar (no van a git).
+  Collage de 3 fotos apiladas (estilo de su referencia) en «casa completamente nueva» y «varias propiedades»;
+  piscina/amenidades en «actividades»; sala en «una casa que te encante». «Como Realtor» al empezar E4.
+- Las fotos de Lennar son del constructor: confirmar con el cliente que se pueden usar.
