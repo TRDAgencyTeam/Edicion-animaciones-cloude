@@ -12,7 +12,7 @@
   "sonido": "whip",
   "en": 1.848,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 0,
   "por": "entra «Sur de Florida»"
  },
@@ -20,7 +20,7 @@
   "sonido": "whip",
   "en": 8.616,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": -1,
   "por": "entra «Amplía la zona»"
  },
@@ -59,7 +59,7 @@
   "sonido": "whip",
   "en": 13.056,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 1,
   "por": "entra «Miami-Dade»"
  },
@@ -81,7 +81,7 @@
   "sonido": "whip",
   "en": 16.208,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 0,
   "por": "entra «Nueva»"
  },
@@ -89,14 +89,14 @@
   "sonido": "whip",
   "en": 16.864,
   "parte": "ataque",
-  "db": -13,
+  "db": -9,
   "por": "entra la tarjeta 3 habitaciones"
  },
  {
   "sonido": "whip",
   "en": 17.712,
   "parte": "ataque",
-  "db": -13,
+  "db": -9,
   "por": "entra la tarjeta 2 baños",
   "semitonos": 2
  },
@@ -104,7 +104,7 @@
   "sonido": "whip",
   "en": 18.976,
   "parte": "ataque",
-  "db": -13,
+  "db": -9,
   "por": "entra la tarjeta 2 carros",
   "semitonos": 4
  },
@@ -112,7 +112,7 @@
   "sonido": "whip",
   "en": 22.816,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": -2,
   "por": "entra «Agenda una llamada»"
  },
@@ -120,7 +120,7 @@
   "sonido": "whip",
   "en": 27.536,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 1,
   "por": "entra «Varias propiedades»"
  },
@@ -128,7 +128,7 @@
   "sonido": "whip",
   "en": 30.08,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 0,
   "por": "entra «Precios muy atractivos»"
  },
@@ -136,7 +136,7 @@
   "sonido": "whip",
   "en": 32.096,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": -1,
   "por": "entra «Hospital»"
  },
@@ -160,7 +160,7 @@
   "sonido": "whip",
   "en": 33.512,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 1,
   "por": "entra «Escuelas»"
  },
@@ -176,7 +176,7 @@
   "sonido": "whip",
   "en": 34.408,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 2,
   "por": "entra «Actividades»"
  },
@@ -230,7 +230,7 @@
   "sonido": "whip",
   "en": 40.36,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 0,
   "por": "entra «Encante»"
  },
@@ -238,7 +238,7 @@
   "sonido": "whip",
   "en": 44.312,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": -1,
   "por": "entra «Revisamos todo»"
  },
@@ -246,14 +246,14 @@
   "sonido": "ding2",
   "en": 45.76,
   "parte": "ataque",
-  "db": -19,
+  "db": -15,
   "por": "check de hipoteca"
  },
  {
   "sonido": "ding2",
   "en": 46.544,
   "parte": "ataque",
-  "db": -19,
+  "db": -15,
   "por": "check de impuestos",
   "semitonos": 1
  },
@@ -261,7 +261,7 @@
   "sonido": "ding2",
   "en": 47.264,
   "parte": "ataque",
-  "db": -19,
+  "db": -15,
   "por": "check de seguro",
   "semitonos": 2
  },
@@ -269,7 +269,7 @@
   "sonido": "ding2",
   "en": 47.728,
   "parte": "ataque",
-  "db": -19,
+  "db": -15,
   "por": "check de HOA",
   "semitonos": 3
  },
@@ -277,7 +277,7 @@
   "sonido": "ding2",
   "en": 48.528,
   "parte": "ataque",
-  "db": -19,
+  "db": -15,
   "por": "check de CDD",
   "semitonos": 4
  },
@@ -285,7 +285,7 @@
   "sonido": "whip",
   "en": 51.8,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 1,
   "por": "entra «¿Cuánto pagarías?»"
  },
@@ -293,7 +293,7 @@
   "sonido": "whip",
   "en": 54.24,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": 0,
   "por": "entra «Antes de renunciar»"
  },
@@ -301,7 +301,7 @@
   "sonido": "whip",
   "en": 56.976,
   "parte": "pico",
-  "db": -9,
+  "db": -5,
   "semitonos": -2,
   "por": "entra «Conoce las alternativas»"
  },
