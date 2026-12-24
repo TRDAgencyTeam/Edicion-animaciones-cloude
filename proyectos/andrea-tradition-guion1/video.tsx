@@ -19,6 +19,7 @@ const NARANJA_OSC = "#C4520F";
 const CREMA = "#F7F3EE";
 const TINTA = "#1A1A1A";
 const FPS = 30;
+const TITULO_HASTA = 10.72; // el título fijo de arriba, hasta 0:14 del montaje viejo (ahora más rápido)
 // 1:1: el vídeo se recorta de y 250 a 1330; los grupos de fotos se encogen para no tapar el subtítulo
 const useCuad = () => useVideoConfig().height === 1080;
 const encoge = (cuad: boolean, s: number, y: number): React.CSSProperties | undefined => (cuad ? { transform: `scale(${s})`, transformOrigin: `540px ${y}px` } : undefined);
@@ -63,7 +64,7 @@ const Fondo: React.FC<{ f: number }> = ({ f }) => (
 /** la toma de Andrea, desde el punto del crudo que toca a este tramo */
 const Toma: React.FC<{ t: Tramo; style?: React.CSSProperties; zoom?: number }> = ({ t, style, zoom = 1 }) => (
   <OffthreadVideo
-    src={staticFile("crudo/camara-color.mp4")}
+    src={staticFile("crudo/camara-rapida.mp4")}
     startFrom={fr(t.en)}
     muted
     style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})`, ...style }}
@@ -75,7 +76,7 @@ const Titulo: React.FC<{ f: number }> = ({ f }) => {
   const lineas = ["¿Buscas casa en el sur de Florida,", "pero los precios de Miami te limitan?"];
   return (
     // la editora: el título solo hasta 0:14, luego se va
-    <div style={{ position: "absolute", top: 286, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 6, opacity: interpolate(f, [fr(14) - 6, fr(14)], [1, 0], clamp), transform: `translateY(${interpolate(f, [fr(14) - 6, fr(14)], [0, -30], clamp)}px)` }}>
+    <div style={{ position: "absolute", top: 286, width: "100%", display: "flex", flexDirection: "column", alignItems: "center", gap: 6, opacity: interpolate(f, [fr(TITULO_HASTA) - 6, fr(TITULO_HASTA)], [1, 0], clamp), transform: `translateY(${interpolate(f, [fr(TITULO_HASTA) - 6, fr(TITULO_HASTA)], [0, -30], clamp)}px)` }}>
       {lineas.map((l, i) => {
         const p = entra(f, i * 4, 12);
         return (
@@ -732,7 +733,7 @@ export default function Video() {
           </Sequence>
         );
       })}
-      {f < fr(14) && <Titulo f={f} />}
+      {f < fr(TITULO_HASTA) && <Titulo f={f} />}
       <Subtitulo y={cuadrado ? 1205 : 1280} claro={claro} />
      </div>
     </AbsoluteFill>

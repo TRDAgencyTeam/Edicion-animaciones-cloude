@@ -1,16 +1,16 @@
 [
  {
   "sonido": "musica-werq",
-  "en": 0,
+  "en": 0.0,
   "parte": "ataque",
   "db": -17,
-  "dura": 81.2,
+  "dura": 63.7,
   "limpio": false,
   "por": "música movida de fondo (Werq, Kevin MacLeod), elegida por la editora"
  },
  {
   "sonido": "whip",
-  "en": 2.31,
+  "en": 1.848,
   "parte": "pico",
   "db": -9,
   "semitonos": 0,
@@ -18,7 +18,7 @@
  },
  {
   "sonido": "whip",
-  "en": 11.37,
+  "en": 8.616,
   "parte": "pico",
   "db": -9,
   "semitonos": -1,
@@ -26,14 +26,14 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 14.67,
+  "en": 11.256,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto 1 de Miami-Dade"
  },
  {
   "sonido": "shutter-modern",
-  "en": 15.3,
+  "en": 11.76,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto 2 de Miami-Dade",
@@ -41,7 +41,7 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 15.94,
+  "en": 12.272,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto 3 de Miami-Dade",
@@ -49,7 +49,7 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 16.57,
+  "en": 12.776,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto 4 de Miami-Dade",
@@ -57,7 +57,7 @@
  },
  {
   "sonido": "whip",
-  "en": 16.92,
+  "en": 13.056,
   "parte": "pico",
   "db": -9,
   "semitonos": 1,
@@ -65,21 +65,21 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 17.2,
+  "en": 13.28,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto 5 de Miami-Dade"
  },
  {
   "sonido": "whoosh",
-  "en": 18.3,
+  "en": 14.16,
   "parte": "pico",
   "db": -20,
   "por": "la ruta naranja sube de Miami-Dade a Port St. Lucie"
  },
  {
   "sonido": "whip",
-  "en": 20.86,
+  "en": 16.208,
   "parte": "pico",
   "db": -9,
   "semitonos": 0,
@@ -87,14 +87,14 @@
  },
  {
   "sonido": "whip",
-  "en": 21.68,
+  "en": 16.864,
   "parte": "ataque",
   "db": -13,
   "por": "entra la tarjeta 3 habitaciones"
  },
  {
   "sonido": "whip",
-  "en": 22.74,
+  "en": 17.712,
   "parte": "ataque",
   "db": -13,
   "por": "entra la tarjeta 2 baños",
@@ -102,7 +102,7 @@
  },
  {
   "sonido": "whip",
-  "en": 24.32,
+  "en": 18.976,
   "parte": "ataque",
   "db": -13,
   "por": "entra la tarjeta 2 carros",
@@ -110,7 +110,7 @@
  },
  {
   "sonido": "whip",
-  "en": 29.21,
+  "en": 22.816,
   "parte": "pico",
   "db": -9,
   "semitonos": -2,
@@ -118,7 +118,7 @@
  },
  {
   "sonido": "whip",
-  "en": 35.12,
+  "en": 27.536,
   "parte": "pico",
   "db": -9,
   "semitonos": 1,
@@ -126,7 +126,7 @@
  },
  {
   "sonido": "whip",
-  "en": 38.3,
+  "en": 30.08,
   "parte": "pico",
   "db": -9,
   "semitonos": 0,
@@ -134,7 +134,7 @@
  },
  {
   "sonido": "whip",
-  "en": 40.82,
+  "en": 32.096,
   "parte": "pico",
   "db": -9,
   "semitonos": -1,
@@ -142,7 +142,7 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 40.88,
+  "en": 32.144,
   "parte": "ataque",
   "db": -15,
   "semitonos": -1,
@@ -150,7 +150,7 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 41.64,
+  "en": 32.752,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto de hospital 2",
@@ -158,7 +158,7 @@
  },
  {
   "sonido": "whip",
-  "en": 42.59,
+  "en": 33.512,
   "parte": "pico",
   "db": -9,
   "semitonos": 1,
@@ -166,7 +166,7 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 42.64,
+  "en": 33.552,
   "parte": "ataque",
   "db": -15,
   "semitonos": 1,
@@ -174,7 +174,7 @@
  },
  {
   "sonido": "whip",
-  "en": 43.71,
+  "en": 34.408,
   "parte": "pico",
   "db": -9,
   "semitonos": 2,
@@ -182,7 +182,7 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 43.76,
+  "en": 34.448,
   "parte": "ataque",
   "db": -15,
   "semitonos": 2,
@@ -190,21 +190,21 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 46.45,
+  "en": 36.6,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto de actividades 2"
  },
  {
   "sonido": "shutter-modern",
-  "en": 49.93,
+  "en": 39.384,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto 1 del collage de casas"
  },
  {
   "sonido": "shutter-modern",
-  "en": 50.16,
+  "en": 39.568,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto 2 del collage de casas",
@@ -212,7 +212,7 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 50.39,
+  "en": 39.752,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto 3 del collage de casas",
@@ -220,7 +220,7 @@
  },
  {
   "sonido": "shutter-modern",
-  "en": 50.63,
+  "en": 39.944,
   "parte": "ataque",
   "db": -15,
   "por": "cae la foto 4 del collage de casas",
@@ -228,7 +228,7 @@
  },
  {
   "sonido": "whip",
-  "en": 51.15,
+  "en": 40.36,
   "parte": "pico",
   "db": -9,
   "semitonos": 0,
@@ -236,7 +236,7 @@
  },
  {
   "sonido": "whip",
-  "en": 56.45,
+  "en": 44.312,
   "parte": "pico",
   "db": -9,
   "semitonos": -1,
@@ -244,14 +244,14 @@
  },
  {
   "sonido": "ding2",
-  "en": 58.26,
+  "en": 45.76,
   "parte": "ataque",
   "db": -19,
   "por": "check de hipoteca"
  },
  {
   "sonido": "ding2",
-  "en": 59.24,
+  "en": 46.544,
   "parte": "ataque",
   "db": -19,
   "por": "check de impuestos",
@@ -259,7 +259,7 @@
  },
  {
   "sonido": "ding2",
-  "en": 60.14,
+  "en": 47.264,
   "parte": "ataque",
   "db": -19,
   "por": "check de seguro",
@@ -267,7 +267,7 @@
  },
  {
   "sonido": "ding2",
-  "en": 60.74,
+  "en": 47.728,
   "parte": "ataque",
   "db": -19,
   "por": "check de HOA",
@@ -275,7 +275,7 @@
  },
  {
   "sonido": "ding2",
-  "en": 61.74,
+  "en": 48.528,
   "parte": "ataque",
   "db": -19,
   "por": "check de CDD",
@@ -283,7 +283,7 @@
  },
  {
   "sonido": "whip",
-  "en": 65.83,
+  "en": 51.8,
   "parte": "pico",
   "db": -9,
   "semitonos": 1,
@@ -291,7 +291,7 @@
  },
  {
   "sonido": "whip",
-  "en": 68.88,
+  "en": 54.24,
   "parte": "pico",
   "db": -9,
   "semitonos": 0,
@@ -299,7 +299,7 @@
  },
  {
   "sonido": "whip",
-  "en": 72.4,
+  "en": 56.976,
   "parte": "pico",
   "db": -9,
   "semitonos": -2,
@@ -307,7 +307,7 @@
  },
  {
   "sonido": "whoosh",
-  "en": 74.3,
+  "en": 58.408,
   "parte": "pico",
   "db": -11,
   "semitonos": 0,

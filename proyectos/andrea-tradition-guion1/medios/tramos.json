@@ -1,47 +1,47 @@
 {
- "duracion": 81.16,
+ "duracion": 63.7,
  "tramos": [
   {
    "escena": "E1",
    "fuente": "cam",
    "desde": 0.0,
-   "dur": 14.59,
-   "en": 0
+   "dur": 11.2,
+   "en": 0.0
   },
   {
    "escena": "E2a",
    "fuente": "e2",
-   "desde": 14.59,
-   "dur": 10.81,
-   "en": 1.04
+   "desde": 11.2,
+   "dur": 8.6333,
+   "en": 11.2
   },
   {
    "escena": "E2cta",
    "fuente": "cam",
-   "desde": 25.4,
-   "dur": 8.79,
-   "en": 16.02
+   "desde": 19.8333,
+   "dur": 6.9667,
+   "en": 19.8333
   },
   {
    "escena": "E3",
    "fuente": "cam",
-   "desde": 34.19,
-   "dur": 13.05,
-   "en": 25.92
+   "desde": 26.8,
+   "dur": 10.4333,
+   "en": 26.8
   },
   {
    "escena": "E4",
    "fuente": "cam",
-   "desde": 47.24,
-   "dur": 21.67,
-   "en": 40.6
+   "desde": 37.2333,
+   "dur": 17.0334,
+   "en": 37.2333
   },
   {
    "escena": "E5",
    "fuente": "cam",
-   "desde": 68.91,
-   "dur": 12.25,
-   "en": 63.44
+   "desde": 54.2667,
+   "dur": 9.4333,
+   "en": 54.2667
   }
  ],
  "escenas": {

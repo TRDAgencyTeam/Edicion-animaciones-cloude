@@ -1,40 +1,40 @@
   0.00 s  musica-werq   música movida de fondo (Werq, Kevin MacLeod), elegida por la editora
-  2.26 s  whip          entra «Sur de Florida»
- 11.31 s  whip          entra «Amplía la zona»
- 14.66 s  shutter-modern  cae la foto 1 de Miami-Dade
- 15.29 s  shutter-modern  cae la foto 2 de Miami-Dade
- 15.93 s  shutter-modern  cae la foto 3 de Miami-Dade
- 16.56 s  shutter-modern  cae la foto 4 de Miami-Dade
- 16.87 s  whip          entra «Miami-Dade»
- 17.19 s  shutter-modern  cae la foto 5 de Miami-Dade
- 18.25 s  whoosh        la ruta naranja sube de Miami-Dade a Port St. Lucie
- 20.81 s  whip          entra «Nueva»
- 21.67 s  whip          entra la tarjeta 3 habitaciones
- 22.73 s  whip          entra la tarjeta 2 baños
- 24.31 s  whip          entra la tarjeta 2 carros
- 29.15 s  whip          entra «Agenda una llamada»
- 35.07 s  whip          entra «Varias propiedades»
- 38.25 s  whip          entra «Precios muy atractivos»
- 40.76 s  whip          entra «Hospital»
- 40.87 s  shutter-modern  cae la foto de hospital 1 (como en 0:15)
- 41.63 s  shutter-modern  cae la foto de hospital 2
- 42.54 s  whip          entra «Escuelas»
- 42.63 s  shutter-modern  cae la foto de escuela (como en 0:15)
- 43.66 s  whip          entra «Actividades»
- 43.75 s  shutter-modern  cae la foto de actividades 1 (como en 0:15)
- 46.44 s  shutter-modern  cae la foto de actividades 2
- 49.92 s  shutter-modern  cae la foto 1 del collage de casas
- 50.15 s  shutter-modern  cae la foto 2 del collage de casas
- 50.38 s  shutter-modern  cae la foto 3 del collage de casas
- 50.62 s  shutter-modern  cae la foto 4 del collage de casas
- 51.10 s  whip          entra «Encante»
- 56.39 s  whip          entra «Revisamos todo»
- 58.25 s  ding2         check de hipoteca
- 59.23 s  ding2         check de impuestos
- 60.13 s  ding2         check de seguro
- 60.73 s  ding2         check de HOA
- 61.73 s  ding2         check de CDD
- 65.78 s  whip          entra «¿Cuánto pagarías?»
- 68.83 s  whip          entra «Antes de renunciar»
- 72.34 s  whip          entra «Conoce las alternativas»
- 74.25 s  whoosh        entra el botón «Agenda una llamada»
+  1.80 s  whip          entra «Sur de Florida»
+  8.56 s  whip          entra «Amplía la zona»
+ 11.25 s  shutter-modern  cae la foto 1 de Miami-Dade
+ 11.75 s  shutter-modern  cae la foto 2 de Miami-Dade
+ 12.26 s  shutter-modern  cae la foto 3 de Miami-Dade
+ 12.77 s  shutter-modern  cae la foto 4 de Miami-Dade
+ 13.01 s  whip          entra «Miami-Dade»
+ 13.27 s  shutter-modern  cae la foto 5 de Miami-Dade
+ 14.11 s  whoosh        la ruta naranja sube de Miami-Dade a Port St. Lucie
+ 16.16 s  whip          entra «Nueva»
+ 16.85 s  whip          entra la tarjeta 3 habitaciones
+ 17.70 s  whip          entra la tarjeta 2 baños
+ 18.97 s  whip          entra la tarjeta 2 carros
+ 22.76 s  whip          entra «Agenda una llamada»
+ 27.49 s  whip          entra «Varias propiedades»
+ 30.03 s  whip          entra «Precios muy atractivos»
+ 32.04 s  whip          entra «Hospital»
+ 32.13 s  shutter-modern  cae la foto de hospital 1 (como en 0:15)
+ 32.74 s  shutter-modern  cae la foto de hospital 2
+ 33.46 s  whip          entra «Escuelas»
+ 33.54 s  shutter-modern  cae la foto de escuela (como en 0:15)
+ 34.36 s  whip          entra «Actividades»
+ 34.44 s  shutter-modern  cae la foto de actividades 1 (como en 0:15)
+ 36.59 s  shutter-modern  cae la foto de actividades 2
+ 39.37 s  shutter-modern  cae la foto 1 del collage de casas
+ 39.56 s  shutter-modern  cae la foto 2 del collage de casas
+ 39.74 s  shutter-modern  cae la foto 3 del collage de casas
+ 39.93 s  shutter-modern  cae la foto 4 del collage de casas
+ 40.31 s  whip          entra «Encante»
+ 44.25 s  whip          entra «Revisamos todo»
+ 45.75 s  ding2         check de hipoteca
+ 46.53 s  ding2         check de impuestos
+ 47.25 s  ding2         check de seguro
+ 47.72 s  ding2         check de HOA
+ 48.52 s  ding2         check de CDD
+ 51.75 s  whip          entra «¿Cuánto pagarías?»
+ 54.19 s  whip          entra «Antes de renunciar»
+ 56.92 s  whip          entra «Conoce las alternativas»
+ 58.36 s  whoosh        entra el botón «Agenda una llamada»

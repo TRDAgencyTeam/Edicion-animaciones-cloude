@@ -5,3 +5,5 @@ medios/voz.mp3
 medios/lennar/
 medios/sonidos/
 medios/efectos.wav
+medios/v1/*
+!medios/v1/retime.py

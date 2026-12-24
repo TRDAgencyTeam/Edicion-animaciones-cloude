@@ -74,3 +74,4 @@ mapa claro con ruta naranja; B-roll a pantalla completa con título grande; CTA 
 - 1:1: fotos de Miami (0.56), hospital/escuela/actividades (0.85) y casas de E4 (0.6) encogidas; pastillas y botón final subidos, para no tapar el subtítulo. La vertical no cambia.
 - 1:1 adaptado (no recortado): collages de 3 casas pasan a 2 fotos; tarjetas de vídeo más arriba y cortas, enteras; subtítulo oscuro bajo ellas sobre el crema.
 - 1:1: títulos de E2cta/E4 y de casa nueva subidos (top 300-320), bloques casa nueva a 590, tarjetas a top 610 alto 520: todo visible y lejos del subtítulo.
+- Velocidad 1.25x (elegida por la editora) y silencios de más de 0.28 s acortados: 81.2 → 63.7 s. Script: medios/v1/retime.py (originales en medios/v1). Cámara nueva: crudo/camara-rapida.mp4 (en el tiempo del montaje). Cocina (E1) más oscura: curves que bajan medios y altas luces, contraste 1.05.
