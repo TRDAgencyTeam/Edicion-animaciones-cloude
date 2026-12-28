@@ -20,3 +20,10 @@ segundo en silencio, y el final donde esta el fondo azul, hazlo mas llamtivo est
 - Música: «We Wish You a Merry Christmas», caja de música, CC0 (medios/sonidos/CREDITOS.md). Se monta con montar-musica.sh.
 - La última toma acaba al terminar «you». El cierre (cierre.tsx) rueda de 2026 a 2027 con confeti.
 - «Merry Christmas»: preguntado, sin respuesta; sigue fuera.
+
+## Opciones de música que pidió el creador (revision/opcion-*.mp4)
+Las tres de Kevin MacLeod (incompetech.com), CC BY 4.0: hay que nombrarlo al publicar. Trozo de 18,1 s y volumen con voz/cierre:
+1. «We Wish You a Merry Christmas», orquesta: desde 109,71 s (0,17 / 1,0).
+2. «Jingle Bells» (USUAN1100889), piano y vientos: desde 118,81 s (0,24 / 1,4).
+3. «Oh, Christmas Tree», jazz suave: desde 22,7 s (0,27 / 1,5).
+Descartada «Deck the Halls A»: silencios largos.
