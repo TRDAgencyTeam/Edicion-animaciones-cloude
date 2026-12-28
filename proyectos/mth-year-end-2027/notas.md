@@ -12,3 +12,11 @@ Lo que se probó, lo que falló y por qué, y lo que pidió el creador, con sus 
 - Sin música. Falló: letra fina con borde sobre la blusa blanca (ahora siempre negrita) y un color demasiado cálido.
 - `medios/toma1-3.mp4` no van en git: se rehacen de los originales con ffmpeg (1620×2880, eq=contrast=1.05:
   brightness=0.015:saturation=1.04). `montar-voz.py` monta la voz con el sonido original.
+
+## Segunda versión, lo que pidió el creador
+«deja los subtitulos sin contorno de linea, coloca musica navideña, corta el final en thank you ya que se queda unos
+segundo en silencio, y el final donde esta el fondo azul, hazlo mas llamtivo esta muy plano»
+- Subtítulo sin contorno: sombra difusa y un velo suave detrás, porque la blusa es blanca.
+- Música: «We Wish You a Merry Christmas», caja de música, CC0 (medios/sonidos/CREDITOS.md). Se monta con montar-musica.sh.
+- La última toma acaba al terminar «you». El cierre (cierre.tsx) rueda de 2026 a 2027 con confeti.
+- «Merry Christmas»: preguntado, sin respuesta; sigue fuera.
