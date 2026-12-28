@@ -27,3 +27,5 @@ Las tres de Kevin MacLeod (incompetech.com), CC BY 4.0: hay que nombrarlo al pub
 2. «Jingle Bells» (USUAN1100889), piano y vientos: desde 118,81 s (0,24 / 1,4).
 3. «Oh, Christmas Tree», jazz suave: desde 22,7 s (0,27 / 1,5).
 Descartada «Deck the Halls A»: silencios largos.
+
+El creador eligió la opción 3 («deja la ultima pero bajale a la musica un tris»): 3 dB menos. Final en salida/.

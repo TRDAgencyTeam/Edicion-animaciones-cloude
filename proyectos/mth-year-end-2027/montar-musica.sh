@@ -1,7 +1,5 @@
 #!/bin/bash
-# Escribe medios/efectos.wav. Segunda mitad de la estrofa (7,97-14,00 s) y, a compás, la estrofa entera desde 1,90 s:
-# el 7 del cierre (16,2 s) cae en un golpe y la nota final (13,06 s de la canción) suena en 17,2 s. No usar el final
-# original de la canción: se frena y casi calla justo en el cierre. Baja con la voz y sube cuando ella acaba.
+# Escribe medios/efectos.wav: «Oh, Christmas Tree» desde 22,7 s, para que su final caiga con el del vídeo.
+# Baja con la voz (0,19) y sube en el cierre (1,06): 3 dB menos que en la opción 3, a petición del creador.
 cd "$(dirname "$0")"
-M=medios/sonidos/musica-navidad.mp3
-ffmpeg -v error -y -i $M -i $M -filter_complex "[0:a]aresample=48000,atrim=7.97:14.06,asetpts=PTS-STARTPTS[a];[1:a]aresample=48000,atrim=1.90:14.05,asetpts=PTS-STARTPTS[b];[a][b]acrossfade=d=0.06:c1=qsin:c2=qsin,volume='if(lt(t,15.1),0.30,if(lt(t,15.4),0.30+(t-15.1)*3.6,1.38))':eval=frame,afade=t=in:d=0.08,afade=t=out:st=17.75:d=0.35,apad,atrim=0:18.1" -ac 2 -c:a pcm_s16le medios/efectos.wav
+ffmpeg -v error -y -ss 22.7 -t 18.1 -i medios/sonidos/oh-christmas-tree.mp3 -af "aresample=48000,volume='if(lt(t,15.1),0.19,if(lt(t,15.4),0.19+(t-15.1)*2.9,1.06))':eval=frame,afade=t=in:d=0.08,afade=t=out:st=17.8:d=0.3,alimiter=limit=0.85:level=0,apad,atrim=0:18.1" -ac 2 -c:a pcm_s16le medios/efectos.wav
