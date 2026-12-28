@@ -1,0 +1,305 @@
+{
+ "duracion": 18.2,
+ "palabras": [
+  {
+   "texto": "The",
+   "inicio": 0.0,
+   "fin": 0.14
+  },
+  {
+   "texto": "holidays",
+   "inicio": 0.14,
+   "fin": 0.44
+  },
+  {
+   "texto": "remind",
+   "inicio": 0.44,
+   "fin": 0.8
+  },
+  {
+   "texto": "us",
+   "inicio": 0.8,
+   "fin": 1.0
+  },
+  {
+   "texto": "how",
+   "inicio": 1.0,
+   "fin": 1.18
+  },
+  {
+   "texto": "important",
+   "inicio": 1.18,
+   "fin": 1.44
+  },
+  {
+   "texto": "it",
+   "inicio": 1.44,
+   "fin": 1.58
+  },
+  {
+   "texto": "is",
+   "inicio": 1.58,
+   "fin": 1.72
+  },
+  {
+   "texto": "to",
+   "inicio": 1.72,
+   "fin": 1.8
+  },
+  {
+   "texto": "have",
+   "inicio": 1.8,
+   "fin": 1.96
+  },
+  {
+   "texto": "our",
+   "inicio": 1.96,
+   "fin": 2.14
+  },
+  {
+   "texto": "family",
+   "inicio": 2.14,
+   "fin": 2.4
+  },
+  {
+   "texto": "and",
+   "inicio": 2.4,
+   "fin": 2.64
+  },
+  {
+   "texto": "friends",
+   "inicio": 2.64,
+   "fin": 2.86
+  },
+  {
+   "texto": "with",
+   "inicio": 2.86,
+   "fin": 3.2
+  },
+  {
+   "texto": "us.",
+   "inicio": 3.2,
+   "fin": 3.54
+  },
+  {
+   "texto": "And",
+   "inicio": 3.84,
+   "fin": 3.86
+  },
+  {
+   "texto": "here",
+   "inicio": 3.86,
+   "fin": 4.06
+  },
+  {
+   "texto": "at",
+   "inicio": 4.06,
+   "fin": 4.3
+  },
+  {
+   "texto": "Mauricio",
+   "inicio": 4.3,
+   "fin": 4.4
+  },
+  {
+   "texto": "Total",
+   "inicio": 4.4,
+   "fin": 4.64
+  },
+  {
+   "texto": "Health,",
+   "inicio": 4.64,
+   "fin": 4.96
+  },
+  {
+   "texto": "we",
+   "inicio": 5.2,
+   "fin": 5.32
+  },
+  {
+   "texto": "are",
+   "inicio": 5.32,
+   "fin": 5.4
+  },
+  {
+   "texto": "so",
+   "inicio": 5.4,
+   "fin": 5.56
+  },
+  {
+   "texto": "grateful",
+   "inicio": 5.56,
+   "fin": 5.76
+  },
+  {
+   "texto": "to",
+   "inicio": 5.76,
+   "fin": 6.06
+  },
+  {
+   "texto": "all",
+   "inicio": 6.06,
+   "fin": 6.44
+  },
+  {
+   "texto": "our",
+   "inicio": 6.44,
+   "fin": 6.62
+  },
+  {
+   "texto": "patients",
+   "inicio": 6.62,
+   "fin": 7.04
+  },
+  {
+   "texto": "who",
+   "inicio": 7.04,
+   "fin": 7.34
+  },
+  {
+   "texto": "entrusted",
+   "inicio": 7.34,
+   "fin": 7.74
+  },
+  {
+   "texto": "us",
+   "inicio": 7.74,
+   "fin": 8.26
+  },
+  {
+   "texto": "to",
+   "inicio": 8.26,
+   "fin": 8.5
+  },
+  {
+   "texto": "take",
+   "inicio": 8.5,
+   "fin": 8.7
+  },
+  {
+   "texto": "care",
+   "inicio": 8.7,
+   "fin": 8.92
+  },
+  {
+   "texto": "of",
+   "inicio": 8.92,
+   "fin": 9.12
+  },
+  {
+   "texto": "them,",
+   "inicio": 9.12,
+   "fin": 9.28
+  },
+  {
+   "texto": "their",
+   "inicio": 9.38,
+   "fin": 9.54
+  },
+  {
+   "texto": "health",
+   "inicio": 9.54,
+   "fin": 9.78
+  },
+  {
+   "texto": "and",
+   "inicio": 9.78,
+   "fin": 10.1
+  },
+  {
+   "texto": "their",
+   "inicio": 10.1,
+   "fin": 10.26
+  },
+  {
+   "texto": "wellness.",
+   "inicio": 10.26,
+   "fin": 10.62
+  },
+  {
+   "texto": "And",
+   "inicio": 10.82,
+   "fin": 10.92
+  },
+  {
+   "texto": "that's",
+   "inicio": 10.92,
+   "fin": 11.24
+  },
+  {
+   "texto": "why",
+   "inicio": 11.24,
+   "fin": 11.46
+  },
+  {
+   "texto": "here",
+   "inicio": 11.46,
+   "fin": 11.74
+  },
+  {
+   "texto": "at",
+   "inicio": 11.74,
+   "fin": 11.92
+  },
+  {
+   "texto": "Mauricio",
+   "inicio": 11.92,
+   "fin": 12.04
+  },
+  {
+   "texto": "Total",
+   "inicio": 12.04,
+   "fin": 12.3
+  },
+  {
+   "texto": "Health,",
+   "inicio": 12.3,
+   "fin": 12.6
+  },
+  {
+   "texto": "we",
+   "inicio": 12.64,
+   "fin": 12.84
+  },
+  {
+   "texto": "want",
+   "inicio": 12.84,
+   "fin": 13.0
+  },
+  {
+   "texto": "to",
+   "inicio": 13.0,
+   "fin": 13.12
+  },
+  {
+   "texto": "say",
+   "inicio": 13.12,
+   "fin": 13.42
+  },
+  {
+   "texto": "Happy",
+   "inicio": 13.42,
+   "fin": 13.66
+  },
+  {
+   "texto": "Holidays",
+   "inicio": 13.66,
+   "fin": 14.08
+  },
+  {
+   "texto": "and",
+   "inicio": 14.08,
+   "fin": 14.74
+  },
+  {
+   "texto": "thank",
+   "inicio": 14.74,
+   "fin": 14.9
+  },
+  {
+   "texto": "you.",
+   "inicio": 14.9,
+   "fin": 15.16
+  }
+ ]
+}

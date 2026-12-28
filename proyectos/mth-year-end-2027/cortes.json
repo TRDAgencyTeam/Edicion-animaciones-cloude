@@ -1,0 +1,9 @@
+[
+ {"toma":1,"de":28,"a":116,"plano":"abierto"},
+ {"toma":1,"de":123,"a":208,"plano":"medio"},
+ {"toma":2,"de":71,"a":98,"plano":"abierto"},
+ {"toma":2,"de":129,"a":187,"plano":"cerca"},
+ {"toma":3,"de":22,"a":68,"plano":"abierto"},
+ {"toma":3,"de":78,"a":98,"plano":"medio"},
+ {"toma":3,"de":128,"a":187,"plano":"cerca"}
+]
