@@ -229,8 +229,7 @@ export const Torre3D: React.FC = () => {
       <Banda a={9.72} b={10.98} x={44} y={560} tam={104} linea="UNA TORRE DE" texto={`${Math.round(100 * paso(t, PISOS[0], PISOS[1]))} PISOS`} />
       <Banda a={11.0} b={12.36} x={44} y={330} tam={88} linea="MÁS DE" texto={`${Math.max(1, Math.round(1000 * regla)).toLocaleString("en-US")} PIES`} />
       <Banda a={12.4} b={14.3} x={44} y={300} tam={104} linea="APILADOS" texto={`${Math.max(1, cuantos)} ${cuantos > 1 ? "CUBOS" : "CUBO"}`} />
-      <Banda a={21.35} b={23.45} x={44} y={320} tam={96} linea="APARTAMENTOS DESDE" texto={`$${Math.max(1, Math.round(3 * paso(t, 21.4, 21.95)))} MILLONES`} />
-      <Banda a={23.95} b={26.09} x={44} y={320} tam={96} linea="UN PENTHOUSE" texto={`$${Math.round(3 + 47 * paso(t, 24.3, 25.0))} MILLONES`} />
+      <Banda a={21.35} b={22.86} x={44} y={320} tam={96} linea="APARTAMENTOS DESDE" texto={`$${Math.max(1, Math.round(3 * paso(t, 21.4, 21.95)))} MILLONES`} />
       <Banda a={27.36} b={30.09} x={44} y={320} tam={96} linea="ANTES DE TERMINAR" texto={`+${Math.round(90 * paso(t, 27.45, 28.3))}% VENDIDO`} />
       <Banda a={34.45} b={35.42} x={44} y={320} tam={120} linea="¿VIVIRÍAS EN EL" texto="PISO 100" />
       <Banda a={35.44} b={36.95} x={44} y={320} tam={112} linea="EN TEMPORADA DE" texto="HURACANES" />

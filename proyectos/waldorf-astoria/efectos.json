@@ -226,11 +226,38 @@
  },
  {
   "sonido": "desliza1",
-  "en": 24.0,
+  "en": 22.9,
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": -2,
+  "por": "corte a la torre real",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza1",
+  "en": 23.85,
   "parte": "ataque",
   "db": -7,
   "semitonos": 2,
-  "por": "entra la franja «$50 MILLONES»",
+  "por": "entra la cocina con la franja «$50 MILLONES»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza1",
+  "en": 24.62,
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": -2,
+  "por": "entra el comedor",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza2",
+  "en": 25.38,
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": -2,
+  "por": "entra el dormitorio",
   "dura": 0.34
  },
  {

@@ -4,6 +4,7 @@ import { Subtitulo, useVoz } from "@motor";
 import { Banda } from "./Banda";
 import { Gancho } from "./Gancho";
 import { Torre3D, en3D } from "./Torre3D";
+import { Proyecto, enFotos } from "./Proyecto";
 import { ROJO, paso, sale } from "./util";
 
 const SUB = { tamano: 70, interlineado: 84, ancho: 800, dicha: "#F1EEE6", borde: { color: "#000", grosor: 5, sombra: "0 4px 14px rgba(0,0,0,.5)" }, recuadro: { color: "#D8261A", relleno: 0.16, trazo: 3, tirador: 22, retardo: 5 } } as const;
@@ -45,7 +46,7 @@ export default function Video() {
         </AbsoluteFill>
       )}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 58%, rgba(0,0,0,.2) 70%, rgba(0,0,0,.25))" }} />
-      <Torre3D />
+      {enFotos(t) ? <Proyecto /> : <Torre3D />}
       {t > 37.62 && <div style={{ position: "absolute", left: 0, right: 0, top: 1330, display: "flex", justifyContent: "center", gap: 34 }}><Opcion a={37.65} txt="SÍ, SIN MIEDO" /><Opcion a={37.85} txt="JAMÁS" rojo /></div>}
       {t < 37.62 && <Subtitulo estilo={(cara && !en3D(t) ? ABAJO : ARRIBA) as never} />}
     </AbsoluteFill>
