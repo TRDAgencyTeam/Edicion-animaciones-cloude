@@ -1,8 +1,8 @@
   0.04 s  etiqueta      la etiqueta de precio cae y se queda colgando
   4.05 s  fajo          golpe de los $3.000
-  4.11 s  billetes      los billetes salen volando de la etiqueta: la renta que se va
-  6.61 s  contar        la pila de billetes sube hasta el 20 %
+  4.11 s  vuelan        los billetes salen volando de la etiqueta: la renta que se va
+  6.61 s  op1-sube      la pila de billetes sube hasta el 20 %
   7.77 s  tachar        se tacha el 20 % con el «No»
- 11.29 s  quitar        la pila baja del 20 al 3
+ 11.29 s  op1-baja      la pila baja del 20 al 3
  12.46 s  fajo          se asienta el 3 %
  14.44 s  page-turn     entra la hoja de los gastos de cierre

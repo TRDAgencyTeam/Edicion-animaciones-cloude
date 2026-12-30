@@ -14,15 +14,15 @@
   "por": "golpe de los $3.000"
  },
  {
-  "sonido": "billetes",
+  "sonido": "vuelan",
   "en": 4.12,
   "db": -12,
   "por": "los billetes salen volando de la etiqueta: la renta que se va"
  },
  {
-  "sonido": "contar",
+  "sonido": "op1-sube",
   "en": 6.62,
-  "db": -11,
+  "db": -7,
   "por": "la pila de billetes sube hasta el 20 %"
  },
  {
@@ -32,10 +32,9 @@
   "por": "se tacha el 20 % con el «No»"
  },
  {
-  "sonido": "quitar",
+  "sonido": "op1-baja",
   "en": 11.3,
-  "db": -12,
-  "semitonos": 1,
+  "db": -8,
   "por": "la pila baja del 20 al 3"
  },
  {

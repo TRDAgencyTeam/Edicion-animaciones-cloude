@@ -71,6 +71,5 @@ def cuenta(n,d,acel):
     r=np.zeros(int((d+.1)*SR))
     for i in range(n): poner(r,papel(.7+.5*rng.random()),d*(i/n)**acel)
     return r
-guardar("billetes",cuenta(17,.75,1)); guardar("contar",cuenta(20,.95,.9)); guardar("quitar",cuenta(17,1.0,.75))
 n=int(.2*SR); x=np.arange(n)/SR; guardar("tachar",bp(rng.normal(size=n),1800,6500)*np.sin(np.pi*x/.2)**.6*(1+.5*np.sin(2*np.pi*55*x)))
 fj=bombo(170,70,.35,14); poner(fj,bp(rng.normal(size=3000),300,2500)*np.exp(-np.arange(3000)/500),0,.6); guardar("fajo",fj)

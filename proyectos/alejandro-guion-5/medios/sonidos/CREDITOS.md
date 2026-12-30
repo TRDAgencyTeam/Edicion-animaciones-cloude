@@ -1,3 +1,1 @@
-- riffle1.mp3: «Riffle Card Shuffle» de Kodack, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Kodack/sounds/256508
 - conteo-mano.mp3: «Manual banknote counting.mp3» de sounds-mp3, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/sounds-mp3/sounds/538771
-- libros.mp3: «Drop 2 books on table.wav» de usamah, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/usamah/sounds/464994
