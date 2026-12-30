@@ -32,34 +32,34 @@
   "por": "la pieza 5 encaja, como una ficha"
  },
  {
-  "sonido": "burbuja1",
+  "sonido": "burbuja-ref",
   "en": 5.45,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «WALDORF ASTORIA»"
  },
  {
-  "sonido": "burbuja2",
+  "sonido": "burbuja-ref",
   "en": 8.75,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «DE FLORIDA»"
  },
  {
-  "sonido": "burbuja1",
+  "sonido": "burbuja-ref",
   "en": 9.77,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «100 PISOS»"
  },
  {
-  "sonido": "burbuja2",
+  "sonido": "burbuja-ref",
   "en": 11.05,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «1,000 PIES»"
  },
@@ -72,10 +72,10 @@
   "por": "el cubo 1 se suelta"
  },
  {
-  "sonido": "burbuja1",
+  "sonido": "burbuja-ref",
   "en": 12.45,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «9 CUBOS»"
  },
@@ -166,66 +166,66 @@
   "dura": 1.6
  },
  {
-  "sonido": "burbuja2",
+  "sonido": "burbuja-ref",
   "en": 15.55,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «AÑO 2028»"
  },
  {
-  "sonido": "burbuja1",
+  "sonido": "burbuja-ref",
   "en": 17.3,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «VIVIR AQUÍ»"
  },
  {
-  "sonido": "burbuja2",
+  "sonido": "burbuja-ref",
   "en": 21.4,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «$3 MILLONES»"
  },
  {
-  "sonido": "burbuja1",
+  "sonido": "burbuja-ref",
   "en": 22.9,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "corte a la torre real"
  },
  {
-  "sonido": "burbuja2",
+  "sonido": "burbuja-ref",
   "en": 23.85,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entran la lámina y la franja «$50 MILLONES»"
  },
  {
-  "sonido": "burbuja1",
+  "sonido": "burbuja-ref",
   "en": 27.41,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «+90% VENDIDO»"
  },
  {
-  "sonido": "burbuja2",
+  "sonido": "burbuja-ref",
   "en": 30.95,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «TU APARTAMENTO»"
  },
  {
-  "sonido": "burbuja1",
+  "sonido": "burbuja-ref",
   "en": 34.5,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «PISO 100»"
  },
@@ -239,35 +239,35 @@
   "dura": 2.4
  },
  {
-  "sonido": "burbuja2",
+  "sonido": "burbuja-ref",
   "en": 35.49,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «HURACANES»"
  },
  {
-  "sonido": "burbuja1",
+  "sonido": "burbuja-ref",
   "en": 37.05,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "entra la franja «VIVIRÍAS AHÍ»"
  },
  {
-  "sonido": "burbuja2",
+  "sonido": "burbuja-ref",
   "en": 37.7,
   "parte": "ataque",
-  "db": -13,
+  "db": -8,
   "semitonos": 0,
   "por": "aparece la opción SÍ"
  },
  {
-  "sonido": "burbuja1",
+  "sonido": "burbuja-ref",
   "en": 37.9,
   "parte": "ataque",
-  "db": -13,
-  "semitonos": 0,
+  "db": -8,
+  "semitonos": 1,
   "por": "aparece la opción JAMÁS"
  }
 ]
