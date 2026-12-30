@@ -89,3 +89,5 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
   (6,62) y `baja` (11,3). También se cambia `billetes` (4,12) por `vuelan`. Volúmenes: op1 -7/-8, op2 -10/-11, op3 -6/-7.
 - Eligió **«Opción 1 billetes»**: `op1-sube`, `op1-baja` y `vuelan`. Regla para el resto: el dinero suena con grabaciones
   reales, nunca sintetizado.
+- El sonido que sale del render entra 43 ms tarde. En esta versión se montó aparte (voz + música a 0,5 + efectos, y el
+  master del motor sobre un .mov con PCM) y queda a 25 ms de la cámara. Hacer lo mismo en la versión final.
