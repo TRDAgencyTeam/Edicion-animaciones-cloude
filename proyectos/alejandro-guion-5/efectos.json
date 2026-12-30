@@ -1,0 +1,55 @@
+[
+ {
+  "sonido": "etiqueta",
+  "en": 0.05,
+  "db": -5,
+  "graves": 70,
+  "por": "la etiqueta de precio cae y se queda colgando"
+ },
+ {
+  "sonido": "fajo",
+  "en": 4.06,
+  "db": -5,
+  "graves": 60,
+  "por": "golpe de los $3.000"
+ },
+ {
+  "sonido": "billetes",
+  "en": 4.12,
+  "db": -12,
+  "por": "los billetes salen volando de la etiqueta: la renta que se va"
+ },
+ {
+  "sonido": "contar",
+  "en": 6.62,
+  "db": -11,
+  "por": "la pila de billetes sube hasta el 20 %"
+ },
+ {
+  "sonido": "tachar",
+  "en": 7.78,
+  "db": -9,
+  "por": "se tacha el 20 % con el «No»"
+ },
+ {
+  "sonido": "quitar",
+  "en": 11.3,
+  "db": -12,
+  "semitonos": 1,
+  "por": "la pila baja del 20 al 3"
+ },
+ {
+  "sonido": "fajo",
+  "en": 12.47,
+  "db": -6,
+  "semitonos": 2,
+  "graves": 60,
+  "por": "se asienta el 3 %"
+ },
+ {
+  "sonido": "page-turn",
+  "en": 14.45,
+  "db": -13,
+  "por": "entra la hoja de los gastos de cierre"
+ }
+]

@@ -1,13 +1,6 @@
 {
-  "titulo": "POV: un vendedor de carros le pregunta a Alejandro cómo comprar casa sin el 20 % de inicial",
-  "voz": {
-    "id": "851ejYcv2BoNPjrkw93G",
-    "nombre": "Tony (ElevenLabs, voz de España, expresiva y rápida)",
-    "modelo": "eleven_v4",
-    "estabilidad": 0.35,
-    "similitud": 0.7,
-    "estilo": 0,
-    "velocidad": 1,
-    "pausa": 0.2
-  }
+  "titulo": "Alejandro_PrimerosGuiones_Guion 5",
+  "duracion": 16.46,
+  "adelanto": 0.05,
+  "subtitulo": false
 }

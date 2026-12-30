@@ -1,0 +1,305 @@
+{
+"duracion": 16.46,
+"palabras": [
+{
+"texto": "Alejandro,",
+"inicio": 0.05,
+"fin": 0.7
+},
+{
+"texto": "tú",
+"inicio": 0.83,
+"fin": 0.98
+},
+{
+"texto": "sabes",
+"inicio": 0.98,
+"fin": 1.22
+},
+{
+"texto": "que",
+"inicio": 1.22,
+"fin": 1.34
+},
+{
+"texto": "vendo",
+"inicio": 1.34,
+"fin": 1.58
+},
+{
+"texto": "carros,",
+"inicio": 1.58,
+"fin": 1.9
+},
+{
+"texto": "gano",
+"inicio": 2.03,
+"fin": 2.28
+},
+{
+"texto": "bastante",
+"inicio": 2.28,
+"fin": 2.68
+},
+{
+"texto": "bien",
+"inicio": 2.68,
+"fin": 3.0
+},
+{
+"texto": "y",
+"inicio": 3.22,
+"fin": 3.36
+},
+{
+"texto": "pago",
+"inicio": 3.4,
+"fin": 3.64
+},
+{
+"texto": "más",
+"inicio": 3.68,
+"fin": 3.88
+},
+{
+"texto": "de",
+"inicio": 3.88,
+"fin": 4.02
+},
+{
+"texto": "$3.000",
+"inicio": 4.04,
+"fin": 4.48
+},
+{
+"texto": "en",
+"inicio": 4.5,
+"fin": 4.62
+},
+{
+"texto": "renta.",
+"inicio": 4.62,
+"fin": 4.83
+},
+{
+"texto": "¿Y",
+"inicio": 4.86,
+"fin": 4.98
+},
+{
+"texto": "por",
+"inicio": 4.98,
+"fin": 5.08
+},
+{
+"texto": "qué",
+"inicio": 5.08,
+"fin": 5.14
+},
+{
+"texto": "no",
+"inicio": 5.14,
+"fin": 5.22
+},
+{
+"texto": "has",
+"inicio": 5.22,
+"fin": 5.34
+},
+{
+"texto": "comprado",
+"inicio": 5.34,
+"fin": 5.54
+},
+{
+"texto": "casa?",
+"inicio": 5.54,
+"fin": 5.8
+},
+{
+"texto": "Porque",
+"inicio": 5.93,
+"fin": 6.14
+},
+{
+"texto": "tengo",
+"inicio": 6.14,
+"fin": 6.28
+},
+{
+"texto": "que",
+"inicio": 6.28,
+"fin": 6.38
+},
+{
+"texto": "poner",
+"inicio": 6.38,
+"fin": 6.56
+},
+{
+"texto": "el",
+"inicio": 6.56,
+"fin": 6.7
+},
+{
+"texto": "20%",
+"inicio": 6.7,
+"fin": 7.18
+},
+{
+"texto": "inicial.",
+"inicio": 7.18,
+"fin": 7.56
+},
+{
+"texto": "No,",
+"inicio": 7.71,
+"fin": 7.99
+},
+{
+"texto": "para",
+"inicio": 8.05,
+"fin": 8.25
+},
+{
+"texto": "la",
+"inicio": 8.25,
+"fin": 8.41
+},
+{
+"texto": "primera",
+"inicio": 8.41,
+"fin": 8.67
+},
+{
+"texto": "casa",
+"inicio": 8.67,
+"fin": 8.95
+},
+{
+"texto": "no.",
+"inicio": 8.95,
+"fin": 9.17
+},
+{
+"texto": "Yo",
+"inicio": 9.24,
+"fin": 9.45
+},
+{
+"texto": "puedo",
+"inicio": 9.45,
+"fin": 9.63
+},
+{
+"texto": "ayudarte",
+"inicio": 9.63,
+"fin": 10.05
+},
+{
+"texto": "a",
+"inicio": 10.05,
+"fin": 10.21
+},
+{
+"texto": "conseguir",
+"inicio": 10.21,
+"fin": 10.57
+},
+{
+"texto": "préstamo",
+"inicio": 10.57,
+"fin": 11.19
+},
+{
+"texto": "desde",
+"inicio": 11.23,
+"fin": 11.55
+},
+{
+"texto": "tan",
+"inicio": 11.59,
+"fin": 11.79
+},
+{
+"texto": "solo",
+"inicio": 11.84,
+"fin": 12.14
+},
+{
+"texto": "el",
+"inicio": 12.15,
+"fin": 12.39
+},
+{
+"texto": "3%",
+"inicio": 12.41,
+"fin": 12.91
+},
+{
+"texto": "de",
+"inicio": 12.94,
+"fin": 13.07
+},
+{
+"texto": "inicial,",
+"inicio": 13.07,
+"fin": 13.53
+},
+{
+"texto": "si",
+"inicio": 13.65,
+"fin": 13.79
+},
+{
+"texto": "calificas.",
+"inicio": 13.79,
+"fin": 14.31
+},
+{
+"texto": "¿Y",
+"inicio": 14.45,
+"fin": 14.55
+},
+{
+"texto": "los",
+"inicio": 14.55,
+"fin": 14.69
+},
+{
+"texto": "gastos",
+"inicio": 14.69,
+"fin": 14.99
+},
+{
+"texto": "de",
+"inicio": 14.99,
+"fin": 15.09
+},
+{
+"texto": "cierre?",
+"inicio": 15.09,
+"fin": 15.41
+},
+{
+"texto": "Eso",
+"inicio": 15.55,
+"fin": 15.74
+},
+{
+"texto": "también",
+"inicio": 15.74,
+"fin": 15.99
+},
+{
+"texto": "es",
+"inicio": 15.99,
+"fin": 16.07
+},
+{
+"texto": "dinero.",
+"inicio": 16.07,
+"fin": 16.35
+}
+]
+}

@@ -60,3 +60,14 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
 - Vale para todos los clips: conversión a bt709 + `curves=all='0/0 0.2/0.17 0.5/0.48 0.8/0.76 1/0.93',eq=saturation=0.92`.
 - P2 (y mirar P3, misma luz) lleva además `colorbalance=rh=-0.012:bm=0.012:bh=0.018`, porque tira a amarillo (con más azul el techo salía rosado).
 - Saturación 0.86 con blancos a 0.90 se probó: quedaba apagado.
+
+## Gancho y primer tramo (0-16,5 s), en revisión
+- La línea dudosa del cliente es «Porque tengo que poner el 20 % inicial» (transcripción más precisa). Confirmar de oído.
+- Cortes de P1: 1,22-7,10 · 7,58-9,35 · 9,46-18,25. Las respuestas de Alejandro venían unos 8 dB más bajas: niveladas.
+- Los clips con color (medios/s1.mp4 y s2.mp4, 1620×2880) no se suben: se rehacen desde P1.mov con el filtro de «Color»
+  (s1: -ss 1.22 -t 6.1; s2: -ss 7.58 -t 10.9).
+- Música y efectos propios, hechos con `sonido/musica.py`. `page-turn` es de Kenney (CC0). Billete: imagen de dominio público.
+- Se probó y se quitó: velo azul en toda la parte baja (volvía gris la imagen) y billetes que cruzaban la cara.
+- Los fajos (pila1…20.png) salen de una captura de la v2 del Guion 1: provisionales hasta tener el PNG.
+- Máquina: en este entorno el motor no puede bajar Figtree. Se renderizó con una copia temporal de render.mjs que no la
+  pide. Las letras del vídeo van en `medios/`.
