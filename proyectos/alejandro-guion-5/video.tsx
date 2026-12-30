@@ -37,11 +37,11 @@ const Etiqueta: React.FC = () => {
   const { f, fps } = useVoz();
   const cae = spring({ frame: f + 7, fps, config: { damping: 11, mass: 0.7, stiffness: 120 } });
   const t = f / 60, g = Math.max(0, f - S(4.06)) / 60, golpe = f >= S(4.06) ? Math.exp(-g * 7) : 0;
-  const giro = -3 + 5.5 * Math.exp(-t * 1.4) * Math.sin(t * 5.6 + 0.4) + 1.1 * Math.sin(t * 1.7) + (f >= S(4.06) ? 7 * Math.exp(-g * 3) * Math.sin(g * 9) : 0);
+  const giro = 5.5 * Math.exp(-t * 1.4) * Math.sin(t * 5.6) + 0.35 * Math.sin(t * 1.7) + (f >= S(4.06) ? 7 * Math.exp(-g * 3) * Math.sin(g * 9) : 0);
   const fuera = interpolate(f, [S(4.88), S(5.2)], [0, -900], { ...lim, easing: Easing.in(Easing.cubic) });
   if (f > S(5.22)) return null;
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `translateY(${Math.max(-28, (cae - 1) * 300) + fuera}px) rotate(${giro}deg)`, transformOrigin: "840px -260px" }}>
+    <div style={{ position: "absolute", left: 55, top: 0, width: 1080, height: 1920, transform: `translateY(${Math.max(-28, (cae - 1) * 300) + fuera}px) rotate(${giro}deg)`, transformOrigin: "840px -260px" }}>
       <svg width={1080} height={1920} style={{ position: "absolute", overflow: "visible" }}><path d="M826 330 C 832 160 838 -60 840 -260" stroke="#e8edf3" strokeWidth={7} fill="none" /></svg>
       <div style={{ position: "absolute", left: 60, top: 285, width: 850, height: 330, borderRadius: 44, transform: `scale(${1 + 0.07 * golpe})`, background: "linear-gradient(135deg,#1d5a94 0%,#0c3762 38%,#022346 100%)", boxShadow: "0 50px 80px -20px #001a3acc, 0 8px 20px #0006, inset 0 2px 0 #ffffff55, inset 0 0 0 3px #ffffff1f", color: "#fff", padding: "32px 0 0 54px", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: -200, bottom: -200, width: 120, left: interpolate(f, [S(0.5), S(1.3)], [-300, 1100], lim), background: "linear-gradient(90deg,#fff0,#ffffff38,#fff0)", transform: "rotate(18deg)" }} />
@@ -84,18 +84,18 @@ const Pila: React.FC = () => {
   const botar = f >= S(12.47) && enD ? 1 + 0.05 * Math.exp(-(f - S(12.47)) / 9) * Math.cos((f - S(12.47)) / 3.2) : 1;
   return (
     <AbsoluteFill style={{ transform: `translateY(${sube}px)`, background: "linear-gradient(#fff 30%,#d5e1f0)", boxShadow: "0 -30px 80px #001a3a66" }}>
-      <div style={{ position: "absolute", left: 500 - 330, top: BASE - 120, width: 660, height: 150, background: "radial-gradient(closest-side,#02244a66,#02244a00)" }} />
+      <div style={{ position: "absolute", left: 540 - 330, top: BASE - 120, width: 660, height: 150, background: "radial-gradient(closest-side,#02244a66,#02244a00)" }} />
       {enD && Array.from({ length: 17 }, (_, i) => {
         // cada altura que se quita sale volando
         const kk = 20 - i, u = interpolate(kk - n, [0, 20], [0, 20]);
         const sale = S(11.32) + (S(12.44) - S(11.32)) * (0.12 + 0.76 * (i / 17)), v = (f - sale) / 60;
         if (v < 0 || v > 0.42 || u < 0) return null;
         const lado = i % 2 ? 1 : -1;
-        return <Img key={i} src={staticFile("pila1.png")} style={{ position: "absolute", left: 500 - 240 + lado * 2100 * v, top: BASE - 473 * ESC - (kk - 1) * H1 - 420 * v + 900 * v * v, width: 480, transform: `rotate(${lado * 60 * v}deg)`, opacity: interpolate(v, [0.2, 0.4], [1, 0], lim) }} />;
+        return <Img key={i} src={staticFile("pila1.png")} style={{ position: "absolute", left: 540 - 240 + lado * 2100 * v, top: BASE - 473 * ESC - (kk - 1) * H1 - 420 * v + 900 * v * v, width: 480, transform: `rotate(${lado * 60 * v}deg)`, opacity: interpolate(v, [0.2, 0.4], [1, 0], lim) }} />;
       })}
-      <Img src={staticFile(`pila${k}.png`)} style={{ position: "absolute", left: 500 - 240, top: BASE - 473 * ESC, width: 480, transform: `scale(${2 - botar},${botar})`, transformOrigin: "50% 100%" }} />
-      <div style={{ ...ancha, position: "absolute", left: 0, width: 1000, textAlign: "center", top: BASE - alto - 34 - tam * 0.9 - 26 * grande, fontSize: tam, transform: `scale(${1 + 0.12 * (enD ? Math.exp(-Math.max(0, f - S(12.47)) / 7) * (f >= S(12.47) ? 1 : 0) : 0) * (llega ? 1 : 0)})`, paddingBottom: 14, background: `linear-gradient(160deg,#4a8fd0,#0c3762 45%,${MARINO})`, WebkitBackgroundClip: "text", color: "transparent" }}>{k}%</div>
-      {enD && <div style={{ position: "absolute", left: 0, width: 1000, top: 372, textAlign: "center", fontFamily: M, fontWeight: 500, fontSize: 62, color: MARINO, opacity: interpolate(f, [S(12.5), S(12.7)], [0, 1], lim), transform: `translateY(${interpolate(f, [S(12.5), S(12.75)], [24, 0], { ...lim, easing: suave })}px)` }}>inicial desde</div>}
+      <Img src={staticFile(`pila${k}.png`)} style={{ position: "absolute", left: 540 - 240, top: BASE - 473 * ESC, width: 480, transform: `scale(${2 - botar},${botar})`, transformOrigin: "50% 100%" }} />
+      <div style={{ ...ancha, position: "absolute", left: 0, width: 1080, textAlign: "center", top: BASE - alto - 34 - tam * 0.9 - 26 * grande, fontSize: tam, transform: `scale(${1 + 0.12 * (enD ? Math.exp(-Math.max(0, f - S(12.47)) / 7) * (f >= S(12.47) ? 1 : 0) : 0) * (llega ? 1 : 0)})`, paddingBottom: 14, background: `linear-gradient(160deg,#4a8fd0,#0c3762 45%,${MARINO})`, WebkitBackgroundClip: "text", color: "transparent" }}>{k}%</div>
+      {enD && <div style={{ position: "absolute", left: 0, width: 1080, top: 372, textAlign: "center", fontFamily: M, fontWeight: 500, fontSize: 62, color: MARINO, opacity: interpolate(f, [S(12.5), S(12.7)], [0, 1], lim), transform: `translateY(${interpolate(f, [S(12.5), S(12.75)], [24, 0], { ...lim, easing: suave })}px)` }}>inicial desde</div>}
     </AbsoluteFill>
   );
 };
@@ -108,7 +108,7 @@ const Tachado: React.FC = () => {
   const raya = interpolate(f, [S(7.76), S(7.94)], [0, 1], { ...lim, easing: vaiven });
   const p = spring({ frame: f - S(7.76), fps, config: { damping: 9, stiffness: 200, mass: 0.5 } });
   return (
-    <div style={{ ...cristal, left: 215, top: 300, width: 580, height: 250, transform: `translateY(${-700 * sale}px) rotate(${-2.5 * p}deg)`, display: "flex", alignItems: "center", justifyContent: "center" }}>
+    <div style={{ ...cristal, left: 250, top: 300, width: 580, height: 250, transform: `translateY(${-700 * sale}px) scale(${1 + 0.05 * Math.sin(Math.min(1, p) * Math.PI)})`, display: "flex", alignItems: "center", justifyContent: "center" }}>
       <div style={{ ...ancha, fontSize: 176, opacity: 1 - 0.35 * raya }}>20%</div>
       <svg width={580} height={250} style={{ position: "absolute" }}><path d="M70 158 L510 96" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - raya} stroke={CIELO} strokeWidth={18} strokeLinecap="round" opacity={raya > 0 ? 1 : 0} /></svg>
     </div>
@@ -120,13 +120,13 @@ const Cierre: React.FC = () => {
   const p = spring({ frame: f - S(14.45), fps, config: { damping: 15, stiffness: 130, mass: 0.7 } });
   const linea = (i: number) => interpolate(f, [S(14.7 + i * 0.13), S(15.0 + i * 0.13)], [0, 1], { ...lim, easing: suave });
   return (
-    <div style={{ ...cristal, left: 70, top: 345, width: 840, height: 270, transform: `translateX(${(1 - p) * -1000}px)` }}>
-      <div style={{ position: "absolute", left: 46, top: -44, width: 226, height: 290, borderRadius: 14, background: "linear-gradient(160deg,#fff,#e3ebf5)", boxShadow: "0 26px 40px #001a3a88", transform: `rotate(${-6 + 8 * (1 - p)}deg)` }}>
-        <div style={{ position: "absolute", left: 24, top: 26, width: 110, height: 20, borderRadius: 6, background: MARINO }} />
-        {[0, 1, 2, 3].map((i) => <div key={i}><div style={{ position: "absolute", left: 24, top: 74 + i * 38, height: 11, width: 104 * linea(i), borderRadius: 6, background: "#b5c9e0" }} /><div style={{ position: "absolute", right: 24, top: 71 + i * 38, height: 16, width: 44 * linea(i), borderRadius: 6, background: "#2f73b3" }} /></div>)}
+    <div style={{ ...cristal, left: 130, top: 330, width: 820, height: 280, transform: `translateX(${(1 - p) * -1100}px)` }}>
+      <div style={{ position: "absolute", left: 40, top: 30, width: 176, height: 220, borderRadius: 14, background: "linear-gradient(160deg,#fff,#e3ebf5)", boxShadow: "0 26px 40px #001a3a88" }}>
+        <div style={{ position: "absolute", left: 20, top: 22, width: 86, height: 16, borderRadius: 6, background: MARINO }} />
+        {[0, 1, 2, 3].map((i) => <div key={i}><div style={{ position: "absolute", left: 20, top: 62 + i * 34, height: 10, width: 80 * linea(i), borderRadius: 6, background: "#b5c9e0" }} /><div style={{ position: "absolute", right: 20, top: 60 + i * 34, height: 14, width: 36 * linea(i), borderRadius: 6, background: "#2f73b3" }} /></div>)}
       </div>
-      <div style={{ position: "absolute", left: 320, top: 58, fontFamily: M, fontWeight: 500, fontSize: 54 }}>gastos de</div>
-      <div style={{ ...ancha, position: "absolute", left: 316, top: 124, fontSize: 116 }}>CIERRE</div>
+      <div style={{ position: "absolute", left: 262, top: 60, fontFamily: M, fontWeight: 500, fontSize: 54 }}>gastos de</div>
+      <div style={{ ...ancha, position: "absolute", left: 258, top: 126, fontSize: 120 }}>CIERRE</div>
     </div>
   );
 };
@@ -141,7 +141,7 @@ const Texto: React.FC = () => {
   const finas = b.palabras.filter((i) => !v.palabras[i].clave), claves = b.palabras.filter((i) => v.palabras[i].clave);
   const limpia = (x: string) => x.replace(/[.,]+$/, "");
   const largo = claves.map((i) => limpia(v.palabras[i].texto)).join(" ").length;
-  const tam = Math.min(112, 880 / (largo * 0.7));
+  const tam = Math.min(112, 800 / (largo * 0.7));
   const linea = (ids: number[], grande: boolean) => (
     <div style={{ display: "flex", justifyContent: "center", whiteSpace: "nowrap", columnGap: "0.24em", fontFamily: M, fontWeight: grande ? 800 : 500, fontSize: grande ? tam : 56, letterSpacing: grande ? "-.025em" : "-.02em", lineHeight: grande ? 1 : 1.08 }}>
       {ids.map((i) => {
@@ -151,7 +151,7 @@ const Texto: React.FC = () => {
     </div>
   );
   return (
-    <div style={{ position: "absolute", left: 40, width: 920, top: blanco ? 1225 : 1080, height: 190, display: "flex", flexDirection: "column", justifyContent: "center" }}>
+    <div style={{ position: "absolute", left: 80, width: 920, top: blanco ? 1225 : 1080, height: 190, display: "flex", flexDirection: "column", justifyContent: "center" }}>
       {finas.length > 0 && linea(finas, false)}
       {claves.length > 0 && linea(claves, true)}
     </div>

@@ -82,3 +82,5 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
 - Para P2, P3 y P4: partir de este mismo color y comparar la cara con los referentes.
 - «menos saturado el color»: saturación general a 0,84 y la de la piel de 1,42 a 1,16; la luz se queda igual. El plano
   sentado ya no lleva saturación extra. Este es el color vigente.
+- «Esta chueco el recuadro» (tarjeta de gastos de cierre): hoja recta y dentro de la tarjeta. De paso, todo centrado en
+  540 (tarjetas, pila, subtítulos) y nada inclinado en reposo; la etiqueta solo se mece al caer y con el golpe.
