@@ -5,3 +5,4 @@
 - ficha.mp3: «dom_play.mp3» de UnycodeAdmin, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/UnycodeAdmin/sounds/705347
 - desliza1.wav (recortado): «Paper slide» de Kingofgamers_cz, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Kingofgamers_cz/sounds/352914
 - desliza2.wav (recortado): «paper slide.wav» de semccab, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/semccab/sounds/154403
+- burbuja1.wav, burbuja2.wav: hechos para este vídeo

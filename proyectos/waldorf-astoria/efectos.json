@@ -1,32 +1,5 @@
 [
  {
-  "sonido": "obra2",
-  "en": 0.45,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 0,
-  "por": "el bloque 2 de la torre real encaja, como en una obra",
-  "dura": 0.28
- },
- {
-  "sonido": "obra1",
-  "en": 0.6,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -2,
-  "por": "el bloque 3 de la torre real encaja, como en una obra",
-  "dura": 0.28
- },
- {
-  "sonido": "obra2",
-  "en": 0.75,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -1,
-  "por": "el bloque 4 de la torre real encaja, como en una obra",
-  "dura": 0.16
- },
- {
   "sonido": "ficha",
   "en": 4.85,
   "parte": "ataque",
@@ -59,40 +32,36 @@
   "por": "la pieza 5 encaja, como una ficha"
  },
  {
-  "sonido": "desliza1",
+  "sonido": "burbuja1",
   "en": 5.45,
   "parte": "ataque",
-  "db": -7,
+  "db": -13,
   "semitonos": 0,
-  "por": "entra la franja «WALDORF ASTORIA»",
-  "dura": 0.34
+  "por": "entra la franja «WALDORF ASTORIA»"
  },
  {
-  "sonido": "desliza2",
+  "sonido": "burbuja2",
   "en": 8.75,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": 1,
-  "por": "entra la franja «DE FLORIDA»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «DE FLORIDA»"
  },
  {
-  "sonido": "desliza1",
+  "sonido": "burbuja1",
   "en": 9.77,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": -1,
-  "por": "entra la franja «100 PISOS»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «100 PISOS»"
  },
  {
-  "sonido": "desliza2",
+  "sonido": "burbuja2",
   "en": 11.05,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": 2,
-  "por": "entra la franja «1,000 PIES»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «1,000 PIES»"
  },
  {
   "sonido": "ficha",
@@ -103,13 +72,12 @@
   "por": "el cubo 1 se suelta"
  },
  {
-  "sonido": "desliza1",
+  "sonido": "burbuja1",
   "en": 12.45,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": -2,
-  "por": "entra la franja «9 CUBOS»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «9 CUBOS»"
  },
  {
   "sonido": "ficha",
@@ -198,94 +166,68 @@
   "dura": 1.6
  },
  {
-  "sonido": "desliza2",
+  "sonido": "burbuja2",
   "en": 15.55,
   "parte": "ataque",
-  "db": -7,
+  "db": -13,
   "semitonos": 0,
-  "por": "entra la franja «AÑO 2028»",
-  "dura": 0.34
+  "por": "entra la franja «AÑO 2028»"
  },
  {
-  "sonido": "desliza1",
+  "sonido": "burbuja1",
   "en": 17.3,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": 1,
-  "por": "entra la franja «VIVIR AQUÍ»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «VIVIR AQUÍ»"
  },
  {
-  "sonido": "desliza2",
+  "sonido": "burbuja2",
   "en": 21.4,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": -1,
-  "por": "entra la franja «$3 MILLONES»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «$3 MILLONES»"
  },
  {
-  "sonido": "desliza1",
+  "sonido": "burbuja1",
   "en": 22.9,
   "parte": "ataque",
-  "db": -9,
-  "semitonos": -2,
-  "por": "corte a la torre real",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "corte a la torre real"
  },
  {
-  "sonido": "desliza1",
+  "sonido": "burbuja2",
   "en": 23.85,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": 2,
-  "por": "entra la cocina con la franja «$50 MILLONES»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entran la lámina y la franja «$50 MILLONES»"
  },
  {
-  "sonido": "desliza1",
-  "en": 24.62,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -2,
-  "por": "entra el comedor",
-  "dura": 0.34
- },
- {
-  "sonido": "desliza2",
-  "en": 25.38,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -2,
-  "por": "entra el dormitorio",
-  "dura": 0.34
- },
- {
-  "sonido": "desliza2",
+  "sonido": "burbuja1",
   "en": 27.41,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": -2,
-  "por": "entra la franja «+90% VENDIDO»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «+90% VENDIDO»"
  },
  {
-  "sonido": "desliza1",
+  "sonido": "burbuja2",
   "en": 30.95,
   "parte": "ataque",
-  "db": -7,
+  "db": -13,
   "semitonos": 0,
-  "por": "entra la franja «TU APARTAMENTO»",
-  "dura": 0.34
+  "por": "entra la franja «TU APARTAMENTO»"
  },
  {
-  "sonido": "desliza2",
+  "sonido": "burbuja1",
   "en": 34.5,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": 1,
-  "por": "entra la franja «PISO 100»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «PISO 100»"
  },
  {
   "sonido": "trueno",
@@ -297,25 +239,23 @@
   "dura": 2.4
  },
  {
-  "sonido": "desliza1",
+  "sonido": "burbuja2",
   "en": 35.49,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": -1,
-  "por": "entra la franja «HURACANES»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «HURACANES»"
  },
  {
-  "sonido": "desliza2",
+  "sonido": "burbuja1",
   "en": 37.05,
   "parte": "ataque",
-  "db": -7,
-  "semitonos": 2,
-  "por": "entra la franja «VIVIRÍAS AHÍ»",
-  "dura": 0.34
+  "db": -13,
+  "semitonos": 0,
+  "por": "entra la franja «VIVIRÍAS AHÍ»"
  },
  {
-  "sonido": "ficha",
+  "sonido": "burbuja2",
   "en": 37.7,
   "parte": "ataque",
   "db": -13,
@@ -323,11 +263,11 @@
   "por": "aparece la opción SÍ"
  },
  {
-  "sonido": "ficha",
+  "sonido": "burbuja1",
   "en": 37.9,
   "parte": "ataque",
   "db": -13,
-  "semitonos": -3,
+  "semitonos": 0,
   "por": "aparece la opción JAMÁS"
  }
 ]
