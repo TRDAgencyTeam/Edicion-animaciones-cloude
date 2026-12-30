@@ -5,14 +5,14 @@ import { useVoz } from "@motor";
 
 const M = "MontserratPropia";
 const espera = delayRender("letras del vídeo");
-Promise.all([["ArchivoAncha", "archivo-ancha.ttf", "900"], [M, "montserrat-700.ttf", "700"], [M, "montserrat-800.ttf", "800"]].map(async ([n, a, w]) => {
+Promise.all([[M, "montserrat-500.ttf", "500"], [M, "montserrat-700.ttf", "700"], [M, "montserrat-800.ttf", "800"]].map(async ([n, a, w]) => {
   document.fonts.add(await new FontFace(n, `url(${staticFile(a)})`, { weight: w }).load());
 })).then(() => continueRender(espera));
 const MARINO = "#02244a", CIELO = "#a9cdef";
 const S = (s: number) => Math.round(s * 60);
 const lim = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const suave = Easing.bezier(0.22, 0.8, 0.2, 1), vaiven = Easing.inOut(Easing.cubic);
-const ancha: React.CSSProperties = { fontFamily: "ArchivoAncha", fontWeight: 900, letterSpacing: "-.045em", lineHeight: 0.9 };
+const ancha: React.CSSProperties = { fontFamily: M, fontWeight: 800, letterSpacing: "-.03em", lineHeight: 0.9 };
 
 // ───── la cámara sigue la cabeza de Alejandro (x, y en fracción del clip, cada medio segundo)
 const C1 = [[.55,.42],[.57,.41],[.57,.41],[.52,.40],[.41,.39],[.46,.385],[.50,.385],[.51,.375],[.51,.385],[.47,.385],[.46,.39],[.55,.41],[.56,.42]];
@@ -41,14 +41,14 @@ const Etiqueta: React.FC = () => {
   const fuera = interpolate(f, [S(4.88), S(5.2)], [0, -900], { ...lim, easing: Easing.in(Easing.cubic) });
   if (f > S(5.22)) return null;
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `translateY(${Math.max(-70, (cae - 1) * 300) + fuera}px) rotate(${giro}deg)`, transformOrigin: "840px -260px" }}>
+    <div style={{ position: "absolute", inset: 0, transform: `translateY(${Math.max(-28, (cae - 1) * 300) + fuera}px) rotate(${giro}deg)`, transformOrigin: "840px -260px" }}>
       <svg width={1080} height={1920} style={{ position: "absolute", overflow: "visible" }}><path d="M826 330 C 832 160 838 -60 840 -260" stroke="#e8edf3" strokeWidth={7} fill="none" /></svg>
-      <div style={{ position: "absolute", left: 60, top: 285, width: 850, height: 330, borderRadius: 44, transform: `scale(${1 + 0.07 * golpe})`, background: "linear-gradient(135deg,#1d5a94 0%,#0c3762 38%,#022346 100%)", boxShadow: "0 50px 80px -20px #001a3acc, 0 8px 20px #0006, inset 0 2px 0 #ffffff55, inset 0 0 0 3px #ffffff1f", color: "#fff", padding: "38px 0 0 54px", overflow: "hidden" }}>
+      <div style={{ position: "absolute", left: 60, top: 285, width: 850, height: 330, borderRadius: 44, transform: `scale(${1 + 0.07 * golpe})`, background: "linear-gradient(135deg,#1d5a94 0%,#0c3762 38%,#022346 100%)", boxShadow: "0 50px 80px -20px #001a3acc, 0 8px 20px #0006, inset 0 2px 0 #ffffff55, inset 0 0 0 3px #ffffff1f", color: "#fff", padding: "32px 0 0 54px", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: -200, bottom: -200, width: 120, left: interpolate(f, [S(0.5), S(1.3)], [-300, 1100], lim), background: "linear-gradient(90deg,#fff0,#ffffff38,#fff0)", transform: "rotate(18deg)" }} />
         <div style={{ position: "absolute", right: 40, top: 30, width: 62, height: 62, borderRadius: "50%", background: "radial-gradient(circle,#0c2c50 0 32%,#fff 36%,#8e9aa8 60%,#e9eef4 70%)" }} />
-        <div style={{ fontFamily: M, fontWeight: 700, fontSize: 44 }}>Vendo carros y pago</div>
-        <div style={{ ...ancha, fontSize: 146, marginTop: 14, width: 780, paddingBottom: 8, background: `linear-gradient(#fff 45%,${CIELO})`, WebkitBackgroundClip: "text", color: "transparent" }}>+$3.000</div>
-        <div style={{ fontFamily: M, fontWeight: 700, fontSize: 44, marginTop: 4 }}>de renta</div>
+        <div style={{ fontFamily: M, fontWeight: 500, fontSize: 48 }}>Vendo carros y pago</div>
+        <div style={{ ...ancha, fontSize: 172, marginTop: 4, width: 780, paddingBottom: 8, background: `linear-gradient(#fff 45%,${CIELO})`, WebkitBackgroundClip: "text", color: "transparent" }}>+$3.000</div>
+        <div style={{ fontFamily: M, fontWeight: 800, fontSize: 50, marginTop: -4 }}>DE RENTA</div>
       </div>
     </div>
   );
@@ -80,7 +80,7 @@ const Pila: React.FC = () => {
     : interpolate(f, [S(11.32), S(12.44)], [20, 3], { ...lim, easing: vaiven });
   const k = Math.round(n), llega = enD ? spring({ frame: f - S(12.47), fps, config: { damping: 10, stiffness: 170, mass: 0.6 } }) : 0;
   const grande = enD ? interpolate(f, [S(11.32), S(12.47)], [0, 1], { ...lim, easing: vaiven }) : 0;
-  const alto = (306 - (10 - n) * 16.3) * ESC, tam = 165 + 165 * grande;
+  const alto = (306 - (10 - n) * 16.3) * ESC, tam = 185 + 175 * grande;
   const botar = f >= S(12.47) && enD ? 1 + 0.05 * Math.exp(-(f - S(12.47)) / 9) * Math.cos((f - S(12.47)) / 3.2) : 1;
   return (
     <AbsoluteFill style={{ transform: `translateY(${sube}px)`, background: "linear-gradient(#fff 30%,#d5e1f0)", boxShadow: "0 -30px 80px #001a3a66" }}>
@@ -95,7 +95,7 @@ const Pila: React.FC = () => {
       })}
       <Img src={staticFile(`pila${k}.png`)} style={{ position: "absolute", left: 500 - 240, top: BASE - 473 * ESC, width: 480, transform: `scale(${2 - botar},${botar})`, transformOrigin: "50% 100%" }} />
       <div style={{ ...ancha, position: "absolute", left: 0, width: 1000, textAlign: "center", top: BASE - alto - 34 - tam * 0.9 - 26 * grande, fontSize: tam, transform: `scale(${1 + 0.12 * (enD ? Math.exp(-Math.max(0, f - S(12.47)) / 7) * (f >= S(12.47) ? 1 : 0) : 0) * (llega ? 1 : 0)})`, paddingBottom: 14, background: `linear-gradient(160deg,#4a8fd0,#0c3762 45%,${MARINO})`, WebkitBackgroundClip: "text", color: "transparent" }}>{k}%</div>
-      {enD && <div style={{ position: "absolute", left: 0, width: 1000, top: 372, textAlign: "center", fontFamily: M, fontWeight: 800, fontSize: 62, color: MARINO, opacity: interpolate(f, [S(12.5), S(12.7)], [0, 1], lim), transform: `translateY(${interpolate(f, [S(12.5), S(12.75)], [24, 0], { ...lim, easing: suave })}px)` }}>Inicial desde</div>}
+      {enD && <div style={{ position: "absolute", left: 0, width: 1000, top: 372, textAlign: "center", fontFamily: M, fontWeight: 500, fontSize: 62, color: MARINO, opacity: interpolate(f, [S(12.5), S(12.7)], [0, 1], lim), transform: `translateY(${interpolate(f, [S(12.5), S(12.75)], [24, 0], { ...lim, easing: suave })}px)` }}>inicial desde</div>}
     </AbsoluteFill>
   );
 };
@@ -125,8 +125,8 @@ const Cierre: React.FC = () => {
         <div style={{ position: "absolute", left: 24, top: 26, width: 110, height: 20, borderRadius: 6, background: MARINO }} />
         {[0, 1, 2, 3].map((i) => <div key={i}><div style={{ position: "absolute", left: 24, top: 74 + i * 38, height: 11, width: 104 * linea(i), borderRadius: 6, background: "#b5c9e0" }} /><div style={{ position: "absolute", right: 24, top: 71 + i * 38, height: 16, width: 44 * linea(i), borderRadius: 6, background: "#2f73b3" }} /></div>)}
       </div>
-      <div style={{ position: "absolute", left: 320, top: 58, fontFamily: M, fontWeight: 700, fontSize: 48 }}>Gastos de</div>
-      <div style={{ ...ancha, position: "absolute", left: 316, top: 128, fontSize: 104 }}>cierre</div>
+      <div style={{ position: "absolute", left: 320, top: 58, fontFamily: M, fontWeight: 500, fontSize: 54 }}>gastos de</div>
+      <div style={{ ...ancha, position: "absolute", left: 316, top: 124, fontSize: 116 }}>CIERRE</div>
     </div>
   );
 };
@@ -137,12 +137,23 @@ const Texto: React.FC = () => {
   const b = v.bloques.find((x) => f >= x.desde && f < x.hasta);
   if (!b) return null;
   const blanco = (f >= S(6.46) && f < S(7.65)) || (f >= S(11.18) && f < S(14.41));
-  return (
-    <div style={{ position: "absolute", left: 60, width: 880, top: blanco ? 1205 : 1225, height: 200, display: "flex", flexWrap: "wrap", alignContent: "center", alignItems: "baseline", justifyContent: "center", columnGap: 16, rowGap: 4 }}>
-      {b.palabras.map((i) => {
-        const w = v.palabras[i], p = interpolate(f, [w.fs, w.fs + 7], [0, 1], { ...lim, easing: suave });
-        return <span key={i} style={{ ...(w.clave ? { ...ancha, fontSize: 78, lineHeight: 1.05 } : { fontFamily: M, fontWeight: 800, fontSize: 58, lineHeight: 1.15 }), color: blanco ? (w.clave ? "#0c4a86" : MARINO) : "#fff", textShadow: blanco ? undefined : "0 3px 20px #001a3acc, 0 1px 4px #001a3acc", opacity: p, transform: `translateY(${(1 - p) * 18}px)`, filter: p < 1 ? `blur(${(1 - p) * 8}px)` : undefined }}>{w.texto}</span>;
+  // como en sus reels: una línea fina arriba y la clave debajo, grande y en mayúsculas
+  const finas = b.palabras.filter((i) => !v.palabras[i].clave), claves = b.palabras.filter((i) => v.palabras[i].clave);
+  const limpia = (x: string) => x.replace(/[.,]+$/, "");
+  const largo = claves.map((i) => limpia(v.palabras[i].texto)).join(" ").length;
+  const tam = Math.min(112, 880 / (largo * 0.7));
+  const linea = (ids: number[], grande: boolean) => (
+    <div style={{ display: "flex", justifyContent: "center", whiteSpace: "nowrap", columnGap: "0.24em", fontFamily: M, fontWeight: grande ? 800 : 500, fontSize: grande ? tam : 56, letterSpacing: grande ? "-.025em" : "-.02em", lineHeight: grande ? 1 : 1.08 }}>
+      {ids.map((i) => {
+        const w = v.palabras[i], p = interpolate(f, [w.fs, w.fs + 7], [0, 1], { ...lim, easing: suave }), x = limpia(w.texto);
+        return <span key={i} style={{ color: blanco ? MARINO : "#fff", textShadow: blanco ? undefined : "0 4px 22px #000000a0, 0 2px 6px #00000070", opacity: p, transform: `translateY(${(1 - p) * 16}px)`, filter: p < 1 ? `blur(${(1 - p) * 6}px)` : undefined }}>{grande ? x.toUpperCase() : x}</span>;
       })}
+    </div>
+  );
+  return (
+    <div style={{ position: "absolute", left: 40, width: 920, top: blanco ? 1225 : 1080, height: 190, display: "flex", flexDirection: "column", justifyContent: "center" }}>
+      {finas.length > 0 && linea(finas, false)}
+      {claves.length > 0 && linea(claves, true)}
     </div>
   );
 };
@@ -158,9 +169,8 @@ export default function Video() {
     <AbsoluteFill style={{ background: MARINO }}>
       <Sequence durationInFrames={S(5.88)}><Toma src="s1.mp4" c={C1} seg={f / 60} z={z1 + golpe} y={interpolate(f, [S(4.9), S(5.4)], [830, 760], { ...lim, easing: vaiven })} /></Sequence>
       <Sequence from={S(5.88)} durationInFrames={S(7.65) - S(5.88)}><Toma src="s2.mp4" c={C2} seg={(f - S(5.88)) / 60} z={1.4} /></Sequence>
-      <Sequence from={S(7.65)}><Sequence from={-S(1.88)}><Toma src="s2.mp4" c={C2} seg={s2} z={f < S(14.41) ? z3 : z4} y={f < S(9.3) ? 830 : f < S(14.41) ? 760 : 860} /></Sequence></Sequence>
+      <Sequence from={S(7.65)} style={{ filter: f >= S(14.41) ? "brightness(.89) saturate(1.1)" : undefined }}><Sequence from={-S(1.88)}><Toma src="s2.mp4" c={C2} seg={s2} z={f < S(14.41) ? z3 : z4} y={f < S(9.3) ? 830 : f < S(14.41) ? 760 : 860} /></Sequence></Sequence>
       <AbsoluteFill style={{ background: `linear-gradient(#021f40${f < S(5) ? "66" : "26"},#021f4000 30%)` }} />
-      <div style={{ position: "absolute", left: -140, right: -140, top: 1130, height: 390, background: "radial-gradient(closest-side,#021f4099,#021f4055 55%,#021f4000)" }} />
       <Billetes delante={false} />
       <Etiqueta />
       <Billetes delante />

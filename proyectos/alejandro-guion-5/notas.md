@@ -64,10 +64,19 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
 ## Gancho y primer tramo (0-16,5 s), en revisión
 - La línea dudosa del cliente es «Porque tengo que poner el 20 % inicial» (transcripción más precisa). Confirmar de oído.
 - Cortes de P1: 1,22-7,10 · 7,58-9,35 · 9,46-18,25. Las respuestas de Alejandro venían unos 8 dB más bajas: niveladas.
-- Los clips con color (medios/s1.mp4 y s2.mp4, 1620×2880) no se suben: se rehacen desde P1.mov con el filtro de «Color»
+- Los clips con color (medios/s1.mp4 y s2.mp4, 1620×2880) no se suben: se rehacen desde P1.mov con el color de la «Segunda vuelta»
   (s1: -ss 1.22 -t 6.1; s2: -ss 7.58 -t 10.9).
 - Música y efectos propios, hechos con `sonido/musica.py`. `page-turn` es de Kenney (CC0). Billete: imagen de dominio público.
 - Se probó y se quitó: velo azul en toda la parte baja (volvía gris la imagen) y billetes que cruzaban la cara.
 - Los fajos (pila1…20.png) salen de una captura de la v2 del Guion 1: provisionales hasta tener el PNG.
 - Máquina: en este entorno el motor no puede bajar Figtree. Se renderizó con una copia temporal de render.mjs que no la
   pide. Las letras del vídeo van en `medios/`.
+
+## Segunda vuelta del gancho
+- La usuaria mandó 4 capturas de los reels de Alejandro: «Maneja los textos y los subtítulos de esta manera». Una línea
+  fina en minúsculas y debajo la clave grande en MAYÚSCULAS, blanco, centrado al pecho. Montserrat 500 y 800 en todo
+  (también etiqueta, cifras y tarjetas); Archivo ancha, fuera.
+- «Dale corrección de color al video, se ve muy blanco él», con los Guiones 1 y 3 v2 de referente. **Este color sustituye
+  al de «Color»**: conversión a bt709 y `color/piel.cube` (lo genera `color/lut.py`): baja medios y calienta solo la piel.
+  Rostro, rojo/azul: antes 1,4-1,6; ahora 1,7-2,2; referentes 1,6-2,0. El plano sentado lleva además brillo 0,89.
+- Para P2, P3 y P4: partir de este mismo color y comparar la cara con los referentes.
