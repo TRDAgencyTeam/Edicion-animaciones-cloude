@@ -54,3 +54,9 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
   dejaba la piel naranja y quemada.
 - El fajo de la prueba está recortado de la v2 del Guion 1: hace falta el PNG original o una foto nueva.
 - Fotos: Openverse y Wikimedia limitaron las búsquedas. El banco conectado cobra 40 créditos por foto y quedan 49. No se gastó nada.
+
+## Color
+- La usuaria: «mejora el color si lo ves muy saturado y blanco, que se vea más natural».
+- Vale para todos los clips: conversión a bt709 + `curves=all='0/0 0.2/0.17 0.5/0.48 0.8/0.76 1/0.93',eq=saturation=0.92`.
+- P2 (y mirar P3, misma luz) lleva además `colorbalance=bm=0.03:bh=0.03:gh=-0.006`, porque tira a amarillo.
+- Saturación 0.86 con blancos a 0.90 se probó: quedaba apagado.
