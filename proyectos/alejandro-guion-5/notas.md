@@ -86,4 +86,4 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
   540 (tarjetas, pila, subtítulos) y nada inclinado en reposo; la etiqueta solo se mece al caer y con el golpe.
 - «El sonido de dinero en el 0:07 suena raro y si me dejas ver 3 opciones»: `contar` era sintetizado. Tres opciones con
   grabaciones reales CC0 (`sonido/dinero.py`): op1 contar a mano, op2 ráfaga, op3 fajos que caen; cada una con `sube`
-  (6,62) y `baja` (11,3). También se cambia `billetes` (4,12) por `vuelan`. Volúmenes: op1 -7/-8, op2 -10/-11, op3 -2/-3.
+  (6,62) y `baja` (11,3). También se cambia `billetes` (4,12) por `vuelan`. Volúmenes: op1 -7/-8, op2 -10/-11, op3 -6/-7.

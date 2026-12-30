@@ -14,10 +14,10 @@ g("op1-sube",bordes(l("conteo-mano",14.45,16.2,1.8))); g("op1-baja",bordes(l("co
 g("op2-sube",bordes(l("riffle1",.52,1.75,1.28,-3,7500),.02)); g("op2-baja",bordes(l("riffle1",3.13,3.80,.62,-4,6500),.02,.15))
 # 3. fajos que caen uno sobre otro, cada vez más seguidos
 def pila(ts,semis,vs):
-    r=np.zeros(int((max(ts)+.24)*SR))
+    r=np.zeros(int((max(ts)+.3)*SR))
     for t,m,v in zip(ts,semis,vs):
         x=bordes(l("libros",1.985,2.25,1,m,10000),.002,.17); i=int(t*SR); r[i:i+len(x)]+=x*v
-    return r
+    return r[:int((max(ts)+.26)*SR)]
 g("op3-sube",pila([0,.22,.40,.55,.68,.79],[-1,0,.7,1.5,2.2,3],[.6,.65,.7,.78,.85,1])); g("op3-baja",pila([0,.22,.42,.62,.84],[3,2,1,0,-1],[.8,.75,.7,.65,.6]))
 # los billetes que vuelan a los $3.000, reales
 g("vuelan",bordes(l("conteo-mano",.0,1.3,1.6),.005,.2))
