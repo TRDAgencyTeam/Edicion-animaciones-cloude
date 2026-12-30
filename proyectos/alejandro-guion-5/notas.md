@@ -34,3 +34,23 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
 - Gran angular: Alejandro sale pequeño y hay mucho techo. Hay 4K para acercar.
 - La mano y el reloj del que graba ocupan la parte baja izquierda: el subtítulo no puede ir siempre en el mismo sitio.
 - Instagram (perfil y reel de referencia) pide iniciar sesión: no se han podido ver.
+
+## Segunda entrega de información
+- Mauro ya vio las v2 de los guiones 1, 3 y 4: «La edición le gustó, lo que pide mejorar es el audio». Reglas de música en `preferencias.md`.
+- Cuatro capturas de sus reels: tarjeta de cristal con borde fino blanco y cifra enorme blanca; fondo blanco con marcos
+  finos azul marino, cifra ancha y pesada con degradado azul y foto real de casa montada sobre el borde; línea de tiempo
+  con fechas y foto en hexágono; barra de cristal «CASA» con botón de enviar. Son su línea: no se copian.
+
+## Propuesta (pendiente del visto bueno de la usuaria)
+- Promesa: «vendo carros, gano bien y pago +$3.000 de renta» se ve en el primer fotograma. Idea única: no hace falta el 20 %.
+- Motivo propio del tema: la etiqueta de precio que cuelga en los carros. Con ella se abre el vídeo.
+- 20 % contra 3 %: dos pilas de billetes a escala (20 alturas y 3). Siempre con «si calificas».
+- Mauricio: tarjeta de cristal azul. Se dice «cubiertos», sin cifra. Es su caso, no una promesa general.
+- Letra: Archivo ancha 900 para cifras (se acerca a sus reels), Montserrat (la de la marca) para lo demás.
+- Música por tramos: gancho con tensión → corte en seco antes de «No, para la primera casa no» → base cálida que abre en
+  el 3 % → baja a casi nada en «¿y los gastos de cierre?» → sube con Mauricio → corte en «¿cuál me conviene?» → pulso
+  sobrio con los dos años → cierre firme en el CTA, que acaba en el logo.
+- Color: los crudos son HLG BT.2020. Vale zscale (tin=bt709, pin=bt2020 → bt709) con curva suave; el tonemap mobius
+  dejaba la piel naranja y quemada.
+- El fajo de la prueba está recortado de la v2 del Guion 1: hace falta el PNG original o una foto nueva.
+- Fotos: Openverse y Wikimedia limitaron las búsquedas. El banco conectado cobra 40 créditos por foto y quedan 49. No se gastó nada.
