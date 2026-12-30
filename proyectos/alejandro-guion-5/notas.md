@@ -58,5 +58,5 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
 ## Color
 - La usuaria: «mejora el color si lo ves muy saturado y blanco, que se vea más natural».
 - Vale para todos los clips: conversión a bt709 + `curves=all='0/0 0.2/0.17 0.5/0.48 0.8/0.76 1/0.93',eq=saturation=0.92`.
-- P2 (y mirar P3, misma luz) lleva además `colorbalance=bm=0.03:bh=0.03:gh=-0.006`, porque tira a amarillo.
+- P2 (y mirar P3, misma luz) lleva además `colorbalance=rh=-0.012:bm=0.012:bh=0.018`, porque tira a amarillo (con más azul el techo salía rosado).
 - Saturación 0.86 con blancos a 0.90 se probó: quedaba apagado.
