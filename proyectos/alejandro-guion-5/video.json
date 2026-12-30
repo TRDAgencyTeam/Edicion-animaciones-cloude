@@ -1,0 +1,13 @@
+{
+  "titulo": "POV: un vendedor de carros le pregunta a Alejandro cómo comprar casa sin el 20 % de inicial",
+  "voz": {
+    "id": "851ejYcv2BoNPjrkw93G",
+    "nombre": "Tony (ElevenLabs, voz de España, expresiva y rápida)",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1,
+    "pausa": 0.2
+  }
+}
