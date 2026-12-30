@@ -50,5 +50,108 @@
   "en": 14.45,
   "db": -13,
   "por": "entra la hoja de los gastos de cierre"
+ },
+ {
+  "sonido": "asienta",
+  "en": 19.62,
+  "db": -6,
+  "por": "la casa nueva se coloca en pantalla",
+  "graves": 70
+ },
+ {
+  "sonido": "vuelan",
+  "en": 21.05,
+  "db": -9,
+  "por": "los billetes pasan de la constructora a los gastos de cierre"
+ },
+ {
+  "sonido": "asienta",
+  "en": 24.3,
+  "db": -7,
+  "por": "entra la tarjeta de Mauricio",
+  "graves": 70,
+  "semitonos": 2
+ },
+ {
+  "sonido": "switch",
+  "en": 26.35,
+  "db": -10,
+  "por": "visto en los gastos de cierre: cubiertos"
+ },
+ {
+  "sonido": "switch",
+  "en": 29.12,
+  "db": -10,
+  "por": "visto en la tasa: más baja",
+  "semitonos": 2
+ },
+ {
+  "sonido": "page-turn",
+  "en": 36.55,
+  "db": -11,
+  "por": "entra el primer año"
+ },
+ {
+  "sonido": "page-turn",
+  "en": 37.72,
+  "db": -10,
+  "por": "entra el segundo año",
+  "semitonos": 2
+ },
+ {
+  "sonido": "asienta",
+  "en": 40.38,
+  "db": -8,
+  "por": "entra la tarjeta de los taxes",
+  "graves": 70,
+  "semitonos": 2
+ },
+ {
+  "sonido": "switch",
+  "en": 41.05,
+  "db": -10,
+  "por": "visto en los taxes"
+ },
+ {
+  "sonido": "etiqueta",
+  "en": 43.2,
+  "db": -8,
+  "por": "vuelve la etiqueta del principio"
+ },
+ {
+  "sonido": "fajo",
+  "en": 46.14,
+  "db": -7,
+  "por": "golpe de los $3.000",
+  "graves": 60
+ },
+ {
+  "sonido": "mouse-click",
+  "en": 48.0,
+  "db": -11,
+  "por": "se rellena el campo 1 del formulario",
+  "semitonos": 0
+ },
+ {
+  "sonido": "mouse-click",
+  "en": 48.75,
+  "db": -11,
+  "por": "se rellena el campo 2 del formulario",
+  "semitonos": 1
+ },
+ {
+  "sonido": "mouse-click",
+  "en": 49.5,
+  "db": -11,
+  "por": "se rellena el campo 3 del formulario",
+  "semitonos": 2
+ },
+ {
+  "sonido": "fajo",
+  "en": 53.08,
+  "db": -5,
+  "por": "se asienta el logo",
+  "graves": 55,
+  "semitonos": -2
  }
 ]

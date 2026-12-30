@@ -91,3 +91,15 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
   reales, nunca sintetizado.
 - El sonido que sale del render entra 43 ms tarde. En esta versión se montó aparte (voz + música a 0,5 + efectos, y el
   master del motor sobre un .mov con PCM) y queda a 25 ms de la cámara. Hacer lo mismo en la versión final.
+
+## Resto del vídeo (16,46-54,6), v1 completa
+- «Seguir con el resto»: gancho aprobado, no se toca.
+- Montaje: P2 3,76-18,95 → 16,46 · P3 0,55-1,90 → 31,65 · P3 2,13-12,12 → 33,00 · P4 3,25-13,35 → 42,99 · logo desde 53,0.
+- Clips (30 fps, `color/piel.cube`, 1620×2880): s3 = P2 desde 3,76, recorte 1620×2880+270+800; s4 = P3 desde 0,55, igual;
+  s5 = P4 desde 3,25, recorte 1960×3484+100+0 (más cerca, el texto le tocaba la barbilla).
+- Voz: `sonido/voz.py` (cada frase al volumen del gancho). Música: `sonido/musica2.py`, un tramo por tema; se corta en
+  «¿Y cuál me conviene?» y acaba con el logo. Efectos: libro real (CC0), switch y mouse-click de Remotion.
+- Foto de la casa: la de la valla del manual de marca de Alejandro (marca.pdf, pág. 8). Falta la original si la hay.
+- Gráficos de los dos años sin cifras: son ilustrativos. La barra de «gastos de cierre» no se llena («aportan»); en
+  Mauricio sí se dice «cubiertos», que es su caso.
+- Se le oye «mi cliente de Mauricio» y «rellena (en) formulario»: el subtítulo pone «mi cliente Mauricio» y «rellena el formulario».

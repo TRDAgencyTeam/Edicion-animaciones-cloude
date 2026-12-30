@@ -6,3 +6,18 @@
  11.29 s  op1-baja      la pila baja del 20 al 3
  12.46 s  fajo          se asienta el 3 %
  14.44 s  page-turn     entra la hoja de los gastos de cierre
+ 19.61 s  asienta       la casa nueva se coloca en pantalla
+ 21.04 s  vuelan        los billetes pasan de la constructora a los gastos de cierre
+ 24.29 s  asienta       entra la tarjeta de Mauricio
+ 26.34 s  switch        visto en los gastos de cierre: cubiertos
+ 29.11 s  switch        visto en la tasa: más baja
+ 36.54 s  page-turn     entra el primer año
+ 37.71 s  page-turn     entra el segundo año
+ 40.37 s  asienta       entra la tarjeta de los taxes
+ 41.04 s  switch        visto en los taxes
+ 43.19 s  etiqueta      vuelve la etiqueta del principio
+ 46.13 s  fajo          golpe de los $3.000
+ 47.99 s  mouse-click   se rellena el campo 1 del formulario
+ 48.74 s  mouse-click   se rellena el campo 2 del formulario
+ 49.49 s  mouse-click   se rellena el campo 3 del formulario
+ 53.07 s  fajo          se asienta el logo
