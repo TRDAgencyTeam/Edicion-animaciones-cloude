@@ -1,9 +1,5 @@
 {
   "titulo": "Waldorf Astoria Miami: la torre de bloques de Lego",
   "fps": 30,
-  "subtitulo": {
-    "arriba": 1236, "tamano": 70, "interlineado": 84, "ancho": 780,
-    "borde": true, "dicha": "#F1EEE6",
-    "recuadro": { "color": "#E9B44C", "relleno": 0.28 }
-  }
+  "subtitulo": false
 }

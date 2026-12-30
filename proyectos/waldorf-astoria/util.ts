@@ -1,5 +1,6 @@
 import { interpolate, Easing } from "remotion";
-export const ORO = "#F2BE55";
+export const ROJO = "#C52014"; // medido en la imagen del creador
+export const VIVO = "#FF3B28"; // el rojo cuando es luz
 export const lim = (x: number) => Math.max(0, Math.min(1, x));
 /** 0→1 entre a y b (segundos), con su curva */
 export const paso = (t: number, a: number, b: number, e: (x: number) => number = Easing.inOut(Easing.cubic)) =>

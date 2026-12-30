@@ -5,11 +5,17 @@ import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { useVoz } from "@motor";
-import { ORO, cae, lim, paso, rebote, sale } from "./util";
+import { Banda } from "./Banda";
+import { VIVO, cae, lim, paso, rebote, sale } from "./util";
 
 const N = 9, H = 100 / N, W = 11.4;
 const DX = [0, 1.5, -1.1, 1.3, -1.5, 1.0, -1.3, 1.5, -0.7], DZ = [0, -1.0, 1.2, -0.6, 1.1, -1.3, 0.7, 1.2, -0.9];
-export const T0 = 7.7, T1 = 15.0;
+// los ratos en que se ve la torre en 3D
+export const RATOS: [number, number][] = [[7.7, 14.99], [20.9, 26.09], [27.22, 30.09], [34.4, 36.95]];
+export const en3D = (t: number) => RATOS.some(([a, b]) => t >= a && t < b);
+const TORMENTA = 34.4;
+const RAYOS = [34.62, 35.55, 36.3];
+const rayo = (t: number) => RAYOS.reduce((s, r) => s + (t < r ? 0 : Math.exp(-(t - r) * 9) * (0.65 + 0.35 * Math.cos((t - r) * 70))), 0);
 const PISOS: [number, number] = [9.75, 10.55];
 const ABRE = (i: number) => 12.42 + i * 0.085; // «nueve cubos gigantes»
 export const CIERRA = (i: number) => 14.36 + i * 0.062; // «la gravedad»
@@ -45,7 +51,7 @@ function cubo(i: number, t: number) {
 }
 
 // cámara: [segundo, posición, a dónde mira, ángulo]
-const CAM: [number, number[], number[], number][] = [
+const CAM1: [number, number[], number[], number][] = [
   [7.7, [30, 3, 42], [0, 26, 0], 62],
   [8.6, [38, 14, 60], [-1, 58, 0], 64],
   [9.75, [42, 30, 72], [-4, 63, 0], 64],
@@ -57,7 +63,24 @@ const CAM: [number, number[], number[], number][] = [
   [14.75, [16, 34, 84], [0, 56, 0], 62],
   [15.0, [18, 32, 88], [0, 55, 0], 62],
 ];
+const CAM2: typeof CAM = [
+  [20.9, [34, 8, 36], [-3, 24, 0], 60],
+  [22.6, [26, 15, 44], [-5, 31, 0], 60],
+  [23.5, [20, 36, 50], [-5, 48, 0], 60],
+  [24.7, [24, 97, 37], [-4, 95, 0], 58],
+  [26.1, [15, 101, 38], [-4, 96, 0], 56],
+];
+const CAM3: typeof CAM = [
+  [27.2, [26, 22, 76], [-7, 52, 0], 68],
+  [30.1, [-2, 30, 76], [-7, 52, 0], 67],
+];
+const CAM4: typeof CAM = [
+  [34.4, [70, 172, 104], [0, 84, 0], 58],
+  [35.6, [46, 136, 82], [0, 87, 0], 56],
+  [37.0, [26, 114, 60], [-2, 90, 0], 56],
+];
 function camaraEn(t: number) {
+  const CAM = t < 16 ? CAM1 : t < 26.5 ? CAM2 : t < 31 ? CAM3 : CAM4;
   const val = (g: (k: (typeof CAM)[number]) => number) => {
     let i = 0; while (i < CAM.length - 2 && t > CAM[i + 1][0]) i++;
     const tan = (j: number) => { const a = CAM[Math.max(0, j - 1)], b = CAM[Math.min(CAM.length - 1, j + 1)]; return (g(b) - g(a)) / (b[0] - a[0]); };
@@ -73,12 +96,27 @@ function camaraEn(t: number) {
 }
 const proyecta = (c: THREE.Camera, x: number, y: number, z: number) => { const v = new THREE.Vector3(x, y, z).project(c); return [(v.x * 0.5 + 0.5) * 1080, (0.5 - v.y * 0.5) * 1920]; };
 
-const cieloFrag = `varying vec3 d; void main(){ float h=normalize(d).y; float s=pow(max(0.,dot(normalize(d.xz),normalize(vec2(-.55,-.83)))),2.);
- vec3 a=vec3(.012,.022,.05), b=vec3(.05,.085,.17), c=mix(vec3(.13,.11,.17),vec3(.95,.45,.14),s);
- vec3 k=mix(c,b,smoothstep(0.,.28,h)); k=mix(k,a,smoothstep(.2,.8,h)); if(h<0.) k=mix(c,c*.12,smoothstep(0.,-.14,h)); gl_FragColor=vec4(k,1.);
+const cieloFrag = `varying vec3 d; uniform float tor; uniform float ray; void main(){ float h=normalize(d).y; float s=pow(max(0.,dot(normalize(d.xz),normalize(vec2(-.55,-.83)))),2.);
+ vec3 a=vec3(.012,.022,.05), b=vec3(.05,.085,.17), c=mix(vec3(.13,.11,.17),vec3(.92,.26,.12),s);
+ vec3 k=mix(c,b,smoothstep(0.,.28,h)); k=mix(k,a,smoothstep(.2,.8,h)); if(h<0.) k=mix(c,c*.12,smoothstep(0.,-.14,h)); k=mix(k,mix(vec3(.05,.06,.075),vec3(.012,.016,.025),smoothstep(-.1,.7,h))+vec3(.32,.36,.45)*ray,tor); gl_FragColor=vec4(k,1.);
  #include <colorspace_fragment>
  }`;
-const cieloMat = () => new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, vertexShader: "varying vec3 d; void main(){ d=(modelMatrix*vec4(position,0.)).xyz; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }", fragmentShader: cieloFrag });
+const cieloMat = () => new THREE.ShaderMaterial({ uniforms: { tor: { value: 0 }, ray: { value: 0 } }, side: THREE.BackSide, depthWrite: false, fog: false, vertexShader: "varying vec3 d; void main(){ d=(modelMatrix*vec4(position,0.)).xyz; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }", fragmentShader: cieloFrag });
+
+// el huracán visto desde arriba: la torre sale por el ojo
+const nubes = () => new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: { t: { value: 0 }, ray: { value: 0 }, capa: { value: 0 } },
+  vertexShader: "varying vec2 p; void main(){ p=position.xy; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }",
+  fragmentShader: `varying vec2 p; uniform float t; uniform float ray; uniform float capa;
+  float h(vec2 a){ return fract(sin(dot(a,vec2(127.1,311.7)))*43758.5453); }
+  float n(vec2 a){ vec2 i=floor(a),f=fract(a); f=f*f*(3.-2.*f); return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y); }
+  float fbm(vec2 a){ float s=0.,k=.5; for(int i=0;i<5;i++){ s+=k*n(a); a=a*2.03+7.1; k*=.5; } return s; }
+  void main(){ float r=length(p); float g=2.6*log(r+4.)-t*(1.1+capa*.25)+capa*1.7; mat2 m=mat2(cos(g),-sin(g),sin(g),cos(g)); vec2 q=m*p;
+   float brazo=.5+.5*sin(2.*atan(q.y,q.x)); float f=fbm(q*.05+capa*9.)*.75+fbm(q*.17)*.35;
+   float d=smoothstep(.22,.85,f+brazo*.34-.08); float ojo=smoothstep(13.+capa*5.,27.+capa*8.,r+7.*f); float fin=1.-smoothstep(170.,300.,r);
+   float l=smoothstep(.3,1.,f+brazo*.2); vec3 c=mix(vec3(.05,.06,.085),vec3(.42,.46,.54),l*l); c+=vec3(.55,.62,.8)*ray*(.35+l)*exp(-r*.012);
+   c+=vec3(.5,.06,.03)*exp(-abs(r-24.)*.11)*.5; gl_FragColor=vec4(c,d*ojo*fin*.97);
+   #include <colorspace_fragment>
+  }` });
 
 const Escena: React.FC<{ t: number }> = ({ t }) => {
   const { gl, scene, camera } = useThree();
@@ -88,15 +126,15 @@ const Escena: React.FC<{ t: number }> = ({ t }) => {
     const luz = new THREE.Mesh(new THREE.PlaneGeometry(60, 26), new THREE.MeshBasicMaterial({ color: new THREE.Color(2.4, 2.9, 3.8), side: THREE.DoubleSide })); luz.position.set(34, 24, 26); luz.lookAt(0, 0, 0); amb.add(luz);
     const env = new THREE.PMREMGenerator(gl).fromScene(amb, 0.03).texture;
     scene.environment = env; scene.fog = new THREE.Fog("#33272f", 110, 380);
-    const nivel = { value: 0 };
+    const nivel = { value: 0 }, venta = { value: 0 };
     const vidrio = Array.from({ length: N }, (_, i) => {
       const [map, luces] = fachada(26, 11, 13 * i + 5, 0.3);
       const mat = new THREE.MeshStandardMaterial({ map, emissiveMap: luces, emissive: "#ffffff", emissiveIntensity: 1.5, metalness: 0.75, roughness: 0.16, envMapIntensity: 1.9 });
       // las ventanas se encienden hasta el piso por el que va el contador
       mat.onBeforeCompile = (s) => {
-        s.uniforms.nivel = nivel;
+        s.uniforms.nivel = nivel; s.uniforms.venta = venta;
         s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying float alto;").replace("#include <begin_vertex>", "#include <begin_vertex>\nalto=(modelMatrix*vec4(position,1.)).y;");
-        s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float alto; uniform float nivel;").replace("#include <emissivemap_fragment>", "#include <emissivemap_fragment>\ntotalEmissiveRadiance*=mix(.22,1.,1.-smoothstep(nivel-.6,nivel+.1,alto));");
+        s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float alto; uniform float nivel; uniform float venta;").replace("#include <emissivemap_fragment>", "#include <emissivemap_fragment>\ntotalEmissiveRadiance*=mix(.22,1.,1.-smoothstep(nivel-.6,nivel+.1,alto));\n{ float v=1.-smoothstep(venta-.5,venta+.1,alto); vec3 b=diffuseColor.rgb; float vid=smoothstep(.03,.12,dot(b,vec3(.33))); totalEmissiveRadiance=mix(totalEmissiveRadiance,vec3(.6,.012,.008)*vid*(.6+1.1*dot(totalEmissiveRadiance,vec3(.3))),v); diffuseColor.rgb*=mix(vec3(1.),vec3(.4,.05,.04),v); }");
       };
       return mat;
     });
@@ -111,22 +149,28 @@ const Escena: React.FC<{ t: number }> = ({ t }) => {
       o.position.set(x, h / 2, z); o.scale.set(w, h, w); o.rotation.y = 0; o.updateMatrix(); ciudad.setMatrixAt(k++, o.matrix);
     }
     ciudad.count = k;
-    return { nivel, vidrio, ciudad, cielo: cieloMat(), caja: new THREE.BoxGeometry(W, H - 0.9, W), losa: new THREE.BoxGeometry(W + 0.35, 0.28, W + 0.35), cuello: new THREE.BoxGeometry(W - 1.4, 0.9, W - 1.4),
-      oro: new THREE.MeshStandardMaterial({ color: "#ffb84a", emissive: "#ff9d2e", emissiveIntensity: 1.9, roughness: 0.4 }), negro: new THREE.MeshStandardMaterial({ color: "#0c1016", metalness: 0.5, roughness: 0.5 }) };
+    return { nivel, venta, nubes: [0, 1, 2].map((k) => { const n = nubes(); n.uniforms.capa.value = k; return n; }), marco: new THREE.MeshBasicMaterial({ color: "#e8281a", toneMapped: false, transparent: true, opacity: 0.45, depthWrite: false }), vidrio, ciudad, cielo: cieloMat(), caja: new THREE.BoxGeometry(W, H - 0.9, W), losa: new THREE.BoxGeometry(W + 0.35, 0.28, W + 0.35), cuello: new THREE.BoxGeometry(W - 1.4, 0.9, W - 1.4),
+      oro: new THREE.MeshStandardMaterial({ color: "#c51010", emissive: "#ff0602", emissiveIntensity: 1.7, roughness: 0.4 }), negro: new THREE.MeshStandardMaterial({ color: "#0c1016", metalness: 0.5, roughness: 0.5 }) };
   }, [gl, scene]);
   const real = camera as THREE.PerspectiveCamera;
   real.position.copy(cam.position); real.quaternion.copy(cam.quaternion); real.fov = cam.fov; real.near = 0.5; real.far = 900;
   real.updateProjectionMatrix(); real.updateMatrixWorld();
-  m.nivel.value = t < PISOS[0] ? 0 : 100 * paso(t, PISOS[0], PISOS[1]) + 200 * paso(t, PISOS[1], PISOS[1] + 0.1);
+  m.venta.value = t > 27 && t < 31 ? 90 * paso(t, 27.45, 28.45) : -5;
+  const tor = t >= TORMENTA ? 1 : 0, ray = tor * rayo(t);
+  m.cielo.uniforms.tor.value = tor; m.cielo.uniforms.ray.value = ray;
+  m.nubes.forEach((n) => { n.uniforms.t.value = t - TORMENTA; n.uniforms.ray.value = ray; });
+  scene.environmentIntensity = tor ? 0.35 + ray : 1;
+  (scene.fog as THREE.Fog).color.set(tor ? "#3b4048" : "#33222a"); (scene.fog as THREE.Fog).near = tor ? 150 : 110; (scene.fog as THREE.Fog).far = tor ? 330 : 380;
+  m.nivel.value = t > 16 ? 300 : t < PISOS[0] ? 0 : 100 * paso(t, PISOS[0], PISOS[1]) + 200 * paso(t, PISOS[1], PISOS[1] + 0.1);
   const nivelY = m.nivel.value;
   return (
     <>
       <mesh material={m.cielo} position={cam.position}><sphereGeometry args={[600, 32, 24]} /></mesh>
-      <hemisphereLight args={["#9fb8e6", "#2b1c10", 0.9]} />
-      <directionalLight position={[40, 60, 60]} intensity={1.7} color="#cfe0ff" />
-      <directionalLight position={[-70, 25, -40]} intensity={3} color="#ff9b45" />
-      <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[1400, 1400]} /><meshStandardMaterial color="#0a111d" metalness={0.7} roughness={0.28} /></mesh>
-      <primitive object={m.ciudad} />
+      <hemisphereLight args={["#9fb8e6", "#2b1c10", tor ? 0.35 + ray * 3 : 0.9]} />
+      <directionalLight position={[40, 60, 60]} intensity={tor ? 0.4 + ray * 5 : 1.7} color="#cfe0ff" />
+      <directionalLight position={[-70, 25, -40]} intensity={tor ? 0 : 3} color="#ff6a3a" />
+      <mesh visible={!tor} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[1400, 1400]} /><meshStandardMaterial color="#0a111d" metalness={0.7} roughness={0.28} /></mesh>
+      <primitive object={m.ciudad} visible={!tor} />
       {Array.from({ length: N }, (_, i) => {
         const c = cubo(i, t);
         return (
@@ -138,57 +182,58 @@ const Escena: React.FC<{ t: number }> = ({ t }) => {
           </group>
         );
       })}
+      {tor > 0 && m.nubes.map((n, i) => <mesh key={i} material={n} position={[0, 64 + i * 5, 0]} rotation={[-Math.PI / 2, 0, 0]} renderOrder={i + 1}><planeGeometry args={[640, 640]} /></mesh>)}
+      {t > 23 && t < 26.2 && <mesh position={[DX[8], 98.2, DZ[8]]} material={m.marco}><boxGeometry args={[W + 1, 2.9 * paso(t, 24.2, 24.6, sale) + 0.01, W + 1]} /></mesh>}
       {t > PISOS[0] && t < PISOS[1] + 0.15 && (
-        <mesh position={[0, Math.min(nivelY, 100), 0]}><boxGeometry args={[W + 4.4, 0.35, W + 4.4]} /><meshBasicMaterial color="#ffd27a" /></mesh>
+        <mesh position={[0, Math.min(nivelY, 100), 0]}><boxGeometry args={[W + 4.4, 0.35, W + 4.4]} /><meshBasicMaterial color="#e0261a" toneMapped={false} /></mesh>
       )}
     </>
   );
 };
 
-const Cifra: React.FC<{ a: number; b: number; grande: string; chico: string; x: number; y: number; tam: number }> = ({ a, b, grande, chico, x, y, tam }) => {
-  const { t } = useVoz();
-  if (t < a || t > b) return null;
-  const e = paso(t, a, a + 0.2, sale), f = paso(t, b - 0.14, b, cae);
-  return (
-    <div style={{ position: "absolute", left: x, top: y, fontFamily: "Anton", color: "#fff", opacity: e * (1 - f), transform: `translateY(${(1 - e) * 50 - f * 40}px) scale(${0.86 + 0.14 * e})`, transformOrigin: "0 100%", textShadow: "0 8px 40px rgba(0,0,0,.65)" }}>
-      <div style={{ fontSize: tam, lineHeight: 1.02, background: "linear-gradient(180deg,#FFE9A8,#F2BE55 55%,#D98E22)", WebkitBackgroundClip: "text", textShadow: "none", color: "transparent", filter: "drop-shadow(0 6px 18px rgba(0,0,0,.55))", fontVariantNumeric: "tabular-nums" }}>{grande}</div>
-      <div style={{ fontSize: tam * 0.36, lineHeight: 1.1, letterSpacing: 2 }}>{chico}</div>
-    </div>
-  );
-};
-
 const LENTE = { fov: 60, near: 0.5, far: 900 };
+const azarL = (n: number) => { const x = Math.sin(n * 91.7) * 9631.3; return x - Math.floor(x); };
+const Lluvia: React.FC<{ t: number }> = ({ t }) => (
+  <svg width={1080} height={1920} style={{ position: "absolute" }}>
+    {Array.from({ length: 130 }, (_, i) => {
+      const v = 3.2 + 2.4 * azarL(i), q = (azarL(i + 200) + t * v) % 1, x = azarL(i + 400) * 1500 - 60 - q * 420, y = q * 2300 - 250, l = 90 + 120 * azarL(i + 600);
+      return <line key={i} x1={x} y1={y} x2={x - l * 0.2} y2={y + l} stroke="#cfe0f5" strokeWidth={1.5 + 2 * azarL(i + 800)} opacity={0.12 + 0.25 * azarL(i + 900)} />;
+    })}
+  </svg>
+);
+
 export const Torre3D: React.FC = () => {
   const { t } = useVoz();
-  if (t < T0 || t >= T1) return null;
+  if (!en3D(t)) return null;
   const cam = camaraEn(t);
-  const [px, py] = proyecta(cam, 0, 101, 0);
-  const alto = paso(t, 8.75, 9.05, sale) * (1 - paso(t, 9.6, 9.75));
-  const regla = paso(t, 10.98, 11.75, sale), reglaF = 1 - paso(t, 12.2, 12.36);
+  const uno = t < 16;
+  const regla = uno ? paso(t, 10.98, 11.75, sale) : 0, reglaF = 1 - paso(t, 12.2, 12.36);
   const [ax, ay] = proyecta(cam, 13, 0, 6), [bx, by] = proyecta(cam, 13, 100, 6);
   const X = ax + (bx - ax) * regla, Y = ay + (by - ay) * regla;
   const cuantos = Array.from({ length: N }, (_, i) => t >= ABRE(i)).filter(Boolean).length;
+  const [px, py] = proyecta(cam, 0, 101, 0);
+  const punta = uno ? paso(t, 8.75, 9.05, sale) * (1 - paso(t, 9.55, 9.7)) : 0;
   return (
     <AbsoluteFill style={{ background: "#05080f" }}>
       <ThreeCanvas width={1080} height={1920} camera={LENTE} gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.15 }}><Escena t={t} /></ThreeCanvas>
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(3,6,14,.35), transparent 22%, transparent 58%, rgba(3,6,14,.55) 74%, rgba(3,6,14,.7))" }} />
-      {alto > 0 && (
-        <div style={{ position: "absolute", left: px, top: py, opacity: alto, fontFamily: "Anton", color: "#fff", whiteSpace: "nowrap" }}>
-          <div style={{ position: "absolute", left: -11, top: -11, width: 22, height: 22, borderRadius: 99, background: ORO, boxShadow: `0 0 26px 8px ${ORO}` }} />
-          <div style={{ position: "absolute", right: 24, top: -2, width: 150 * alto, height: 4, background: ORO }} />
-          <div style={{ position: "absolute", right: 190, top: -62, fontSize: 60, lineHeight: 1.08, textAlign: "right", textShadow: "0 4px 24px #000" }}>EL MÁS ALTO<br /><span style={{ color: ORO }}>DE FLORIDA</span></div>
-        </div>
-      )}
-      <Cifra a={PISOS[0]} b={11.0} grande={String(Math.round(Math.min(100, nivelDe(t))))} chico="PISOS" x={70} y={560} tam={270} />
+      {t >= TORMENTA && <Lluvia t={t} />}
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(3,6,14,.35), transparent 22%, transparent 58%, rgba(3,6,14,.5) 74%, rgba(3,6,14,.65))" }} />
+      {punta > 0 && <div style={{ position: "absolute", left: px - 13, top: py - 13, width: 26, height: 26, borderRadius: 99, background: "#fff", opacity: punta, boxShadow: `0 0 30px 12px ${VIVO}` }} />}
       {regla > 0 && reglaF > 0 && (
-        <svg width={1080} height={1920} style={{ position: "absolute", opacity: reglaF, filter: "drop-shadow(0 0 8px rgba(255,180,60,.8))" }}>
-          <line x1={ax} y1={ay} x2={X} y2={Y} stroke={ORO} strokeWidth={6} />
-          {Array.from({ length: 11 }, (_, i) => { const [qx, qy] = proyecta(cam, 13, i * 10, 6); return i / 10 <= regla + 0.001 ? <line key={i} x1={qx} x2={qx + (i % 5 ? 20 : 40)} y1={qy} y2={qy} stroke={ORO} strokeWidth={5} /> : null; })}
+        <svg width={1080} height={1920} style={{ position: "absolute", opacity: reglaF, filter: `drop-shadow(0 0 9px ${VIVO})` }}>
+          <line x1={ax} y1={ay} x2={X} y2={Y} stroke="#fff" strokeWidth={6} />
+          {Array.from({ length: 11 }, (_, i) => { const [qx, qy] = proyecta(cam, 13, i * 10, 6); return i / 10 <= regla + 0.001 ? <line key={i} x1={qx} x2={qx + (i % 5 ? 20 : 40)} y1={qy} y2={qy} stroke="#fff" strokeWidth={5} /> : null; })}
         </svg>
       )}
-      <Cifra a={11.1} b={12.36} grande={`+${Math.max(1, Math.round(1000 * regla)).toLocaleString("en-US")}`} chico="PIES DE ALTURA" x={60} y={330} tam={200} />
-      <Cifra a={12.42} b={14.3} grande={String(Math.max(1, cuantos))} chico="CUBOS" x={70} y={300} tam={300} />
+      <Banda a={8.7} b={9.72} x={44} y={300} tam={84} linea="EL MÁS ALTO" texto="DE FLORIDA" />
+      <Banda a={9.72} b={10.98} x={44} y={560} tam={104} linea="UNA TORRE DE" texto={`${Math.round(100 * paso(t, PISOS[0], PISOS[1]))} PISOS`} />
+      <Banda a={11.0} b={12.36} x={44} y={330} tam={88} linea="MÁS DE" texto={`${Math.max(1, Math.round(1000 * regla)).toLocaleString("en-US")} PIES`} />
+      <Banda a={12.4} b={14.3} x={44} y={300} tam={104} linea="APILADOS" texto={`${Math.max(1, cuantos)} ${cuantos > 1 ? "CUBOS" : "CUBO"}`} />
+      <Banda a={21.35} b={23.45} x={44} y={320} tam={96} linea="APARTAMENTOS DESDE" texto={`$${Math.max(1, Math.round(3 * paso(t, 21.4, 21.95)))} MILLONES`} />
+      <Banda a={23.95} b={26.09} x={44} y={320} tam={96} linea="UN PENTHOUSE" texto={`$${Math.round(3 + 47 * paso(t, 24.3, 25.0))} MILLONES`} />
+      <Banda a={27.36} b={30.09} x={44} y={320} tam={96} linea="ANTES DE TERMINAR" texto={`+${Math.round(90 * paso(t, 27.45, 28.3))}% VENDIDO`} />
+      <Banda a={34.45} b={35.42} x={44} y={320} tam={120} linea="¿VIVIRÍAS EN EL" texto="PISO 100" />
+      <Banda a={35.44} b={36.95} x={44} y={320} tam={112} linea="EN TEMPORADA DE" texto="HURACANES" />
     </AbsoluteFill>
   );
 };
-const nivelDe = (t: number) => 100 * paso(t, PISOS[0], PISOS[1]);

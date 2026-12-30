@@ -232,5 +232,46 @@
   "semitonos": 0,
   "por": "la torre entera se cierra: el momento grande, una sola vez",
   "dura": 1.6
+ },
+ {
+  "sonido": "legodoble",
+  "en": 25.0,
+  "parte": "ataque",
+  "db": -10,
+  "semitonos": 2,
+  "por": "el contador llega a 50 millones"
+ },
+ {
+  "sonido": "legodoble",
+  "en": 28.3,
+  "parte": "ataque",
+  "db": -10,
+  "semitonos": -2,
+  "por": "el contador llega al 90 % vendido"
+ },
+ {
+  "sonido": "trueno",
+  "en": 34.62,
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 0,
+  "por": "cae el primer rayo sobre el huracán",
+  "dura": 2.4
+ },
+ {
+  "sonido": "lego6",
+  "en": 37.7,
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": 0,
+  "por": "aparece la opción SÍ"
+ },
+ {
+  "sonido": "lego4",
+  "en": 37.9,
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": -4,
+  "por": "aparece la opción JAMÁS"
  }
 ]

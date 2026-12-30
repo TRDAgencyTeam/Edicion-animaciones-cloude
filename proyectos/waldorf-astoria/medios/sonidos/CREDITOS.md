@@ -4,3 +4,4 @@
 - legopieza.mp3: «Lego Piece Pressed.wav» de 18hiltc, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/18hiltc/sounds/203939
 - golpe.mp3: «Bass Impact - Ki_01.mp3» de Kievinay, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Kievinay/sounds/512389
 - ladrillo.mp3: «Brick on soil.wav» de deleted_user_2104797, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/deleted_user_2104797/sounds/325268
+- trueno.mp3: «Thunder» de Fission9, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Fission9/sounds/465314
