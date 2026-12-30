@@ -177,10 +177,10 @@ const Constructora: React.FC = () => {
 };
 
 // ───── el caso de Mauricio
-const Fila: React.FC<{ en: number; v: number; a: string; b: string; y: number }> = ({ en, v, a, b, y }) => {
+const Fila: React.FC<{ en: number; v: number; a: string; b: string; y: number; h?: number }> = ({ en, v, a, b, y, h = 112 }) => {
   const { f } = useVoz(), p = interpolate(f, [S(en), S(en) + 16], [0, 1], { ...lim, easing: suave }), q = interpolate(f, [S(v) - 2, S(v) + 10], [0, 1], { ...lim, easing: suave });
   return (
-    <div style={{ position: "absolute", left: 44, right: 44, top: y, height: 112, borderTop: "2px solid #ffffff40", display: "flex", alignItems: "center", opacity: p, transform: `translateY(${(1 - p) * 24}px)`, fontFamily: M }}>
+    <div style={{ position: "absolute", left: 44, right: 44, top: y, height: h, borderTop: "2px solid #ffffff40", display: "flex", alignItems: "center", opacity: p, transform: `translateY(${(1 - p) * 24}px)`, fontFamily: M }}>
       <div style={{ fontWeight: 500, fontSize: 40, flex: 1, letterSpacing: "-.02em" }}>{a}</div>
       <div style={{ fontWeight: 800, fontSize: 44, letterSpacing: "-.02em", marginRight: 20, opacity: q, transform: `translateX(${(1 - q) * 20}px)` }}>{b}</div>
       <Visto en={v} t={58} claro />
@@ -200,7 +200,7 @@ const Mauricio: React.FC = () => {
       <div style={{ position: "absolute", left: 196, top: 44, fontFamily: M, fontWeight: 500, fontSize: 44, lineHeight: 1 }}>caso de mi cliente</div>
       <div style={{ ...ancha, position: "absolute", left: 193, top: 92, fontSize: 88 }}>MAURICIO</div>
       <Fila en={25.75} v={26.35} a="gastos de cierre" b="CUBIERTOS" y={200} />
-      <Fila en={28.62} v={29.12} a="tasa de interés" b="MÁS BAJA" y={312} />
+      <Fila en={28.62} v={29.12} a="tasa de interés" b="MÁS BAJA" y={312} h={96} />
     </div>
   );
 };

@@ -103,3 +103,6 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
 - Gráficos de los dos años sin cifras: son ilustrativos. La barra de «gastos de cierre» no se llena («aportan»); en
   Mauricio sí se dice «cubiertos», que es su caso.
 - Se le oye «mi cliente de Mauricio» y «rellena (en) formulario»: el subtítulo pone «mi cliente Mauricio» y «rellena el formulario».
+- Render: el vídeo entero de una vez falló; por tramos de ~570 fotogramas (988-1555, 1556-2125, 2126-2695, 2696-3275) va bien.
+  Se unen al gancho aprobado sin recodificar (concat de los mp4) y el sonido se mezcla aparte (voz + música×0,5 + efectos).
+- Enviada la v1 completa para aprobar. Pendiente de confirmar de oído: «tengo que poner» (0:06) y la música.
