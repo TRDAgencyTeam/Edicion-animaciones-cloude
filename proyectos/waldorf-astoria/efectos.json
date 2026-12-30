@@ -1,253 +1,264 @@
 [
  {
-  "sonido": "lego4",
+  "sonido": "obra2",
   "en": 0.45,
   "parte": "ataque",
-  "db": -5,
-  "semitonos": -3,
-  "por": "el bloque 2 de la torre encaja"
+  "db": -9,
+  "semitonos": 0,
+  "por": "el bloque 2 de la torre real encaja, como en una obra",
+  "dura": 0.28
  },
  {
-  "sonido": "lego6",
+  "sonido": "obra1",
   "en": 0.6,
-  "parte": "ataque",
-  "db": -5,
-  "semitonos": -1,
-  "por": "el bloque 3 de la torre encaja"
- },
- {
-  "sonido": "lego4",
-  "en": 0.75,
-  "parte": "ataque",
-  "db": -5,
-  "semitonos": -4,
-  "por": "el bloque 4 de la torre encaja"
- },
- {
-  "sonido": "lego6",
-  "en": 0.9,
-  "parte": "ataque",
-  "db": -5,
-  "semitonos": -6,
-  "por": "el bloque 5 de la torre encaja"
- },
- {
-  "sonido": "ladrillo",
-  "en": 0.9,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 0,
-  "por": "el último bloque cierra la torre: pesa",
-  "dura": 0.5
- },
- {
-  "sonido": "lego4",
-  "en": 4.85,
-  "parte": "ataque",
-  "db": -7,
-  "semitonos": 1,
-  "por": "la pieza de Lego 2 encaja"
- },
- {
-  "sonido": "lego6",
-  "en": 4.94,
-  "parte": "ataque",
-  "db": -7,
-  "semitonos": 3,
-  "por": "la pieza de Lego 3 encaja"
- },
- {
-  "sonido": "lego4",
-  "en": 5.03,
-  "parte": "ataque",
-  "db": -7,
-  "semitonos": 4,
-  "por": "la pieza de Lego 4 encaja"
- },
- {
-  "sonido": "lego6",
-  "en": 5.12,
-  "parte": "ataque",
-  "db": -7,
-  "semitonos": 6,
-  "por": "la pieza de Lego 5 encaja"
- },
- {
-  "sonido": "legodoble",
-  "en": 10.55,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": 0,
-  "por": "el contador llega a 100 pisos"
- },
- {
-  "sonido": "lego6",
-  "en": 12.42,
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": 0,
-  "por": "el cubo 1 se suelta y el número sube"
- },
- {
-  "sonido": "lego4",
-  "en": 12.505,
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": 1,
-  "por": "el cubo 2 se suelta y el número sube"
- },
- {
-  "sonido": "lego6",
-  "en": 12.59,
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": 2,
-  "por": "el cubo 3 se suelta y el número sube"
- },
- {
-  "sonido": "lego4",
-  "en": 12.675,
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": 3,
-  "por": "el cubo 4 se suelta y el número sube"
- },
- {
-  "sonido": "lego6",
-  "en": 12.76,
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": 4,
-  "por": "el cubo 5 se suelta y el número sube"
- },
- {
-  "sonido": "lego4",
-  "en": 12.845,
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": 5,
-  "por": "el cubo 6 se suelta y el número sube"
- },
- {
-  "sonido": "lego6",
-  "en": 12.93,
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": 6,
-  "por": "el cubo 7 se suelta y el número sube"
- },
- {
-  "sonido": "lego4",
-  "en": 13.015,
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": 7,
-  "por": "el cubo 8 se suelta y el número sube"
- },
- {
-  "sonido": "lego6",
-  "en": 13.1,
-  "parte": "ataque",
-  "db": -15,
-  "semitonos": 8,
-  "por": "el cubo 9 se suelta y el número sube"
- },
- {
-  "sonido": "lego4",
-  "en": 14.36,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -6,
-  "por": "el cubo 1 encaja en la torre"
- },
- {
-  "sonido": "lego6",
-  "en": 14.422,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -5,
-  "por": "el cubo 2 encaja en la torre"
- },
- {
-  "sonido": "lego4",
-  "en": 14.484,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -4,
-  "por": "el cubo 3 encaja en la torre"
- },
- {
-  "sonido": "lego6",
-  "en": 14.546,
-  "parte": "ataque",
-  "db": -9,
-  "semitonos": -3,
-  "por": "el cubo 4 encaja en la torre"
- },
- {
-  "sonido": "lego4",
-  "en": 14.608,
   "parte": "ataque",
   "db": -9,
   "semitonos": -2,
-  "por": "el cubo 5 encaja en la torre"
+  "por": "el bloque 3 de la torre real encaja, como en una obra",
+  "dura": 0.28
  },
  {
-  "sonido": "lego6",
-  "en": 14.67,
+  "sonido": "obra2",
+  "en": 0.75,
   "parte": "ataque",
   "db": -9,
   "semitonos": -1,
-  "por": "el cubo 6 encaja en la torre"
+  "por": "el bloque 4 de la torre real encaja, como en una obra",
+  "dura": 0.16
  },
  {
-  "sonido": "lego4",
-  "en": 14.732,
+  "sonido": "ficha",
+  "en": 4.85,
+  "parte": "ataque",
+  "db": -9,
+  "semitonos": -2,
+  "por": "la pieza 2 encaja, como una ficha"
+ },
+ {
+  "sonido": "ficha",
+  "en": 4.94,
   "parte": "ataque",
   "db": -9,
   "semitonos": 0,
-  "por": "el cubo 7 encaja en la torre"
+  "por": "la pieza 3 encaja, como una ficha"
  },
  {
-  "sonido": "lego6",
-  "en": 14.794,
+  "sonido": "ficha",
+  "en": 5.03,
   "parte": "ataque",
   "db": -9,
   "semitonos": 1,
-  "por": "el cubo 8 encaja en la torre"
+  "por": "la pieza 4 encaja, como una ficha"
  },
  {
-  "sonido": "lego4",
-  "en": 14.856,
+  "sonido": "ficha",
+  "en": 5.12,
   "parte": "ataque",
   "db": -9,
+  "semitonos": 3,
+  "por": "la pieza 5 encaja, como una ficha"
+ },
+ {
+  "sonido": "desliza1",
+  "en": 5.45,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": 0,
+  "por": "entra la franja «WALDORF ASTORIA»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza2",
+  "en": 8.75,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": 1,
+  "por": "entra la franja «DE FLORIDA»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza1",
+  "en": 9.77,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": -1,
+  "por": "entra la franja «100 PISOS»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza2",
+  "en": 11.05,
+  "parte": "ataque",
+  "db": -7,
   "semitonos": 2,
-  "por": "el cubo 9 encaja en la torre"
+  "por": "entra la franja «1,000 PIES»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "ficha",
+  "en": 12.42,
+  "parte": "ataque",
+  "db": -17,
+  "semitonos": -2.0,
+  "por": "el cubo 1 se suelta"
+ },
+ {
+  "sonido": "desliza1",
+  "en": 12.45,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": -2,
+  "por": "entra la franja «9 CUBOS»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "ficha",
+  "en": 12.59,
+  "parte": "ataque",
+  "db": -17,
+  "semitonos": -1.0,
+  "por": "el cubo 3 se suelta"
+ },
+ {
+  "sonido": "ficha",
+  "en": 12.76,
+  "parte": "ataque",
+  "db": -17,
+  "semitonos": 0.0,
+  "por": "el cubo 5 se suelta"
+ },
+ {
+  "sonido": "ficha",
+  "en": 12.93,
+  "parte": "ataque",
+  "db": -17,
+  "semitonos": 1.0,
+  "por": "el cubo 7 se suelta"
+ },
+ {
+  "sonido": "ficha",
+  "en": 13.1,
+  "parte": "ataque",
+  "db": -17,
+  "semitonos": 2.0,
+  "por": "el cubo 9 se suelta"
+ },
+ {
+  "sonido": "obra1",
+  "en": 14.36,
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": -3,
+  "por": "el cubo 1 vuelve a su sitio, como en una obra",
+  "dura": 0.3
+ },
+ {
+  "sonido": "obra2",
+  "en": 14.484,
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": -1,
+  "por": "el cubo 3 vuelve a su sitio, como en una obra",
+  "dura": 0.3
+ },
+ {
+  "sonido": "obra1",
+  "en": 14.608,
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": -4,
+  "por": "el cubo 5 vuelve a su sitio, como en una obra",
+  "dura": 0.3
+ },
+ {
+  "sonido": "obra2",
+  "en": 14.732,
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": -2,
+  "por": "el cubo 7 vuelve a su sitio, como en una obra",
+  "dura": 0.3
+ },
+ {
+  "sonido": "obra1",
+  "en": 14.856,
+  "parte": "ataque",
+  "db": -11,
+  "semitonos": -5,
+  "por": "el cubo 9 vuelve a su sitio, como en una obra",
+  "dura": 0.3
  },
  {
   "sonido": "golpe",
   "en": 14.86,
   "parte": "ataque",
-  "db": -7,
+  "db": -9,
   "semitonos": 0,
   "por": "la torre entera se cierra: el momento grande, una sola vez",
   "dura": 1.6
  },
  {
-  "sonido": "legodoble",
-  "en": 25.0,
+  "sonido": "desliza2",
+  "en": 15.55,
   "parte": "ataque",
-  "db": -10,
-  "semitonos": 2,
-  "por": "el contador llega a 50 millones"
+  "db": -7,
+  "semitonos": 0,
+  "por": "entra la franja «AÑO 2028»",
+  "dura": 0.34
  },
  {
-  "sonido": "legodoble",
-  "en": 28.3,
+  "sonido": "desliza1",
+  "en": 17.3,
   "parte": "ataque",
-  "db": -10,
+  "db": -7,
+  "semitonos": 1,
+  "por": "entra la franja «VIVIR AQUÍ»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza2",
+  "en": 21.4,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": -1,
+  "por": "entra la franja «$3 MILLONES»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza1",
+  "en": 24.0,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": 2,
+  "por": "entra la franja «$50 MILLONES»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza2",
+  "en": 27.41,
+  "parte": "ataque",
+  "db": -7,
   "semitonos": -2,
-  "por": "el contador llega al 90 % vendido"
+  "por": "entra la franja «+90% VENDIDO»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza1",
+  "en": 30.95,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": 0,
+  "por": "entra la franja «TU APARTAMENTO»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza2",
+  "en": 34.5,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": 1,
+  "por": "entra la franja «PISO 100»",
+  "dura": 0.34
  },
  {
   "sonido": "trueno",
@@ -259,19 +270,37 @@
   "dura": 2.4
  },
  {
-  "sonido": "lego6",
+  "sonido": "desliza1",
+  "en": 35.49,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": -1,
+  "por": "entra la franja «HURACANES»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "desliza2",
+  "en": 37.05,
+  "parte": "ataque",
+  "db": -7,
+  "semitonos": 2,
+  "por": "entra la franja «VIVIRÍAS AHÍ»",
+  "dura": 0.34
+ },
+ {
+  "sonido": "ficha",
   "en": 37.7,
   "parte": "ataque",
-  "db": -9,
+  "db": -13,
   "semitonos": 0,
   "por": "aparece la opción SÍ"
  },
  {
-  "sonido": "lego4",
+  "sonido": "ficha",
   "en": 37.9,
   "parte": "ataque",
-  "db": -9,
-  "semitonos": -4,
+  "db": -13,
+  "semitonos": -3,
   "por": "aparece la opción JAMÁS"
  }
 ]

@@ -1,7 +1,7 @@
-- lego6.mp3: «LEGO Click 6» de rioforce, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/rioforce/sounds/233652
-- lego4.mp3: «LEGO Click 4» de rioforce, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/rioforce/sounds/233646
-- legodoble.mp3: «LEGO Double Click 1» de rioforce, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/rioforce/sounds/233658
-- legopieza.mp3: «Lego Piece Pressed.wav» de 18hiltc, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/18hiltc/sounds/203939
 - golpe.mp3: «Bass Impact - Ki_01.mp3» de Kievinay, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Kievinay/sounds/512389
-- ladrillo.mp3: «Brick on soil.wav» de deleted_user_2104797, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/deleted_user_2104797/sounds/325268
 - trueno.mp3: «Thunder» de Fission9, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Fission9/sounds/465314
+- obra1.mp3: «Brick Drop on Paver 1.wav» de dichardson, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/dichardson/sounds/570964
+- obra2.mp3: «Brick Drop on Paver 2.wav» de dichardson, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/dichardson/sounds/570963
+- ficha.mp3: «dom_play.mp3» de UnycodeAdmin, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/UnycodeAdmin/sounds/705347
+- desliza1.wav (recortado): «Paper slide» de Kingofgamers_cz, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/Kingofgamers_cz/sounds/352914
+- desliza2.wav (recortado): «paper slide.wav» de semccab, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/semccab/sounds/154403
