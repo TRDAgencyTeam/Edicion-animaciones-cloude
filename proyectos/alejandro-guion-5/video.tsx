@@ -190,10 +190,10 @@ const Fila: React.FC<{ en: number; v: number; a: string; b: string; y: number }>
 const Mauricio: React.FC = () => {
   const { f, fps } = useVoz();
   if (f < S(24.12) || f > S(30.4)) return null;
-  const p = spring({ frame: f - S(24.18), fps, config: { damping: 15, stiffness: 130, mass: 0.7 } }), s = interpolate(f, [S(30.02), S(30.3)], [0, 1], { ...lim, easing: Easing.in(Easing.cubic) });
-  const c = { ...lim, easing: vaiven }, alto = 200 + 112 * interpolate(f, [S(25.55), S(25.85)], [0, 1], c) + 112 * interpolate(f, [S(28.45), S(28.75)], [0, 1], c);
+  const p = spring({ frame: f - S(24.18), fps, config: { damping: 15, stiffness: 130, mass: 0.7 } }), s = interpolate(f, [S(29.84), S(30.08)], [0, 1], { ...lim, easing: Easing.in(Easing.cubic) });
+  const c = { ...lim, easing: vaiven }, alto = 200 + 112 * interpolate(f, [S(25.55), S(25.85)], [0, 1], c) + 98 * interpolate(f, [S(28.45), S(28.75)], [0, 1], c);
   return (
-    <div style={{ ...cristal, left: 100, top: 290, width: 880, height: alto, overflow: "hidden", transform: `translateY(${(1 - p) * -700 - s * 900}px)` }}>
+    <div style={{ ...cristal, left: 100, top: 290, width: 880, height: alto, overflow: "hidden", transform: `translateY(${(1 - p) * -700 - s * 900 - interpolate(f, [S(28.45), S(28.75)], [0, 18], c)}px)` }}>
       <div style={{ position: "absolute", left: 44, top: 40, width: 120, height: 120, borderRadius: 34, background: "linear-gradient(160deg,#fff,#d5e1f0)" }}>
         <svg viewBox="0 0 120 120" width={120} height={120}><circle cx={60} cy={45} r={19} fill={MARINO} /><path d="M24 98 C26 74 42 68 60 68 C78 68 94 74 96 98 Z" fill={MARINO} /></svg>
       </div>
@@ -212,7 +212,7 @@ const Anio: React.FC<{ en: number; x: number; n: string; m: number[] }> = ({ en,
   const p = spring({ frame: f - S(en), fps, config: { damping: 15, stiffness: 130, mass: 0.7 } }), j = Math.max(0, (f - S(39.1)) / 60);
   if (f < S(en) - 2) return null;
   return (
-    <div style={{ position: "absolute", left: x, top: 350, width: 410, height: 560, borderRadius: 40, background: "linear-gradient(170deg,#fff 40%,#dce6f3)", boxShadow: "0 50px 80px -24px #000a1ccc", transform: `translateY(${(1 - p) * 900}px)` }}>
+    <div style={{ position: "absolute", left: x, top: 350, width: 410, height: 560, borderRadius: 40, background: "linear-gradient(170deg,#fff 40%,#dce6f3)", boxShadow: "0 50px 80px -24px #000a1ccc", transform: `translateY(${(1 - p) * -1000}px)` }}>
       <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 128, borderRadius: "40px 40px 0 0", background: "linear-gradient(135deg,#4a8fd0,#1d5a94)", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", gap: 16, fontFamily: M }}><span style={{ fontWeight: 500, fontSize: 52 }}>año</span><span style={{ ...ancha, fontSize: 84 }}>{n}</span></div>
       <div style={{ position: "absolute", left: 34, right: 34, bottom: 44, height: 330, display: "flex", alignItems: "flex-end", gap: 8, borderBottom: `4px solid ${MARINO}` }}>
         {m.map((h, i) => {
@@ -342,7 +342,7 @@ export default function Video() {
       <Sequence from={S(5.88)} durationInFrames={S(7.65) - S(5.88)}><Toma src="s2.mp4" c={C2} seg={(f - S(5.88)) / 60} z={1.4} /></Sequence>
       <Sequence from={S(7.65)} durationInFrames={S(16.46) - S(7.65)} style={{ filter: f >= S(14.41) ? "brightness(.89)" : undefined }}><Sequence from={-S(1.88)}><Toma src="s2.mp4" c={C2} seg={s2} z={f < S(14.41) ? z3 : z4} y={f < S(9.3) ? 830 : f < S(14.41) ? 760 : 860} /></Sequence></Sequence>
       <AbsoluteFill style={{ background: `linear-gradient(#021f40${f < S(5) ? "66" : "26"},#021f4000 30%)` }} />
-      <Sequence from={S(16.46)} durationInFrames={S(31.65) - S(16.46)}><Toma src="s3.mp4" c={C3} seg={f / 60 - 16.46} z={zoom3} y={f >= S(24.1) && f < S(30.1) ? 965 : 780} x={540} /></Sequence>
+      <Sequence from={S(16.46)} durationInFrames={S(31.65) - S(16.46)}><Toma src="s3.mp4" c={C3} seg={f / 60 - 16.46} z={zoom3} y={f >= S(24.1) && f < S(30.1) ? interpolate(f, [S(28.3), S(28.8)], [965, 992], { ...lim, easing: vaiven }) : 780} x={540} /></Sequence>
       <Sequence from={S(31.65)} durationInFrames={S(33.0) - S(31.65)}><Toma src="s4.mp4" c={C4} seg={f / 60 - 31.65} z={1.3} y={780} x={540} /></Sequence>
       <Sequence from={S(33.0)} durationInFrames={S(42.99) - S(33.0)}><Sequence from={-S(1.58)}><Toma src="s4.mp4" c={C4} seg={f / 60 - 33.0 + 1.58} z={zoom4} y={f >= S(39.9) && f < S(42.33) ? 860 : 780} x={540} /></Sequence></Sequence>
       <Sequence from={S(42.99)} durationInFrames={S(53.4) - S(42.99)}><Toma src="s5.mp4" c={C5} seg={f / 60 - 42.99} z={zoom5} y={905} x={540} /></Sequence>
