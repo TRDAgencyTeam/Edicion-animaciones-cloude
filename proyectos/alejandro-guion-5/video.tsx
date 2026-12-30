@@ -169,7 +169,7 @@ export default function Video() {
     <AbsoluteFill style={{ background: MARINO }}>
       <Sequence durationInFrames={S(5.88)}><Toma src="s1.mp4" c={C1} seg={f / 60} z={z1 + golpe} y={interpolate(f, [S(4.9), S(5.4)], [830, 760], { ...lim, easing: vaiven })} /></Sequence>
       <Sequence from={S(5.88)} durationInFrames={S(7.65) - S(5.88)}><Toma src="s2.mp4" c={C2} seg={(f - S(5.88)) / 60} z={1.4} /></Sequence>
-      <Sequence from={S(7.65)} style={{ filter: f >= S(14.41) ? "brightness(.89) saturate(1.1)" : undefined }}><Sequence from={-S(1.88)}><Toma src="s2.mp4" c={C2} seg={s2} z={f < S(14.41) ? z3 : z4} y={f < S(9.3) ? 830 : f < S(14.41) ? 760 : 860} /></Sequence></Sequence>
+      <Sequence from={S(7.65)} style={{ filter: f >= S(14.41) ? "brightness(.89)" : undefined }}><Sequence from={-S(1.88)}><Toma src="s2.mp4" c={C2} seg={s2} z={f < S(14.41) ? z3 : z4} y={f < S(9.3) ? 830 : f < S(14.41) ? 760 : 860} /></Sequence></Sequence>
       <AbsoluteFill style={{ background: `linear-gradient(#021f40${f < S(5) ? "66" : "26"},#021f4000 30%)` }} />
       <Billetes delante={false} />
       <Etiqueta />

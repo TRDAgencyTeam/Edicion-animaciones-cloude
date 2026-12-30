@@ -1,7 +1,7 @@
 import numpy as np,sys,colorsys
 from PIL import Image
 def rampa(x,a,b,c,d): return np.clip(np.minimum((x-a)/(b-a),(d-x)/(d-c)),0,1)
-def grade(c,tono=((0,0),(.12,.075),(.25,.18),(.5,.405),(.75,.665),(.9,.82),(1,.93)),piel=(.90,1.42,.30)):
+def grade(c,tono=((0,0),(.12,.075),(.25,.18),(.5,.405),(.75,.665),(.9,.82),(1,.93)),piel=(.90,1.16,.25),sat=.84):
     Y=c@np.array([.2126,.7152,.0722]); xs,ys=zip(*tono)
     # curva suave
     from numpy import interp
@@ -18,6 +18,7 @@ def grade(c,tono=((0,0),(.12,.075),(.25,.18),(.5,.405),(.75,.665),(.9,.82),(1,.9
     M=sk.max(-1); m=sk.min(-1); obj=m+(M-m)*(22/60); sk[...,1]+= (obj-sk[...,1])*kH
     sk*=kY
     o=o+(sk-o)*w[...,None]
+    Yf=(o@np.array([.2126,.7152,.0722]))[...,None]; o=Yf+(o-Yf)*sat  # menos saturado en todo
     return np.clip(o,0,1)
 if __name__=='__main__':
     n=33; a=np.linspace(0,1,n); B,G,R=np.meshgrid(a,a,a,indexing='ij'); t=grade(np.stack([R,G,B],-1).reshape(-1,3))

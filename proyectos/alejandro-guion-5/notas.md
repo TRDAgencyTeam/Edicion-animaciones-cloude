@@ -80,3 +80,5 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
   al de «Color»**: conversión a bt709 y `color/piel.cube` (lo genera `color/lut.py`): baja medios y calienta solo la piel.
   Rostro, rojo/azul: antes 1,4-1,6; ahora 1,7-2,2; referentes 1,6-2,0. El plano sentado lleva además brillo 0,89.
 - Para P2, P3 y P4: partir de este mismo color y comparar la cara con los referentes.
+- «menos saturado el color»: saturación general a 0,84 y la de la piel de 1,42 a 1,16; la luz se queda igual. El plano
+  sentado ya no lleva saturación extra. Este es el color vigente.
