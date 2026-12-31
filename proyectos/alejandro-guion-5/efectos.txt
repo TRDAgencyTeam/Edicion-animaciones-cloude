@@ -1,6 +1,8 @@
   0.04 s  etiqueta      la etiqueta de precio cae y se queda colgando
+  1.82 s  carro         «vendo carros»: el carro que se abre con el mando
   4.05 s  fajo          golpe de los $3.000
   4.11 s  vuelan        los billetes salen volando de la etiqueta: la renta que se va
+  5.41 s  llaves        «comprado casa»: las llaves de la casa
   6.61 s  op1-sube      la pila de billetes sube hasta el 20 %
   7.77 s  tachar        se tacha el 20 % con el «No»
  11.29 s  op1-baja      la pila baja del 20 al 3
@@ -16,8 +18,9 @@
  40.37 s  asienta       entra la tarjeta de los taxes
  41.04 s  switch        visto en los taxes
  43.19 s  etiqueta      vuelve la etiqueta del principio
+ 43.79 s  carro         «si vendes carros»: el mismo carro del principio
  46.13 s  fajo          golpe de los $3.000
  47.99 s  mouse-click   se rellena el campo 1 del formulario
  48.74 s  mouse-click   se rellena el campo 2 del formulario
  49.49 s  mouse-click   se rellena el campo 3 del formulario
- 53.07 s  fajo          se asienta el logo
+ 53.07 s  asienta       se asienta el logo

@@ -106,3 +106,12 @@ La voz es la grabada, no se genera. Los crudos (Drive, 4K vertical, 30 fps) no s
 - Render: el vídeo entero de una vez falló; por tramos de ~570 fotogramas (988-1555, 1556-2125, 2126-2695, 2696-3275) va bien.
   Se unen al gancho aprobado sin recodificar (concat de los mp4) y el sonido se mezcla aparte (voz + música×0,5 + efectos).
 - Enviada la v1 completa para aprobar. Pendiente de confirmar de oído: «tengo que poner» (0:06) y la música.
+
+## Música: «no me gustó la música de fondo, me das 3 opciones»
+- La sintetizada queda descartada. Tres opciones con música real de Kevin MacLeod (incompetech.com, CC BY 4.0, hay que nombrarlo
+  en el texto de la publicación), montadas con `sonido/opciones.py`: tensión en el gancho, corte en el «No», esperanza, vuelve la
+  duda en los gastos de cierre, solución, sube con Mauricio, se aparta en «nada de eso», silencio en la pregunta, seria en «la
+  clave», y la llamada con golpe final en el logo.
+  1 I Can Feel it Coming + Chill Wave · 2 Industrial Cinematic + Inspired + Dreamer · 3 Deadly Roulette + Miami Viceroy + Your Call
+- Efectos con sentido en el gancho: mando del carro tras «vendo carros» (y en la llamada) y llaves en «comprado casa». El logo ya
+  no lleva el golpe de billetes. La mezcla nueva va en estéreo.

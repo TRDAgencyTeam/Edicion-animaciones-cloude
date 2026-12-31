@@ -1,1 +1,4 @@
 - conteo-mano.mp3: «Manual banknote counting.mp3» de sounds-mp3, licencia cc0 1.0 (no hace falta nombrarlo), https://freesound.org/people/sounds-mp3/sounds/538771
+- carro.wav: «unlock car with beep.wav» de jrssandoval, CC0, https://freesound.org/people/jrssandoval/sounds/68142/
+- llaves.wav: «Keys Jingling Car House», CC0, https://freesound.org/people/deleted_user_7146007/sounds/383765/
+- Opciones de música: Kevin MacLeod (incompetech.com), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (hay que nombrarlo al publicar)

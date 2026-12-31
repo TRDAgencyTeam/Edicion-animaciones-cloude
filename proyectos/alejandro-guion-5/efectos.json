@@ -7,6 +7,12 @@
   "por": "la etiqueta de precio cae y se queda colgando"
  },
  {
+  "sonido": "carro",
+  "en": 1.83,
+  "db": -9,
+  "por": "«vendo carros»: el carro que se abre con el mando"
+ },
+ {
   "sonido": "fajo",
   "en": 4.06,
   "db": -5,
@@ -18,6 +24,12 @@
   "en": 4.12,
   "db": -12,
   "por": "los billetes salen volando de la etiqueta: la renta que se va"
+ },
+ {
+  "sonido": "llaves",
+  "en": 5.42,
+  "db": -10,
+  "por": "«comprado casa»: las llaves de la casa"
  },
  {
   "sonido": "op1-sube",
@@ -119,6 +131,12 @@
   "por": "vuelve la etiqueta del principio"
  },
  {
+  "sonido": "carro",
+  "en": 43.8,
+  "db": -11,
+  "por": "«si vendes carros»: el mismo carro del principio"
+ },
+ {
   "sonido": "fajo",
   "en": 46.14,
   "db": -7,
@@ -147,11 +165,9 @@
   "semitonos": 2
  },
  {
-  "sonido": "fajo",
+  "sonido": "asienta",
   "en": 53.08,
-  "db": -5,
-  "por": "se asienta el logo",
-  "graves": 55,
-  "semitonos": -2
+  "db": -6,
+  "por": "se asienta el logo"
  }
 ]
